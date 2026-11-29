@@ -952300,6 +952300,207 @@ $)
       NXFHCIVCURACKEKUDTAUSNUTVAVBUPQAVJVMVNWFWHWIUIQUO $.
   $}
 
+  ${
+    pcprmval.k $e |- ( ph -> K e. Prime ) $.
+    pcprmval.q $e |- ( ph -> Q e. Prime ) $.
+    $( The valuation of a prime at another prime is one when the primes agree
+       and zero otherwise.  Apply ~ pcidlem on the diagonal and ~ dvdsprm off
+       it.  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    pcprmval $p |- ( ph -> ( K pCnt Q ) = if ( K = Q , 1 , 0 ) ) $=
+      ( cpc co wceq c1 cc0 wa simpr cprime wcel syl syl2anc adantr eqtr4d wn wb
+      cif oveq1d cexp cn prmnn nncnd exp1d oveq2d cn0 1nn0 pcidlem eqtr3d eqtrd
+      a1i iftrue wne cdvds wbr neneqd c2 cuz prmuz2 dvdsprm mtbird pceq0 mpbird
+      cfv iffalse pm2.61dane ) ACBFGZCBHZIJUAZHCBAVKKZVJIVLVMVJBBFGZIVMCBBFAVKL
+      ZUBAVNIHVKABBIUCGZFGZVNIAVPBBFABABABMNZBUDNZEBUEOZUFUGUHAVRIUINZVQIHEWAAU
+      JUNIBUKPULQUMVMVKVLIHVOVKIJUOORACBUPZKZVJJVLWCVJJHZCBUQURZSZWCWEVKWCCBAWB
+      LUSZAWEVKTZWBACUTVAVGNZVRWHACMNZWIDCVBOEBCVCPQVDAWDWFTZWBAWJVSWKDVTCBVEPQ
+      VFWCVKSVLJHWGVKIJVHORVI $.
+  $}
+
+  ${
+    pccubpert.k $e |- ( ph -> K e. Prime ) $.
+    pccubpert.a $e |- ( ph -> A e. QQ ) $.
+    pccubpert.b $e |- ( ph -> B e. QQ ) $.
+    pccubpert.n $e |- ( ph -> B =/= 0 ) $.
+    pccubpert.v $e |- ( ph -> ( K pCnt A ) < ( K pCnt B ) ) $.
+    $( Cubing a rational number after adding a nonzero rational increment of
+       strictly higher valuation.  The valuation of the change is the valuation
+       of three plus twice that of the starting value plus that of the
+       increment.  In ~ cubincfac the first summand of the quadratic factor has
+       strictly smaller valuation than the second, since ~ pcprmval bounds the
+       valuation of three by one.  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    pccubpert $p |- ( ph -> ( K pCnt ( ( ( A + B ) ^ 3 ) - ( A ^ 3 ) ) ) = ( (
+      ( K pCnt 3 ) + ( 2 x. ( K pCnt A ) ) ) + ( K pCnt B ) ) ) $=
+      ( caddc co c3 cpc cq wcel cc0 wne wa syl2anc c1 cexp cmin cmul c2 qcn syl
+      cc cubincfac oveq2d cprime wceq cz 3z a1i zq qmulcl qaddcl cn0 qexpcl cxr
+      2nn0 clt wbr 3ne0 cr pcadd2 xrltne syl3anc necomd pcaddne0 pcreval mpbird
+      pcxcl eqeltrd mpbid mulne0d jca pcqmul eqcomd oveq12d eqtrd zred readdcld
+      pcqcl 1red cle cif 3prm pcprmval simpr iftrue 1le1 adantr eqbrtrd iffalse
+      wn pm2.61dan leadd1dd recnd addcomd breqtrd zltp1led letrd leltaddd pcexp
+      0le1 1cnd 2z 2timesd breqtrrd eqtr3d addassd eqtr4d oveq1d ) ADBCJKZLUAKB
+      LUAKUBKZMKZDLBUCKZXOUCKZCUDUAKZJKZMKZDCMKZJKZDLMKZUDDBMKZUCKZJKZYCJKAXQDY
+      ACUCKZMKZYDAXPYIDMABCABNOZBUGOFBUEUFZACNOZCUGOGCUEUFUHUIADUJOZYANOZYAPQZR
+      YMCPQZRZYJYDUKEAYOYPAXSNOZXTNOZYOAXRNOZXONOZYSALNOZYKUUAALULOZUUCUUDAUMUN
+      LUOUFZFLBUPSZAYKYMUUBFGBCUQSZXRXOUPSZAYMUDUROZYTGUUIAVAUNCUDUSSZXSXTUQSAX
+      SXTDEUUHUUJADXTMKZDXSMKZAUULUTOZUUKUTOZUULUUKVBVCUUKUULQAYNYSUUMEUUHDXSVM
+      SAYNYTUUNEUUJDXTVMSAUULYCYCJKZUUKVBAUULYEYFJKZYFJKZUUOVBAUULDXRMKZDXOMKZJ
+      KZUUQAYNUUAXRPQZRUUBXOPQZRUULUUTUKEAUUAUVAUUFALBAUUCLUGOUUELUEUFYLLPQZAVD
+      UNZAYFVEOBPQZAYFUUSVEABCDEFGIVFZAUUSVEOUVBABCDEFGAYCYFAYFUTOZYCUTOZYFYCVB
+      VCZYCYFQAYNYKUVGEFDBVMSAYNYMUVHEGDCVMSIYFYCVGVHVIVJZAXODEUUGVKVLVNABDEFVK
+      VOZVPVQAUUBUVBUUGUVJVQXRXODVRVHAUURUUPUUSYFJAYNUUCUVCRZYKUVERZUURUUPUKEAU
+      UCUVCUUEUVDVQZAYKUVEFUVKVQZLBDVRVHAYFUUSUVFVSVTWAZAUUPYFYCYCAYEYFAYEAYNUV
+      LYEULOEUVNDLWDSWBZAYFAYNUVMYFULOEUVODBWDSZWBZWCZUVSAYCAYNYRYCULOEAYMYQGHV
+      QZDCWDSZWBZUWCAUUPYFTJKZYCUVTAYFTUVSAWEZWCUWCAUUPTYFJKUWDWFAYETYFUVQUWEUV
+      SAYEDLUKZTPWGZTWFALDELUJOAWHUNWIAUWFUWGTWFVCAUWFRZUWGTTWFUWHUWFUWGTUKAUWF
+      WJUWFTPWKUFATTWFVCZUWFUWIAWLUNWMWNAUWFWPZRZUWGPTWFUWKUWJUWGPUKAUWJWJUWFTP
+      WOUFAPTWFVCZUWJUWLAXFUNWMWNWQWNWRATYFAXGAYFUVSWSZWTXAAUVIUWDYCWFVCIAYFYCU
+      VRUWBXBVOXCIXDWNAUUKUDYCUCKZUUOAYNYRUDULOZUUKUWNUKEUWAUWOAXHUNCDUDXEVHAYC
+      AYCUWCWSXIWAXJZUULUUKVGVHVIVJVQUWAYACDVRVHWAAYBYHYCJAYBUUQYHAUULYBUUQAXSX
+      TDEUUHUUJUWPVFUVPXKAUUQYEYFYFJKZJKYHAYEYFYFAYEUVQWSUWMUWMXLAYGUWQYEJAYFUW
+      MXIUIXMWAXNWA $.
+  $}
+
+  ${
+    pccubm1.p $e |- ( ph -> K e. Prime ) $.
+    pccubm1.a $e |- ( ph -> A e. QQ ) $.
+    pccubm1.n $e |- ( ph -> A =/= 1 ) $.
+    pccubm1.v $e |- ( ph -> 0 < ( K pCnt ( A - 1 ) ) ) $.
+    $( Cubing a rational number congruent to one at a prime increases the
+       valuation of its difference from one by the valuation of three.  Apply
+       ~ pccubpert with initial value one and increment A minus one.
+       (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    pccubm1 $p |- ( ph -> ( K pCnt ( ( A ^ 3 ) - 1 ) ) = ( ( K pCnt 3 ) + ( K
+      pCnt ( A - 1 ) ) ) ) $=
+      ( c3 cexp co c1 cmin cpc c2 cmul caddc cq wcel a1i cc0 cc qcn syl pncan3d
+      1cnd oveq1d wceq cz 3z ax-mp oveq12d oveq2d 1q qsubcl syl2anc subne0d clt
+      1exp cprime pc1 eqbrtrd pccubpert eqtr3d 2cn mul01d eqtrd cn pccld nn0cnd
+      3nn addridd ) ACBHIJZKLJZMJZCHMJZNCKMJZOJZPJZCBKLJZMJZPJZVOVTPJACKVSPJZHI
+      JZKHIJZLJZMJVNWAAWEVMCMAWCVLWDKLAWBBHIAKBAUEZABQRZBUAREBUBUCZUDUFWDKUGZAH
+      UHRWIUIHURUJSUKULAKVSCDKQRZAUMSZAWGWJVSQREWKBKUNUOABKWHWFFUPAVPTVTUQACUSR
+      VPTUGDCUTUCZGVAVBVCAVRVOVTPAVRVOTPJVOAVQTVOPAVQNTOJTAVPTNOWLULANNUARAVDSV
+      EVFULAVOAVOACHDHVGRAVJSVHVIVKVFUFVF $.
+  $}
+
+  ${
+    $d A i j $.  $d K i j $.  $d N i $.  $d i j ph $.
+    pcpow3m1.p $e |- ( ph -> K e. Prime ) $.
+    pcpow3m1.a $e |- ( ph -> A e. QQ ) $.
+    pcpow3m1.n $e |- ( ph -> N e. NN0 ) $.
+    pcpow3m1.dif $e |- ( ph -> A =/= 1 ) $.
+    pcpow3m1.v $e |- ( ph -> 0 < ( K pCnt ( A - 1 ) ) ) $.
+    $( Repeated cubing of a rational number A whose difference from one is
+       nonzero and has positive valuation at K. After N cubings the valuation
+       of the difference from one increases by N times the valuation of three.
+       Iterate ~ pccubm1 .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    pcpow3m1 $p |- ( ph -> ( K pCnt ( ( A ^ ( 3 ^ N ) ) - 1 ) ) = ( ( K pCnt (
+      A - 1 ) ) + ( N x. ( K pCnt 3 ) ) ) ) $=
+      ( wcel c3 cexp co c1 cmin cpc caddc cc0 oveq2d adantr vi vj cn0 cmul wceq
+      cv id oveq1d eqeq12d cn 3nn a1i nncnd exp0d cq qcn syl exp1d eqtrd nn0cnd
+      cc pccld mul02d cr wne 1cnd subne0d qsubcl syl2anc pcreval mpbird addridd
+      1q recnd eqtr4d wa expp1d nnnn0d nnexpcld expmuld cprime qexpcl nn0mulcld
+      simpr nn0red readdcld eqeltrd mpbid subne0ad clt wbr cle nn0ge0d addge01d
+      ltletrd breqtrrd pccubm1 add12d addcomd adddird mullidd nn0indd mpdan
+      0red ) ADUCJCBKDLMZLMZNOMZPMZCBNOMZPMZDCKPMZUDMZQMZUEZGACBKUAUFZLMZLMZNOM
+      ZPMZXJXOXKUDMZQMZUECBKRLMZLMZNOMZPMZXJRXKUDMZQMZUECBKUBUFZLMZLMZNOMZPMZXJ
+      YHXKUDMZQMZUEZCBKYHNQMZLMZLMZNOMZPMZXJYPXKUDMZQMZUEXNUAUBDXORUEZXSYEYAYGU
+      UCXRYDCPUUCXQYCNOUUCXPYBBLUUCXORKLUUCUGZSSUHSUUCXTYFXJQUUCXORXKUDUUDUHSUI
+      XOYHUEZXSYLYAYNUUEXRYKCPUUEXQYJNOUUEXPYIBLUUEXOYHKLUUEUGZSSUHSUUEXTYMXJQU
+      UEXOYHXKUDUUFUHSUIXOYPUEZXSYTYAUUBUUGXRYSCPUUGXQYRNOUUGXPYQBLUUGXOYPKLUUG
+      UGZSSUHSUUGXTUUAXJQUUGXOYPXKUDUUHUHSUIXODUEZXSXHYAXMUUIXRXGCPUUIXQXFNOUUI
+      XPXEBLUUIXODKLUUIUGZSSUHSUUIXTXLXJQUUIXODXKUDUUJUHSUIAYEXJYGAYDXICPAYCBNO
+      AYCBNLMBAYBNBLAKAKKUJJZAUKULZUMZUNSABABUOJZBVAJZFBUPUQZURUSUHSAYGXJRQMXJA
+      YFRXJQAXKAXKACKEUULVBZUTZVCSAXJAXJAXJVDJZXIRVEABNUUPAVFZHVGAXICEAUUNNUOJZ
+      XIUOJFUVAAVMULZBNVHVIVJVKZVNZVLUSVOAYHUCJZVPZYOVPZYTXKYNQMZUUBUVGYTXKYLQM
+      ZUVHUVGYTCYJKLMZNOMZPMUVIUVGYSUVKCPUVGYRUVJNOUVGYRBYIKUDMZLMUVJUVGYQUVLBL
+      UVGKYHUVFKVAJZYOAUVMUVEUUMTTUVFUVEYOAUVEWDTZVQSUVGBYIKUVFUUOYOAUUOUVEUUPT
+      TUVFKUCJZYOAUVOUVEAKUULVRTTUVGYIUVGKYHUVFUUKYOAUUKUVEUULTTUVNVSVRZVTUSUHS
+      UVGYJCUVFCWAJZYOAUVQUVEETTZUVGUUNYIUCJYJUOJZUVFUUNYOAUUNUVEFTTUVPBYIWBVIZ
+      UVGYJNUVGUVSYJVAJUVTYJUPUQUVFNVAJZYOAUWAUVEUUTTTZUVGYLVDJYKRVEUVGYLYNVDUV
+      FYOWDZUVGXJYMUVFUUSYOAUUSUVEUVCTTZUVGYMUVGYHXKUVNUVFXKUCJZYOAUWEUVEUUQTTW
+      CZWEZWFZWGUVGYKCUVRUVGUVSUVAYKUOJUVTUVFUVAYOAUVAUVEUVBTTYJNVHVIVJWHWIUVGR
+      YNYLWJUVGRXJYNUVFRVDJZYOAUWIUVEAXDTTUWDUWHUVFRXJWJWKZYOAUWJUVEITTUVGRYMWL
+      WKXJYNWLWKUVGYMUWFWMUVGXJYMUWDUWGWNWHWOUWCWPWQUSUVGYLYNXKQUWCSUSUVGUVHXJY
+      MXKQMZQMZUUBUVGUVHXJXKYMQMZQMUWLUVGXKXJYMUVFXKVAJZYOAUWNUVEUURTTZUVFXJVAJ
+      ZYOAUWPUVEUVDTTUVGYMUWFUTZWRUVGUWMUWKXJQUVGXKYMUWOUWQWSSUSUVGUUAUWKXJQUVG
+      UUAYMNXKUDMZQMUWKUVGYHNXKUVGYHUVNUTUWBUWOWTUVGUWRXKYMQUVGXKUWOXASUSSVOUSX
+      BXC $.
+  $}
+
+  ${
+    $d A k $.  $d K k $.  $d N k $.  $d V k $.  $d k ph $.
+    odzprmlift.a $e |- ( ph -> A e. ZZ ) $.
+    odzprmlift.p $e |- ( ph -> K e. Prime ) $.
+    odzprmlift.v $e |- ( ph -> V e. NN0 ) $.
+    odzprmlift.n $e |- ( ph -> N e. NN0 ) $.
+    odzprmlift.val $e |- ( ( ph /\ k e. NN0 ) -> ( K pCnt ( ( A ^ ( K ^ k ) ) -
+      1 ) ) = ( V + k ) ) $.
+    $( Determine the order of an integer A modulo a power of any prime K from
+       the valuations of its iterated powers.  If the valuation of A raised to
+       K to the k minus one is V plus k for every nonnegative k, the order of A
+       modulo K to the power V plus N is K to the N. Use ~ pcdvdsb to turn the
+       growth law into the least-exponent criterion ~ odzprmpwmin .
+       (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    odzprmlift $p |- ( ph -> ( ( odZ ` ( K ^ ( V + N ) ) ) ` A ) = ( K ^ N ) )
+      $=
+      ( co cexp wcel cle wbr c1 cmin cn0 adantr caddc cprime cn prmnn nn0addcld
+      syl nnexpcld cdvds nn0red leidd cv wb wral wa cpc cr simpr leadd2d breq2d
+      bitr4d nnnn0d zexpcld 1zzd zsubcld pcdvdsb syl3anc bitrd ralrimiva oveq2d
+      cz wceq id oveq1d bibi12d rspccva syl2anc mpbid biimprd odzprmpwmin ) ABC
+      DDFEUALZMLZEGADVTADUBNZDUCNZHDUDUFZAFEIJUEZUGHJAEEOPZWABDEMLZMLZQRLZUHPZA
+      EAEJUIZUJAECUKZOPZWABDWLMLZMLZQRLZUHPZULZCSUMESNWFWJULZAWRCSAWLSNZUNZWMVT
+      DWPUOLZOPZWQXAWMVTFWLUALZOPXCXAEWLFAEUPNWTWKTXAWLAWTUQZUIAFUPNWTAFIUITURX
+      AXBXDVTOKUSUTXAWBWPVJNVTSNZXCWQULAWBWTHTXAWOQXABWNABVJNWTGTXAWNXADWLAWCWT
+      WDTXEUGVAVBAQVJNWTAVCTVDAXFWTWETVTDWPVEVFVGZVHJWRWSCESWLEVKZWMWFWQWJXHWLE
+      EOXHVLZUSXHWPWIWAUHXHWOWHQRXHWNWGBMXHWLEDMXIVIVIVMUSVNVOVPVQXAWMWQXGVRVS
+      $.
+  $}
+
+  ${
+    $d A k $.  $d N k $.  $d k ph $.
+    odz3val.a $e |- ( ph -> A e. ZZ ) $.
+    odz3val.d $e |- ( ph -> A =/= 1 ) $.
+    odz3val.v $e |- ( ph -> 0 < ( 3 pCnt ( A - 1 ) ) ) $.
+    odz3val.n $e |- ( ph -> N e. NN0 ) $.
+    $( For an integer A distinct from one, let V be the valuation at three of A
+       minus one.  If V is positive, the order of A modulo three to the power V
+       plus N is three to the N. Apply the valuation growth of ~ pcpow3m1 to
+       ~ odzprmlift .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    odz3val $p |- ( ph -> ( ( odZ ` ( 3 ^ ( ( 3 pCnt ( A - 1 ) ) + N ) ) ) ` A
+      ) = ( 3 ^ N ) ) $=
+      ( c3 c1 co cpc wcel a1i cz cc0 cmul caddc adantr wceq eqtrd vk cprime wne
+      cmin 3prm wa cn0 1z zsubcld zcnd 1cnd subne0d pczcl syl2anc cv cexp cq zq
+      jca syl simpr clt wbr pcpow3m1 pcprmval eqid iftrue oveq2d nn0cnd mulridd
+      cif ax-mp odzprmlift ) ABUAHCHBIUDJZKJZDHUBLZAUEMZAVPVNNLZVNOUCZUFVOUGLVQ
+      AVRVSABIDINLAUHMUIABIABDUJAUKEULUSHVNUMUNGAUAUOZUGLZUFZHBHVTUPJUPJIUDJKJV
+      OVTHHKJZPJZQJVOVTQJWBBHVTAVPWAVQRABUQLZWAABNLWEDBURUTRAWAVAZABIUCWAERAOVO
+      VBVCWAFRVDWBWDVTVOQWBWDVTIPJVTWBWCIVTPAWCISWAAWCHHSZIOVKZIAHHVQVQVEWHISZA
+      WGWIHVFWGIOVGVLMTRVHWBVTWBVTWFVIVJTVHTVM $.
+  $}
+
+  ${
+    dvds3pw4m1.n $e |- ( ph -> N e. NN0 ) $.
+    dvds3pw4m1.j $e |- ( ph -> J e. NN0 ) $.
+    $( A power of four is congruent to one modulo three to the power N plus one
+       exactly when its exponent is a multiple of three to the N. This includes
+       exponent zero.  Apply ~ odz3val using the valuation of four minus one,
+       then use ~ odzdvds .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    dvds3pw4m1 $p |- ( ph -> ( ( 3 ^ ( N + 1 ) ) || ( ( 4 ^ J ) - 1 ) <-> ( 3 ^
+      N ) || J ) ) $=
+      ( c3 c1 caddc co cexp c4 cdvds wbr cfv wcel cgcd wceq a1i eqtrd cc0 cn cz
+      cmin codz w3a cn0 wb 3nn nn0p1nn syl nnnn0d nnexpcld 4z nnzd gcdcomd 1cnd
+      zcnd addcomd 3p1e4 oveq2d 1zzd gcdadd syl2anc gcd1 eqtr3d rpexp1i syl3anc
+      3z mpd 3jca odzdvds cpc 4m1e3 cif cprime 3prm pcprmval eqid iftrue oveq1d
+      wi ax-mp nn0cnd fveq2d fveq1d wne 1re 1lt4 gtneii clt 0lt1 odz3val breq1d
+      breqtrrd bitrd ) AFCGHIZJIZKBJIGUCILMZKWQUDNZNZBLMZFCJIZBLMAWQUAOZKUBOZKW
+      QPIZGQZUEBUFOWRXAUGAXCXDXFAFWPFUAOAUHRAWPACUFOWPUAODCUIUJUKZULZXDAUMRZAXE
+      WQKPIZGAKWQXIAWQXHUNUOAFKPIZGQZXJGQZAFGFHIZPIZXKGAXNKFPAXNFGHIZKAGFAUPZAF
+      FUBOZAVHRZUQURXPKQAUSRSUTAFGPIZXOGAXRGUBOXTXOQXSAVAFGVBVCAXRXTGQXSFVDUJVE
+      VEAXRXDWPUFOXLXMWAXSXIXGFKWPVFVGVISVJEKBWQVKVCAWTXBBLAKFFKGUCIZVLIZCHIZJI
+      ZUDNZNWTXBAKYEWSAYDWQUDAYCWPFJAYCGCHIWPAYBGCHAYBFFVLIZGAYAFFVLYAFQAVMRUTA
+      YFFFQZGTVNZGAFFFVOOAVPRZYIVQYHGQZAYGYJFVRYGGTVSWBRSSZVTAGCXQACDWCURSUTWDW
+      EAKCXIKGWFAGKWGWHWIRATGYBWJTGWJMAWKRYKWNDWLVEWMWO $.
+  $}
+
 $( (End of Zhi Wang's mathbox.) $)
 $( End $[ set-mbox-zw.mm $] $)
 
