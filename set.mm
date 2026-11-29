@@ -946382,18 +946382,19 @@ $)
   $}
 
   ${
-    rpdvdsrd.m $e |- ( ph -> M e. ZZ ) $.
-    rpdvdsrd.n $e |- ( ph -> N e. ZZ ) $.
-    rpdvdsrd.b $e |- ( ph -> B e. ZZ ) $.
     rpdvdsrd.r $e |- ( ph -> ( N gcd B ) = 1 ) $.
     rpdvdsrd.d $e |- ( ph -> M || N ) $.
-    $( A divisor of an integer coprime to a second integer is itself coprime to
-       that integer.  Deduction with the divisor on the left, from ~ rpdvds and
-       ~ gcdcomd .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    $( If ` M ` divides ` N ` and ` N ` is coprime to ` B ` , then ` M ` is
+       coprime to ` B ` .  Divisibility implies that ` M ` and ` N ` are
+       integers.  If ` B ` is outside the integers, both gcd values are the
+       empty set.  (Contributed by Zhi Wang, 30-Nov-2026.) $)
     rpdvdsrd $p |- ( ph -> ( M gcd B ) = 1 ) $=
-      ( cgcd co c1 gcdcomd cz wcel w3a wceq cdvds wbr wa 3jca eqtr3d jca rpdvds
-      syl2anc eqtrd ) ACBJKBCJKZLACBEGMABNOZCNOZDNOZPBDJKZLQZCDRSZTUGLQAUHUIUJG
-      EFUAAULUMADBJKUKLADBFGMHUBIUCBCDUDUEUF $.
+      ( cz wcel cgcd co c1 wceq wa cdvds adantr simpr gcdcomd c0 ndmov nsyl5 wn
+      wbr dvdszrcl syl simpld simprd eqtr3d rpdvds syl32anc eqtrd cxp gcdf fdmi
+      cn0 eqtr4d sylan9eqr pm2.61dan ) ABGHZCBIJZKLAURMZUSBCIJZKUTCBACGHZURAVBD
+      GHZACDNUBZVBVCMFCDUCUDZUEOZAURPZQUTURVBVCBDIJZKLVDVAKLVGVFAVCURAVBVCVEUFO
+      ZUTDBIJZVHKUTDBVIVGQAVJKLUREOUGAVDURFOBCDUHUIUJURUAZAUSVJKVKUSRVJVBURMURU
+      SRLVBURPCBGIGGUKUNIULUMZSTVCURMURVJRLVCURPDBGIVLSTUOEUPUQ $.
   $}
 
   ${
@@ -946424,20 +946425,18 @@ $)
       Z/nZ ` M ) ) ` t ) ) x. ( t /L B ) ) /\ ( ( ( M x. B ) DirL u ) ` S ) = 0
       ) ) $=
       ( cv cmul co czn cfv czrh clgs wceq cz wral cdirl cc0 cpdchr simprr cdchr
-      wa wcel cbs adantr pdchrss simprl sselid cdvds wbr cn eqid dchrrcl cprime
-      syl nnzd c2 cdif eldifi prmnn dvdsmul1 syl2anc cgcd adantlr eqidd fveq12d
-      csn c1 id oveq12d eqeq12d simpr rspcdva cre clt dirlquadindz jca rpdvdsrd
-      cc pdchrquadex reximddv ) ACUCZFDUDUEZUFUGUHUGZUGZBUCZUGZWRFUFUGUHUGZUGZJ
-      UGZWRDUIUEZUDUEZUJZCUKULZXJEWSXBUMUEUGUNUJZURBWSUOUGZAXBXLUSZXJURZURZXJXK
-      AXMXJUPZXODEXBGDUDUEZWSFGHIJKAIGUQUGZUTUGZUSZXNLVAAHXQUQUGUTUGUSXNNVAXOXL
-      WSUQUGUTUGXBWSVBAXMXJVCVDAGXQVEVFZXNAGUKUSDUKUSYAAGAXTGVGUSLXSXRGIXRVHXSV
-      HVIVKVLZADADVJUSZDVGUSADVJVMWCZVNUSZYCPDVJYDVOVKDVPVKVLZGDVQVRVAAYEXNPVAA
-      GDVSUEWDUJXNQVAAKUCZUKUSZYGGVSUEWDUJURYGGUFUGUHUGUGIUGZYGXDUGZJUGZUJXNRVT
-      AYHYGXQUFUGUHUGUGHUGYIYGDUIUEZUDUEUJXNSVTXOYHURXIYGWTUGZXBUGZYKYLUDUEZUJC
-      UKYGWRYGUJZXCYNXHYOYPXAYMXBXBYPXBWAYPWRYGWTWTYPWTWAYPWEZWBWBYPXFYKXGYLUDY
-      PXEYJJJYPJWAYPWRYGXDXDYPXDWAYQWBWBYPWRYGDDUIYQYPDWAWFWFWGXOXJYHXPVAXOYHWH
-      WIAEWOUSXNTVAAUNEWJUGWKVFXNUAVAAEXQHUMUEUGUNUJXNUBVAWLWMABCFDJMPADFGAFAJF
-      UQUGZUTUGZUSFVGUSAFUOUGYSJFVBMVDYSYRFJYRVHYSVHVIVKVLYBYFQOWNWPWQ $.
+      wa wcel cbs adantr pdchrss simprl sselid cdvds wbr eqid gausslemma2dlem0a
+      cn dchrrcl syl nnzd dvdsmul1 syl2anc cprime c2 csn cdif c1 adantlr 2fveq3
+      cgcd oveq1 oveq12d eqeq12d simpr rspcdva cc cre clt dirlquadindz rpdvdsrd
+      jca pdchrquadex reximddv ) ACUCZFDUDUEZUFUGUHUGZUGBUCZUGZWPFUFUGUHUGZUGJU
+      GZWPDUIUEZUDUEZUJZCUKULZXFEWQWSUMUEUGUNUJZURBWQUOUGZAWSXHUSZXFURZURZXFXGA
+      XIXFUPZXKDEWSGDUDUEZWQFGHIJKAIGUQUGZUTUGZUSZXJLVAAHXMUQUGUTUGUSXJNVAXKXHW
+      QUQUGUTUGWSWQVBAXIXFVCVDAGXMVEVFZXJAGUKUSDUKUSXQAGAXPGVIUSLXOXNGIXNVGXOVG
+      VJVKVLADADPVHVLGDVMVNVAADVOVPVQVRUSXJPVAAGDWBUEVSUJXJQVAAKUCZUKUSZXRGWBUE
+      VSUJURXRGUFUGUHUGUGIUGZXRXAUGJUGZUJXJRVTAXSXRXMUFUGUHUGUGHUGXTXRDUIUEZUDU
+      EUJXJSVTXKXSURXEXRWRUGWSUGZYAYBUDUEZUJCUKXRWPXRUJZWTYCXDYDWPXRWSWRWAYEXBY
+      AXCYBUDWPXRJXAWAWPXRDUIWCWDWEXKXFXSXLVAXKXSWFWGAEWHUSXJTVAAUNEWIUGWJVFXJU
+      AVAAEXMHUMUEUGUNUJXJUBVAWKWMABCFDJMPADFGQOWLWNWO $.
   $}
 
   ${
