@@ -947234,22 +947234,6 @@ $)
   $}
 
   ${
-    $d A h k $.  $d I h i k $.  $d h i k ph $.
-    fiupwit.i $e |- ( ph -> I e. Fin ) $.
-    fiupwit.w $e |- ( ( ph /\ i e. I ) -> E. k e. RR+ k e. A ) $.
-    fiupwit.up $e |- ( ( ( ( ph /\ h e. RR+ ) /\ i e. I ) /\ ( k e. RR+ /\ ( k
-      e. A /\ k <_ h ) ) ) -> h e. A ) $.
-    $( A finite family of classes with positive real witnesses has one common
-       positive witness if each class is upward closed among the positive
-       reals.  Bound the witnesses by ~ fipositwit and apply upward closure at
-       each index.  (Contributed by Zhi Wang, 30-Nov-2026.) $)
-    fiupwit $p |- ( ph -> E. h e. RR+ A. i e. I h e. A ) $=
-      ( cv wcel cle wbr wa crp wrex wral fipositwit rexlimdvaa ralimdva mpd
-      reximdva ) AEJZBKUCCJZLMNZEOPZDFQZCOPUDBKZDFQZCOPABCDEFGHRAUGUICOAUDOKNZU
-      FUHDFUJDJFKNUEUHEOISTUBUA $.
-  $}
-
-  ${
     $d n ph $.
     eventmulub.c $e |- ( ph -> C e. RR ) $.
     eventmulub.b $e |- ( ph -> B e. RR ) $.
@@ -947277,25 +947261,21 @@ $)
       -> A <_ ( k x. G ) ) ) $.
     $( A finite family of eventual estimates on the positive integers admits
        one positive threshold and coefficient.  Each comparison factor can
-       depend on both indices and need only be nonnegative.  Apply ~ fiupwit to
-       the acceptable constants using ~ eventmulub .  (Contributed by Zhi Wang,
-       30-Nov-2026.) $)
+       depend on both indices and need only be nonnegative.  Bound the
+       individual witnesses by ~ fipositwit and enlarge them using
+       ~ eventmulub .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
     fieventub $p |- ( ph -> E. h e. RR+ A. i e. I A. n e. NN ( h < n -> A <_ (
       h x. G ) ) ) $=
-      ( cv wbr cle cn crp wcel wa syl vt clt cmul co wi wral crab wrex wb simpr
-      breq1 oveq1 breq2d imbi12d ralbidv elrab3 biimprd reximdva simprrl simprl
-      wceq mpd mpbid simplll simplr jca simpllr simprrr rpred adantr eventmulub
-      cr simpl cc0 mpbird fiupwit biimpd ralimdva ) ACMZUAMZFMZUBNZBVTGUCUDZONZ
-      UEZFPUFZUAQUGZRZDHUFZCQUHVSWAUBNZBVSGUCUDZONZUEZFPUFZDHUFZCQUHAWGCDEHIADM
-      HRZSZEMZWAUBNZBWRGUCUDZONZUEZFPUFZEQUHWRWGRZEQUHLWQXCXDEQWQWRQRZSZXDXCXFX
-      EXDXCUIZWQXEUJWFXCUAWRQVTWRVAZWEXBFPXHWBWSWDXAVTWRWAUBUKXHWCWTBOVTWRGUCUL
-      UMUNUOUPZTUQURVBAVSQRZSZWPSZXEXDWRVSONZSZSZSZWHWNXPXCWNXPXDXCXLXEXDXMUSXP
-      XEXGXLXEXNUTZXITVCXPWQXJXEXMSZSZSZXCWNUEXPWQXSXPAWPAXJWPXOVDXKWPXOVEVFXPX
-      JXRAXJWPXOVGZXPXEXMXQXLXEXDXMVHVFVFVFXTBVSWRFGXTWRWQXJXEXMUSVIXTVSWQXJXRU
-      TVIWQXJXEXMVHXTWAPRZSZWQYBSZGVLRYCWQYBXTWQYBWQXSVMVJXTYBUJVFZJTYCYDVNGONY
-      EKTVKTVBXPXJWHWNUIZYAWFWNUAVSQVTVSVAZWEWMFPYGWBWJWDWLVTVSWAUBUKYGWCWKBOVT
-      VSGUCULUMUNUOUPZTVOVPAWIWOCQXKWHWNDHXKWHWNUEWPXKWHWNXKXJYFAXJUJYHTVQVJVRU
-      RVB $.
+      ( vt cv wbr cle cn crp wcel wa clt cmul co wi wral crab wrex wb weq breq1
+      oveq1 breq2d imbi12d ralbidv elrab3 adantl biimprd mpd fipositwit simprrl
+      reximdva elrabrd simprl rpred simpllr simprr simplll simplr jca sylan cc0
+      cr eventmulub adantrrl rexlimdvaa ralimdva ) AENMNFNUAOZBMNGUBUCZPOZUDZFQ
+      UEZMRUFZSZENCNPOZTZERUGZDHUEZCRUGCNFNUAOBCNGUBUCPOUDFQUEZDHUEZCRUGAWBCDEH
+      IADNHSZTZENFNUAOZBENGUBUCZPOZUDZFQUEZERUGWCERUGLWKWPWCERWKENRSZTWCWPWQWCW
+      PUHWKWAWPMENRMEUIZVTWOFQWRVQWLVSWNMNENFNUAUJWRVRWMBPMNENGUBUKULUMUNZUOUPU
+      QVAURUSAWGWICRACNRSZTZWFWHDHXAWJTZWEWHERXBWQWETTZWPWHXCWAWPMENRWSXBWQWCWD
+      UTVBXBWQWDWPWHUDWCXBWQWDTZTZBCNENFGXEENXBWQWDVCVDXECNAWTWJXDVEVDXBWQWDVFX
+      EWKFNQSZGVLSXEAWJAWTWJXDVGXAWJXDVHVIZJVJXEWKXFVKGPOXGKVJVMVNURVOVPVAUR $.
   $}
 
   ${
@@ -947508,21 +947488,6 @@ $)
   $}
 
   ${
-    absincerr.a $e |- ( ph -> A e. CC ) $.
-    absincerr.b $e |- ( ph -> B e. CC ) $.
-    absincerr.c $e |- ( ph -> C e. CC ) $.
-    absincerr.d $e |- ( ph -> D e. CC ) $.
-    $( The error in an increment of two complex values is at most the sum of
-       their individual absolute errors.  Regroup the four terms by ~ sub4d and
-       apply ~ abs2dif2d .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
-    absincerr $p |- ( ph -> ( abs ` ( ( A - B ) - ( C - D ) ) ) <_ ( ( abs ` (
-      A - C ) ) + ( abs ` ( B - D ) ) ) ) $=
-      ( cmin co cabs cfv caddc cle sub4d fveq2d subcld abs2dif2d eqbrtrd ) ABCJ
-      KDEJKJKZLMBDJKZCEJKZJKZLMUBLMUCLMNKOAUAUDLABCDEFGHIPQAUBUCABDFHRACEGIRST
-      $.
-  $}
-
-  ${
     scincub.a $e |- ( ph -> A e. RR ) $.
     scincub.b $e |- ( ph -> B e. RR ) $.
     scincub.c $e |- ( ph -> C e. RR ) $.
@@ -947533,16 +947498,16 @@ $)
     scincub.v $e |- ( ph -> ( abs ` ( ( K x. B ) - D ) ) <_ M ) $.
     $( If a scaled pair of real values approximates another pair at both
        endpoints with error at most M, its scaled increment plus twice M bounds
-       the increment of the other pair.  This form of ~ absincerr allows any
-       real scale.  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+       the increment of the other pair.  (Contributed by Zhi Wang,
+       30-Nov-2026.) $)
     scincub $p |- ( ph -> ( C - D ) <_ ( ( M + M ) + ( K x. ( A - B ) ) ) ) $=
-      ( cmin co caddc cle recnd cmul wbr cfv resubcld remulcld leabsd absincerr
-      cabs abssubd eqbrtrd subcld abscld le2addd xrletr2d readdcld mpbid subdid
-      lesubaddd oveq2d breqtrrd ) ADEPQZGGRQZFBUAQZFCUAQZPQZRQZVBFBCPQUAQZRQSAV
-      AVEPQZVBSUBVAVFSUBAVHVHUHUCZVBAVHAVAVEADEJKUDZAVCVDAFBLHUEZAFCLIUEZUDZUDU
-      FAVIVCDPQZUHUCZVDEPQZUHUCZRQZVBAVIVEVAPQUHUCVRSAVAVEAVAVJTAVEVMTUIAVCVDDE
-      AVCVKTZAVDVLTZADJTZAEKTZUGUJAVOVQGGAVNAVCDVSWAUKULAVPAVDEVTWBUKULMMNOUMUN
-      UNAVAVEVBVJVMAGGMMUOURUPAVGVEVBRAFBCAFLTABHTACITUQUSUT $.
+      ( cmin co caddc cle wbr cmul recnd subsubadd23 resubcld remulcld readdcld
+      cabs cfv absdifled mpbid simpld simprd le2subd eqbrtrrd lesubadd2d subdid
+      wa oveq2d breqtrrd ) ADEPQZGGRQZFBUAQZFCUAQZPQZRQZVAFBCPQUAQZRQSAUTVAPQZV
+      DSTUTVESTADGPQZEGRQZPQVGVDSADGEGADJUBAGMUBZAEKUBVJUCAVHVCVBVIADGJMUDAFCLI
+      UEZAFBLHUEZAEGKMUFAVHVBSTZVBDGRQSTZAVBDPQUGUHGSTVMVNUQNAVBDGVLJMUIUJUKAEG
+      PQVCSTZVCVISTZAVCEPQUGUHGSTVOVPUQOAVCEGVKKMUIUJULUMUNAUTVAVDADEJKUDAGGMMU
+      FAVBVCVLVKUDUOUJAVFVDVARAFBCAFLUBABHUBACIUBUPURUS $.
   $}
 
   ${
