@@ -954167,6 +954167,97 @@ $)
       UUTUVAYHURXPUVFUVDYKFVTUVFUVCYJYFUTUVFUVAYHYIPUVFXQXSXTYAYBUKYPYCYDYE $.
   $}
 
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Gram forms, prime weights and Dirichlet nonvanishing
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  ${
+    $d F i v y $.  $d I i v y $.  $d K i y $.  $d V i v y $.  $d i ph v y $.
+    gramfacge0.i $e |- ( ph -> I e. Fin ) $.
+    gramfacge0.v $e |- ( ph -> V e. Fin ) $.
+    gramfacge0.f $e |- ( ( ph /\ i e. I ) -> ( F ` i ) e. CC ) $.
+    gramfacge0.k $e |- ( ( ( ph /\ v e. V ) /\ i e. I ) -> ( v K i ) e. CC ) $.
+    gramfacge0.b $e |- ( ( ph /\ y e. ( I X. I ) ) -> sum_ v e. V ( ( v K ( 1st
+      ` y ) ) x. ( * ` ( v K ( 2nd ` y ) ) ) ) = B ) $.
+    $( A finite Gram factorization makes the associated quadratic form
+       nonnegative for all complex coefficients.  The entry ` B ` at the
+       ordered pair ` y ` is the inner product of two columns of the factor.
+       By ~ fsumgram the form is a sum of squared magnitudes, one for each row.
+       (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    gramfacge0 $p |- ( ph -> 0 <_ sum_ y e. ( I X. I ) ( ( ( F ` ( 1st ` y ) )
+      x. ( * ` ( F ` ( 2nd ` y ) ) ) ) x. B ) ) $=
+      ( cv cfv co cmul csu wcel cc0 cabs c2 cexp cxp c1st ccj cle wa cfn adantr
+      c2nd adantlr mulcld fsumcl abscld resqcld sqge0d fsumgram oveq2d sumeq2dv
+      cc fsumge0 eqtrd breqtrd ) AUAIGEOZFPZCOZVFHQZRQZESZUBPZUCUDQZCSZGGUEZBOZ
+      UFPZFPVPULPZFPUGPRQZDRQZBSZUHAIVMCKAVHITZUIZVLWCVKWCGVJEAGUJTWBJUKWCVFGTZ
+      UIVGVIAWDVGVBTWBLUMMUNUOUPZUQWCVLWEURVCAVNVOVSIVHVQHQVHVRHQUGPRQCSZRQZBSW
+      AABCEFGHIJKLMUSAVOWGVTBAVPVOTUIWFDVSRNUTVAVDVE $.
+  $}
+
+  ${
+    $d F i j z $.  $d G i j z $.  $d H i j z $.  $d I i j z $.  $d J i j z $.
+    $d K i j z $.  $d i j ph z $.
+    fsumiptens.i $e |- ( ph -> I e. Fin ) $.
+    fsumiptens.j $e |- ( ph -> J e. Fin ) $.
+    fsumiptens.f $e |- ( ph -> F : I --> CC ) $.
+    fsumiptens.g $e |- ( ph -> G : I --> CC ) $.
+    fsumiptens.h $e |- ( ph -> H : J --> CC ) $.
+    fsumiptens.k $e |- ( ph -> K : J --> CC ) $.
+    $( The inner product of two coordinate tensors factors into the inner
+       products of their components.  Coordinates range over arbitrary finite
+       sets.  Conjugating a product preserves its two factors, so the sum
+       separates by ~ fsumxpmul .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    fsumiptens $p |- ( ph -> sum_ z e. ( I X. J ) ( ( ( F ` ( 1st ` z ) ) x. (
+      H ` ( 2nd ` z ) ) ) x. ( * ` ( ( G ` ( 1st ` z ) ) x. ( K ` ( 2nd ` z ) )
+      ) ) ) = ( sum_ i e. I ( ( F ` i ) x. ( * ` ( G ` i ) ) ) x. sum_ j e. J (
+      ( H ` j ) x. ( * ` ( K ` j ) ) ) ) ) $=
+      ( cfv cmul co cc cxp cv c1st c2nd ccj csu wcel wa adantr adantl ffvelcdmd
+      wf xp1st xp2nd cjmuld oveq2d cjcld mul4d eqtrd sumeq2dv cop op1std fveq2d
+      wceq vex oveq12d op2ndd ffvelcdmda mulcld fsumxpmul ) AHIUAZBUBZUCQZEQZVL
+      UDQZGQZRSZVMFQZVOJQZRSUEQZRSZBUFVKVNVRUEQZRSZVPVSUEQZRSZRSZBUFHCUBZEQZWGF
+      QZUEQZRSZCUFIDUBZGQZWLJQZUEQZRSZDUFRSAVKWAWFBAVLVKUGZUHZWAVQWBWDRSZRSWFWR
+      VTWSVQRWRVRVSWRHTVMFAHTFULWQNUIWQVMHUGAVLHIUMUJZUKZWRITVOJAITJULWQPUIWQVO
+      IUGAVLHIUNUJZUKZUOUPWRVNVPWBWDWRHTVMEAHTEULWQMUIWTUKWRITVOGAITGULWQOUIXBU
+      KWRVRXAUQWRVSXCUQURUSUTABHIWKWPCDWFVLWGWLVAVDZWCWKWEWPRXDVNWHWBWJRXDVMWGE
+      WGWLVLCVEZDVEZVBZVCXDVRWIUEXDVMWGFXGVCVCVFXDVPWMWDWORXDVOWLGWGWLVLXEXFVGZ
+      VCXDVSWNUEXDVOWLJXHVCVCVFVFKLAWGHUGUHZWHWJAHTWGEMVHXIWIAHTWGFNVHUQVIAWLIU
+      GUHZWMWOAITWLGOVHXJWNAITWLJPVHUQVIVJUS $.
+  $}
+
+  ${
+    $d F i j z $.  $d G i j z $.  $d I i j z $.  $d i j ph z $.
+    fsumiprk1.i $e |- ( ph -> I e. Fin ) $.
+    fsumiprk1.f $e |- ( ph -> F : I --> CC ) $.
+    fsumiprk1.g $e |- ( ph -> G : I --> CC ) $.
+    $( Form the outer product of each complex coordinate vector with its
+       conjugate transpose.  The inner product of the resulting matrices equals
+       the squared magnitude of the original inner product.  Use ~ fsumiptens
+       with the conjugate vectors in the second tensor factor.  This realizes
+       squared correlations as ordinary Gram entries.  (Contributed by Zhi
+       Wang, 30-Nov-2026.) $)
+    fsumiprk1 $p |- ( ph -> sum_ z e. ( I X. I ) ( ( ( F ` ( 1st ` z ) ) x. ( *
+      ` ( F ` ( 2nd ` z ) ) ) ) x. ( * ` ( ( G ` ( 1st ` z ) ) x. ( * ` ( G ` (
+      2nd ` z ) ) ) ) ) ) = ( ( abs ` sum_ i e. I ( ( F ` i ) x. ( * ` ( G ` i
+      ) ) ) ) ^ 2 ) ) $=
+      ( vj cfv ccj cmul co csu wcel cc wf adantr fvco3d cxp c1st c2nd ccom cabs
+      cv c2 cexp wa xp2nd adantl oveq2d fveq2d oveq12d sumeq2dv cjf a1i syl2anc
+      fco fsumiptens simpr ffvelcdmda cjcld cjmuld eqtr4d mulcld fsumcj cbvsumv
+      wceq fveq2 fveq2i eqtrdi fsumcl eqeltrrid absvalsq syl eqtrd eqtr3d ) AFF
+      UAZBUFZUBKZDKZVTUCKZLDUDZKZMNZWAEKZWCLEUDZKZMNZLKZMNZBOZVSWBWCDKLKZMNZWGW
+      CEKLKZMNZLKZMNZBOFCUFZDKZWTEKZLKZMNZCOZUEKUGUHNZAVSWLWSBAVTVSPZUIZWFWOWKW
+      RMXHWEWNWBMXHFQWCLDAFQDRZXGHSXGWCFPAVTFFUJUKZTULXHWJWQLXHWIWPWGMXHFQWCLEA
+      FQERZXGISXJTULUMUNUOAWMXEFJUFZWDKZXLWHKZLKZMNZJOZMNZXFABCJDEWDFFWHGGHIAQQ
+      LRZXIFQWDRXSAUPUQZHFQQLDUSURAXSXKFQWHRXTIFQQLEUSURUTAXRXEXELKZMNZXFAXQYAX
+      EMAXQFXLDKZXLEKZLKZMNZJOZLKZYAAXQFYFLKZJOYHAFXPYIJAXLFPZUIZXPYCLKZYELKZMN
+      YIYKXMYLXOYMMYKFQXLLDAXIYJHSAYJVAZTYKXNYELYKFQXLLEAXKYJISYNTUMUNYKYCYEAFQ
+      XLDHVBZYKYDAFQXLEIVBVCZVDVEUOAFYFJGYKYCYEYOYPVFZVGVEYGXELFYFXDJCXLWTVIZYC
+      XAYEXCMXLWTDVJYRYDXBLXLWTEVJUMUNVHZVKVLULAXEQPXFYBVIAXEYGQYSAFYFJGYQVMVNX
+      EVOVPVEVQVR $.
+  $}
+
 $( (End of Zhi Wang's mathbox.) $)
 $( End $[ set-mbox-zw.mm $] $)
 
