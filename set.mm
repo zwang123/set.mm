@@ -963518,6 +963518,2237 @@ $)
       WBUVT $.
   $}
 
+  ${
+    ncvslsp1.v $e |- V = ( Base ` W ) $.
+    ncvslsp1.n $e |- N = ( norm ` W ) $.
+    ncvslsp1.y $e |- Y = ( ( 1 / ( N ` X ) ) ( .s ` W ) X ) $.
+    ncvslsp1.w $e |- ( ph -> W e. ( NrmVec i^i CVec ) ) $.
+    ncvslsp1.x $e |- ( ph -> X e. V ) $.
+    ncvslsp1.z $e |- ( ph -> X =/= ( 0g ` W ) ) $.
+    ncvslsp1.k $e |- ( ph -> ( 1 / ( N ` X ) ) e. ( Base ` ( Scalar ` W ) ) )
+      $.
+    $( Normalizing a nonzero vector gives a unit vector generating the same
+       line whenever the reciprocal norm belongs to the scalar field.  This
+       permits normalization over a subfield of the complex numbers.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    ncvslsp1 $p |- ( ph -> ( Y e. V /\ ( N ` Y ) = 1 /\ ( ( LSpan ` W ) ` { Y }
+      ) = ( ( LSpan ` W ) ` { X } ) ) ) $=
+      ( wcel cfv c1 wceq cnvc syl eqid csn clspn cdiv co cvsca clmod csca clvec
+      cbs cin elinel2 cvslvec lveclmod lmodvscl syl3anc eqeltrid fveq2i c0g wne
+      ccvs wa jca ncvs1 eqtrid sneqi cngp cr cnlm elinel1 nvcnlm nlmngp syl2anc
+      cc0 nmcl recnd nmne0 recne0d cclm cvsclm clm0 neeqtrd lspsnvs 3jca ) AFCN
+      FBOZPQFUAZDUBOZOZEUAWFOZQAFPEBOZUCUDZEDUEOZUDZCIADUFNZWJDUGOZUIOZNZECNZWL
+      CNADUHNZWMADADRUTUJNZDUTNJDRUTUKSZULZDUMSMKWJWKWNWOCDEGWNTZWKTZWOTZUNUOUP
+      AWDWLBOZPFWLBIUQAWSWQEDUROZUSZVAWPXEPQJAWQXGKLVBMEWKWNDWOBCXFGHXFTZXCXBXD
+      VCUOVDAWGWLUAZWFOZWHWEXIWFFWLIVEUQAWRWPWJWNUROZUSZVAWQXJWHQXAAWPXLMAWJVMX
+      KAWIAWIADVFNZWQWIVGNADVHNZXMADRNZXNAWSXOJDRUTVISDVJSDVKSZKEDBCGHVNVLVOAXM
+      WQXGWIVMUSXPKLEDBCXFGHXHVPUOVQADVRNVMXKQADWTVSWNDXBVTSWAVBKWJWKWNWOWFCDEX
+      KGXBXCXDXKTWFTWBUOVDWC $.
+  $}
+
+  ${
+    mrcsubad.v $e |- V = ( Base ` G ) $.
+    mrcsubad.n $e |- N = ( mrCls ` C ) $.
+    mrcsubad.c $e |- ( ph -> C e. ( Moore ` V ) ) $.
+    mrcsubad.h $e |- ( ph -> C C_ ( SubGrp ` G ) ) $.
+    mrcsubad.s $e |- ( ph -> S C_ V ) $.
+    mrcsubad.x $e |- ( ph -> X e. V ) $.
+    mrcsubad.y $e |- ( ph -> Y e. V ) $.
+    mrcsubad.d $e |- ( ph -> ( X ( -g ` G ) Y ) e. ( N ` S ) ) $.
+    $( Adjoining either of two elements gives the same closure if their group
+       difference already belongs to the closure of the starting set.  The
+       closed sets may be any Moore family of subgroups, including submodules.
+       Neither commutativity nor a normal subgroup is required.  (Contributed
+       by Zhi Wang, 1-Dec-2026.) $)
+    mrcsubad $p |- ( ph -> ( N ` ( S u. { X } ) ) = ( N ` ( S u. { Y } ) ) ) $=
+      ( cfv wcel wss syl3anc csn cun cmre ssun1 snssd unssd mrcssidd sstrid csg
+      cplusg cgrp wceq csubg mrccl syl2anc sseldd subgrcl eqid grpnpcan mrcsscl
+      co syl snidg elun2 subgcl eqeltrrd cminusg grpinvsub subginvcl eqssd ) AC
+      GUAZUBZEQZCHUAZUBZEQZABFUCQRZVLVPSVPBRZVMVPSKACVKVPACVOVPCVNUDABVOEFKJACV
+      NFMAHFOUEUFZUGZUHZAGVPAGHDUIQZVAZHDUJQZVAZGVPADUKRZGFRZHFRZWEGULACEQZDUMQ
+      ZRZWFABWJWILAVQCFSWIBRKMBCEFJUNUOUPZWIDUQVBZNOFWDDWBGHIWDURZWBURZUSTAVPWJ
+      RWCVPRHVPRWEVPRABWJVPLAVQVOFSVRKVSBVOEFJUNUOZUPAWIVPWCAVQCVPSVRWIVPSKWAWP
+      BCEVPFJUTTPUPAVOVPHVTAHVNRZHVORAWHWQOHFVCVBHVNCVDVBUPWDVPDWCHWNVETVFUEUFW
+      PBVLEVPFJUTTAVQVOVMSVMBRZVPVMSKACVNVMACVLVMCVKUDABVLEFKJACVKFMAGFNUEUFZUG
+      ZUHZAHVMAHGWBVAZGWDVAZHVMAWFWHWGXCHULWMONFWDDWBHGIWNWOUSTAVMWJRXBVMRGVMRX
+      CVMRABWJVMLAVQVLFSWRKWSBVLEFJUNUOZUPAWIVMXBAVQCVMSWRWIVMSKXAXDBCEVMFJUTTA
+      WCDVGQZQZXBWIAWFWGWHXFXBULWMNOFDWBXEGHIWOXEURZVHTAWKWCWIRXFWIRWLPWIDXEWCX
+      GVIUOVFUPAVLVMGWTAGVKRZGVLRAWGXHNGFVCVBGVKCVDVBUPWDVMDXBGWNVETVFUEUFXDBVO
+      EVMFJUTTVJ $.
+  $}
+
+  ${
+    $d ., z $.  $d S z $.  $d T z $.  $d W z $.  $d X z $.
+    ocvunitext.v $e |- V = ( Base ` W ) $.
+    ocvunitext.ip $e |- ., = ( .i ` W ) $.
+    ocvunitext.t $e |- T = ( ( LSpan ` W ) ` S ) $.
+    ocvunitext.w $e |- ( ph -> W e. CPreHil ) $.
+    ocvunitext.s $e |- ( ph -> S C_ V ) $.
+    ocvunitext.p $e |- ( ph -> T e. dom ( proj ` W ) ) $.
+    ocvunitext.x $e |- ( ph -> X e. ( V \ T ) ) $.
+    $( Extend a projectable span by one orthogonal unit vector.  Subtract the
+       projection from the new generator and normalize the nonzero residual.
+       Adjoining this unit vector to the original generating set gives
+       precisely the same span.  The original generators need not be
+       independent or finite.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    ocvunitext $p |- ( ph -> E. z e. ( ( ocv ` W ) ` T ) ( ( z ., z ) = 1 /\ (
+      ( LSpan ` W ) ` ( S u. { z } ) ) = ( ( LSpan ` W ) ` ( S u. { X } ) ) ) )
+      $=
+      ( wceq cfv wcel syl eqid cv co c1 csn cun clspn wa cpj csg cnm cdiv cvsca
+      cocv id oveq12d eqeq1d sneq uneq2d fveq2d anbi12d clmod clss csca cphlmod
+      cbs ccph cphl wss cphphl lspssv syl2anc eqsstrid jca cc0 wne cgrp lmodgrp
+      ocvlss cdif eldifi prjres simpld sseldd grpsubcl syl3anc cphnmcl cngp c0g
+      cphngp wn eldifn nelne2 necomd wb grpsubeq0 necon3bid mpbird nmne0 simprd
+      cphreccl lssvscl c2 cexp cnvc ccvs cphnvc cclm cdr clvec cphlvec lvecdrng
+      cphclm iscvs sylibr elind ncvslsp1 simp1d simp2d oveq1d sq1 eqtrdi eqtr3d
+      nmsq simp3d snssd lspun 3eqtr4d cmrc cmre lssmre csubg lsssssubg ablnncan
+      cabl lmodabl eqeltrd mrclsp fveq1d eqtrid eleqtrd mrcsubad rspcedvdw
+      eqtr4d ) ABUAZUUDEUBZUCPZCUUDUDZUEZGUFQZQZCHUDUEZUUIQZPZUGUCHHDGUHQQQZGUI
+      QZUBZGUJQZQZUKUBZUUPGULQZUBZUVAEUBZUCPZCUVAUDZUEZUUIQZUULPZUGBUVADGUMQZQZ
+      UUDUVAPZUUFUVCUUMUVGUVJUUEUVBUCUVJUUDUVAUUDUVAEUVJUNZUVKUOUPUVJUUJUVFUULU
+      VJUUHUVEUUIUVJUUGUVDCUUDUVAUQURUSUPUTAGVARZUVIGVBQZRZUGUUSGVCQZVEQZRZUUPU
+      VIRZUGUVAUVIRAUVLUVNAGVFRZUVLLGVDSZAGVGRZDFVHUVNAUVSUWALGVISZADCUUIQZFKAU
+      VLCFVHZUWCFVHUVTMCUUIFGIUUITZVJVKVLZDUVMUVHFGIUVHTUVMTZVRVKVMAUVQUVRAUVSU
+      URUVPRZUURVNVOZUVQLAUVSUUPFRZUWHLAGVPRZHFRZUUNFRZUWJAUVLUWKUVTGVQSZAHFDVS
+      RZUWLOHFDVTSZADFUUNUWFAUUNDRZUVRADFGHIUWBNUWPWAZWBZWCZFGUUOHUUNIUUOTZWDWE
+      ZUUPUVOEUVPUUQFGIJUUQTZUVOTZUVPTZWFVKAGWGRZUWJUUPGWHQZVOZUWIAUVSUXFLGWISU
+      XBAUXHHUUNVOAUUNHAUWQHDRWJZUUNHVOUWSAUWOUXIOHFDWKSUUNHDWLVKWMAUUPUXGHUUNA
+      UWKUWLUWMUUPUXGPHUUNPWNUWNUWPUWTFGUUOHUUNUXGIUXGTZUXAWOWEWPWQZUUPGUUQFUXG
+      IUXCUXJWRWEUURUVOUVPGUXDUXEWTWEZAUWQUVRUWRWSVMUVPUVMUUTUVIUVOGUUSUUPUXDUU
+      TTUXEUWGXAVKAUVCUVGAUVAUUQQZXBXCUBZUVBUCAUVSUVAFRZUXNUVBPLAUXOUXMUCPZUVDU
+      UIQZUUPUDZUUIQZPZAUUQFGUUPUVAIUXCUVATAXDXEGAUVSGXDRLGXFSAGXGRZUVOXHRZUGGX
+      ERAUYAUYBAUVSUYALGXLSAGXIRZUYBAUVSUYCLGXJSUVOGUXDXKSVMGXMXNXOUXBUXKUXLXPZ
+      XQZUVAEUUQFGIJUXCYCVKAUXNUCXBXCUBUCAUXMUCXBXCAUXOUXPUXTUYDXRXSXTYAYBAUVFC
+      UXRUEZUUIQZUULAUWCUXQUEZUUIQZUWCUXSUEZUUIQZUVFUYGAUYHUYJUUIAUXQUXSUWCAUXO
+      UXPUXTUYDYDURUSAUVLUWDUVDFVHUVFUYIPUVTMAUVAFUYEYECUVDUUIFGIUWEYFWEAUVLUWD
+      UXRFVHUYGUYKPUVTMAUUPFUXBYECUXRUUIFGIUWEYFWEYGAUUKUVMYHQZQUYFUYLQUULUYGAU
+      VMCGUYLFHUUPIUYLTZAUVLUVMFYIQRUVTFUVMGIUWGYJSAUVLUVMGYKQVHUVTUVMGUWGYLSMU
+      WPUXBAHUUPUUOUBZDCUYLQZAUYNUUNDAFGUUOHUUNIUXAAUVLGYNRUVTGYOSUWPUWTYMUWSYP
+      ADUWCUYOKACUUIUYLAUVLUUIUYLPUVTUVMUYLUUIGUWGUWEUYMYQSZYRYSYTUUAAUUKUUIUYL
+      UYPYRAUYFUUIUYLUYPYRYGUUCVMUUB $.
+  $}
+
+  ${
+    $d B f g j k $.  $d B g i j k $.  $d F f g j k $.  $d F g i j k $.
+    $d N f g j k $.  $d N g i j k $.  $d S f g j k $.  $d S g i j k $.
+    $d f g j k ph $.  $d i j k ph $.
+    mrcfiext.n $e |- N = ( mrCls ` C ) $.
+    mrcfiext.c $e |- ( ph -> C e. ( Moore ` V ) ) $.
+    mrcfiext.f $e |- ( ph -> F C_ ~P V ) $.
+    mrcfiext.b $e |- ( ph -> B e. F ) $.
+    mrcfiext.s $e |- ( ph -> S C_ V ) $.
+    mrcfiext.i $e |- ( ph -> S e. Fin ) $.
+    mrcfiext.step $e |- ( ( ph /\ f e. F /\ k e. ( S \ ( N ` f ) ) ) -> E. g e.
+      F ( N ` g ) = ( N ` ( f u. { k } ) ) ) $.
+    $( Extend an admissible set to represent the closure obtained by adding
+       finitely many generators.  It suffices to update an admissible
+       representative when the next generator lies outside its closure.
+       Representatives may change at every step.  No exchange law is needed.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    mrcfiext $p |- ( ph -> E. g e. F ( N ` g ) = ( N ` ( B u. S ) ) ) $=
+      ( cfv wceq syl vi vj cv cun wrex c0 csn uneq2 fveq2d eqeq2d rexbidv fveq2
+      eqeq1d un0 fveq2i eqcomi a1i rspcedvdw cdif wcel wa cbvrexvw biimpi simpl
+      wss simpr cmre cpw sseldd elpwid mrcssidd snssd unssd ssun1 uneq1d eldifi
+      mressmrcd mrcun syl3anc sstrd 3eqtr4d unass eqtrdi eqtr3d w3a eldifd 3jca
+      id wn mpbid pm2.61dan rexlimdvaa syl5 findcard2d ) AFUCZIRZBUAUCZUDZIRZSZ
+      FHUEWPBUFUDZIRZSZFHUEWPBUBUCZUDZIRZSZFHUEZWPBXDGUCZUGZUDZUDZIRZSZFHUEZWPB
+      DUDZIRZSZFHUEUAUBGDWQUFSZWTXCFHXSWSXBWPXSWRXAIWQUFBUHUIUJUKWQXDSZWTXGFHXT
+      WSXFWPXTWRXEIWQXDBUHUIUJUKWQXKSZWTXNFHYAWSXMWPYAWRXLIWQXKBUHUIUJUKWQDSZWT
+      XRFHYBWSXQWPYBWRXPIWQDBUHUIUJUKAXCBIRZXBSZFBHWOBSWPYCXBWOBIULUMNYDAXBYCXA
+      BIBUNUOUPUQURXHEUCZIRZXFSZEHUEZAXDDVEZXIDXDUSUTZVAZVAZXOXHYHXGYGFEHWOYESZ
+      WPYFXFWOYEIULZUMVBVCYLYGXOEHYLYEHUTZYGVAZVAZXIYFUTZXOYQYRVAZXNYFXMSFYEHYM
+      WPYFXMYNUMYSYQYOYQYRVDZYQYPYOYLYPVFZYOYGVDTZTYSYEXJUDZIRZYFXMYSCUUCYEIJYS
+      ACJVGRUTZYSYQAYTYQYLAYLYPVDZAYKVDTZTLTKYSYEXJYFYSYQYEYFVEYTYQCYEIJYQAUUEU
+      UGLTZKYQYEJYQHJVHZYEYQAHUUIVEZUUGMTUUBVIVJZVKTYSXIYFYQYRVFVLVMYEUUCVEYSYE
+      XJVNUQVQYSYQUUDXMSZYTYQUUDXEXJUDZIRZXMYQYFXJIRZUDZIRZXFUUOUDZIRZUUDUUNYQU
+      UPUURIYQYFXFUUOYQYPYGUUAYOYGVFTVOUIYQUUEYEJVEXJJVEZUUDUUQSUUHUUKYQXIJYQDJ
+      XIYQADJVEUUGOTZYQYJXIDUTZYQYLYJUUFYLYKYJAYKVFZYIYJVFTTXIDXDVPTZVIVLZCYEIX
+      JJKVRVSYQUUEXEJVEUUTUUNUUSSUUHYQBXDJYQABJVEUUGABJAHUUIBAAUUJAWHMTNVIVJTYQ
+      XDDJYQYLYIUUFYLYKYIUVCYIYJVDTTUVAVTVMUVECXEIXJJKVRVSWAUUMXLIBXDXJWBUOWCZT
+      WDURYQYRWIZVAZWPUUDSZFHUEZXOUVHAYOXIDYFUSUTZWEUVJUVHAYOUVKUVHYQAYQUVGVDZU
+      UGTUVHYQYOUVLUUBTUVHXIDYFUVHYQUVBUVLUVDTYQUVGVFWFWGQTUVHUVIXNFHUVHUUDXMWP
+      UVHYQUULUVLUVFTUJUKWJWKWLWMPWN $.
+  $}
+
+  ${
+    $d ., b f g i j k t u z $.  $d B f g i j k t z $.  $d S f g i j k t z $.
+    $d V f g i j k t z $.  $d W f g i j k t z $.  $d f g i j k ph z $.
+    fiorthsp.v $e |- V = ( Base ` W ) $.
+    fiorthsp.ip $e |- ., = ( .i ` W ) $.
+    fiorthsp.w $e |- ( ph -> W e. CPreHil ) $.
+    fiorthsp.s $e |- ( ph -> S e. ( Fin i^i ~P V ) ) $.
+    fiorthsp.b $e |- ( ph -> B e. ( Fin i^i ~P V ) ) $.
+    fiorthsp.on $e |- ( ( ph /\ i e. B /\ j e. B ) -> ( i ., j ) = if ( i = j ,
+      1 , 0 ) ) $.
+    $( Finite orthonormal extension in a subcomplex pre-Hilbert space.  Keep
+       every vector of the initial orthonormal set while enlarging its span by
+       any finite set of generators.  The resulting orthonormal set is finite
+       and spans exactly the requested subspace.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    fiorthsp $p |- ( ph -> E. t e. ( Fin i^i ~P V ) ( ( B C_ t /\ A. i e. t A.
+      j e. t ( i ., j ) = if ( i = j , 1 , 0 ) ) /\ ( ( LSpan ` W ) ` t ) = ( (
+      LSpan ` W ) ` ( B u. S ) ) ) ) $=
+      ( wceq cc0 wa wcel syl vg vu vb vf vk vz cv clss cfv cmrc cun wss co wral
+      c1 cif cfn cpw crab wrex clspn eqid clmod cmre ccph cphlmod lssmre ssrab2
+      cin inss2 sstri a1i ssid 3expib ralrimivv jca oveq1d eqeq1d ifbid eqeq12d
+      ralbidv cbvralvw oveq2d eqeq2d ralbii bitri anbi2i sseq2d raleqdv anbi12d
+      id raleqbidv bitrid elrab sylibr elin2d elpwid elin1d cdif csn cocv simpl
+      simpr simpld cphphl filspprj eldifi sseldd wn eldifn mrclsp fveq1d eleq2d
+      sylib cphl mtbird eldifd ocvunitext fveq2 snfi unfid sselid mpbird simprd
+      ocvss syl2anc ocvi eqtr4d ax-1ne0 3netr4d oveq2 necon3i ifnefalse ralunsn
+      wb wne ralrimiva rspcedvdw rexlimdvaa mpd snssd unssd elpwg rspa csca c0g
+      elind ssun1 sstrdi lspssid cphclm cphorthcom syl3anc mpbid necomd iftruei
+      cclm clm0 3eqtr3d 3impb mrcfiext 3eqtr4d ) AUAUGZIUHUIZUJUIZUIZCDUKZUVEUI
+      ZPZUACBUGZULZUBUGZUCUGZGUMZUVLUVMPZUOQUPZPZUCUVJUNZUBUVJUNZRZBUQHURZVIZUS
+      ZUTUVKEUGZFUGZGUMZUWDUWEPZUOQUPZPZFUVJUNZEUVJUNZRZUVJIVAUIZUIZUVGUWMUIZPZ
+      RZBUWBUTZACUVDDUDUAUEUWCUVEHUVEVBZAIVCSZUVDHVDUISAIVESZUWTLIVFTZHUVDIJUVD
+      VBZVGTUWCUWAULAUWCUWBUWAUVTBUWBVHUQUWAVJVKVLACUWBSZCCULZUWIFCUNZECUNZRZRC
+      UWCSAUXDUXHNAUXEUXGUXEACVMVLAUWIEFCCAUWDCSUWECSUWIOVNVOVPVPUVTUXHBCUWBUVT
+      UWLUVJCPZUXHUVSUWKUVKUVSUWDUVMGUMZUWDUVMPZUOQUPZPZUCUVJUNZEUVJUNUWKUVRUXN
+      UBEUVJUVLUWDPZUVQUXMUCUVJUXOUVNUXJUVPUXLUXOUVLUWDUVMGUXOWKZVQUXOUVOUXKUOQ
+      UXOUVLUWDUVMUXPVRVSVTWAWBUXNUWJEUVJUXMUWIUCFUVJUVMUWEPZUXJUWFUXLUWHUXQUVM
+      UWEUWDGUXQWKZWCUXQUXKUWGUOQUXQUVMUWEUWDUXRWDVSVTWBWEWFWGZUXIUVKUXEUWKUXGU
+      XIUVJCCUXIWKZWHUXIUWJUXFEUVJCUXTUXIUWIFUVJCUXTWIWLWJWMWNWOADHAUQUWADMWPWQ
+      ZAUQUWADMWRAUDUGZUWCSZUEUGZDUYBUVEUIZWSSZUVFUYBUYDWTUKZUVEUIZPZUAUWCUTZAU
+      YCUYFRZRZUFUGZUYMGUMZUOPZUYBUYMWTZUKZUWMUIZUYGUWMUIZPZRZUFUYBUWMUIZIXAUIZ
+      UIZUTUYJUYLUFUYBVUBGHIUYDJKVUBVBUYLAUXAAUYKXBZLTUYLUYBHUYLUQUWAUYBUYLUYBU
+      WBSZCUYBULZUWIFUYBUNZEUYBUNZRZUYLUYCVUFVUJRUYLUYKUYCAUYKXCZUYCUYFXBTUVTVU
+      JBUYBUWBUVTUWLUVJUYBPZVUJUXSVULUVKVUGUWKVUIVULUVJUYBCVULWKZWHVULUWJVUHEUV
+      JUYBVUMVULUWIFUVJUYBVUMWIWLWJWMWNXNZXDZWPWQZUYLUYBHIJUYLAIXOSZVUEAUXAVUQL
+      IXETTVUPUYLUQUWAUYBVUOWRZXFUYLUYDHVUBUYLDHUYDUYLADHULVUEUYATUYLUYFUYDDSUY
+      LUYKUYFVUKUYCUYFXCTZUYDDUYEXGTXHUYLUYDVUBSUYDUYESZUYLUYFVUTXIVUSUYDDUYEXJ
+      TUYLVUBUYEUYDUYLUYBUWMUVEUYLAUWMUVEPZVUEAUWTVVAUXBUVDUVEUWMIUXCUWMVBZUWSX
+      KTZTXLXMXPXQXRUYLVUAUYJUFVUDUYLUYMVUDSZVUARZRZUYIUYQUVEUIZUYHPUAUYQUWCUVC
+      UYQPUVFVVGUYHUVCUYQUVEXSVRVVFUYQUWBSZCUYQULZUWIFUYQUNZEUYQUNZRZRUYQUWCSVV
+      FVVHVVLVVFUQUWAUYQVVFUYBUYPVVFUYLUYBUQSUYLVVEXBZVURTUYPUQSVVFUYMXTVLYAZVV
+      FUYQUWASZUYQHULZVVFUYBUYPHVVFUYLUYBHULZVVMVUPTVVFUYMHVVFVUDHUYMVUBVUCHIJV
+      UCVBZYEVVFVVEVVDUYLVVEXCZVVDVUAXBTZYBZUUAUUBVVFUYQUQSVVOVVPYOVVNUYQHUQUUC
+      TYCUUGVVFVVIVVKVVFCUYBUYQVVFUYLVUGVVMUYLVUGVUIUYLVUFVUJVUNYDZXDTUYBUYPUUH
+      UUIVVFVVKVVJEUYBUNZUYMUWEGUMZUYMUWEPZUOQUPZPZFUYQUNZRZVVFVWCVWHVVFVVJEUYB
+      VVFUWDUYBSZRZVVJVUHUWDUYMGUMZUWDUYMPZUOQUPZPZRZVWKVUHVWOVWKVUIVWJVUHVWKUY
+      LVUIVWKVVFUYLVVFVWJXBZVVMTZUYLVUGVUIVWBYDTVVFVWJXCZVUHEUYBUUDYFVWKVWLQVWN
+      VWKUYMUWDGUMZQPZVWLQPZVWKVWTIUUEUIZUUFUIZQVWKVVDUWDVUBSVWTVXDPVWKVVFVVDVW
+      QVVTTVWKUYBVUBUWDVWKUYLUYBVUBULZVWRUYLUWTVVQVXEUYLAUWTVUEUXBTVUPUYBUWMHIJ
+      VVBUUJYFZTVWSXHUYMUWDVUBVXCGVUCHIVXDJKVXCVBZVXDVBZVVRYGYFVWKAQVXDPZVWKVVF
+      AVWQVVFUYLAVVMVUETZTZAIUUQSZVXIAUXAVXLLIUUKTVXCIVXGUURTZTYHZVWKUXAUYMHSZU
+      WDHSVXAVXBYOVWKAUXAVXKLTVWKVVFVXOVWQVWATZVWKUYBHUWDVWKUYLVVQVWRVUPTVWSXHU
+      YMUWDGHIKJUULUUMUUNVWKUWDUYMYPVWNQPVWKUYMUWDVWKUYNVWTYPUYMUWDYPVWKUOQUYNV
+      WTUOQYPZVWKYIVLVWKVVFUYOVWQVVFUYOUYTVVFVVEVUAVVSVVDVUAXCTZXDZTVXNYJUYMUWD
+      UYNVWTUYMUWDUYMGYKYLTUUOUWDUYMUOQYMTYHVPVWKVXOVVJVWPYOVXPUWIVWOFUYBUYMHUW
+      EUYMPZUWFVWLUWHVWNVXTUWEUYMUWDGVXTWKZWCVXTUWGVWMUOQVXTUWEUYMUWDVYAWDVSVTY
+      NTYCYQVVFVWHVWGFUYBUNZUYNUYMUYMPZUOQUPZPZRZVVFVYBVYEVVFVWGFUYBVVFUWEUYBSZ
+      RZVWDQVWFVYHVWDVXDQVYHVVDUWEVUBSVWDVXDPVYHVVFVVDVVFVYGXBZVVTTVYHUYBVUBUWE
+      VYHUYLVXEVYHVVFUYLVYIVVMTVXFTVVFVYGXCXHUYMUWEVUBVXCGVUCHIVXDJKVXGVXHVVRYG
+      YFVYHAVXIVYHVVFAVYIVXJTVXMTYHZVYHUYMUWEYPZVWFQPVYHUYNVWDYPVYKVYHUOQUYNVWD
+      VXQVYHYIVLVYHVVFUYOVYIVXSTVYJYJUYMUWEUYNVWDUYMUWEUYMGYKYLTUYMUWEUOQYMTYHY
+      QVVFUYNUOVYDVXSVYDUOPVVFVYCUOQUYMVBUUPVLYHVPVVFVXOVWHVYFYOVWAVWGVYEFUYBUY
+      MHVXTVWDUYNVWFVYDVXTUWEUYMUYMGVYAWCVXTVWEVYCUOQVXTUWEUYMUYMVYAWDVSVTYNTYC
+      VPVVFVXOVVKVWIYOVWAVVJVWHEUYBUYMHVWMUWIVWGFUYQVWMUWFVWDUWHVWFVWMUWDUYMUWE
+      GVWMWKZVQVWMUWGVWEUOQVWMUWDUYMUWEVYLVRVSVTWAYNTYCVPVPUVTVVLBUYQUWBUVTUWLU
+      VJUYQPZVVLUXSVYMUVKVVIUWKVVKVYMUVJUYQCVYMWKZWHVYMUWJVVJEUVJUYQVYNVYMUWIFU
+      VJUYQVYNWIWLWJWMWNWOVVFUYRUYSVVGUYHVVFUYOUYTVXRYDVVFUYQUWMUVEVVFAVVAVXJVV
+      CTZXLVVFUYGUWMUVEVYOXLUUSYRYSYTUUTUVAAUVIUWRUAUWCAUVCUWCSZUVIRZRZUWQCUVCU
+      LZUWIFUVCUNZEUVCUNZRZUVCUWMUIZUWOPZRBUVCUWBUVJUVCPZUWLWUBUWPWUDWUEUVKVYSU
+      WKWUAWUEUVJUVCCWUEWKZWHWUEUWJVYTEUVJUVCWUFWUEUWIFUVJUVCWUFWIWLWJZWUEUWNWU
+      CUWOUVJUVCUWMXSVRWJVYRUVCUWBSZWUBVYRVYPWUHWUBRVYRVYQVYPAVYQXCZVYPUVIXBTUV
+      TWUBBUVCUWBUVTUWLWUEWUBUXSWUGWMWNXNZXDVYRWUBWUDVYRWUHWUBWUJYDVYRUVFUVHWUC
+      UWOVYRVYQUVIWUIVYPUVIXCTVYRUVCUWMUVEVYRAVVAAVYQXBVVCTZXLVYRUVGUWMUVEWUKXL
+      UVBVPYRYSYT $.
+  $}
+
+  ${
+    $d F k $.  $d I k $.  $d J k $.  $d M k $.  $d N k $.  $d P k $.  $d Y k $.
+    $d k ph $.
+    lmhmgsumpiv.f $e |- ( ph -> F e. ( M LMHom N ) ) $.
+    lmhmgsumpiv.i $e |- ( ph -> I e. _V ) $.
+    lmhmgsumpiv.j $e |- ( ph -> J e. I ) $.
+    lmhmgsumpiv.p $e |- ( ph -> P : I --> ( Base ` ( Scalar ` M ) ) ) $.
+    lmhmgsumpiv.y $e |- ( ph -> Y e. ( Base ` N ) ) $.
+    lmhmgsumpiv.fs $e |- ( ph -> ( k e. I |-> ( ( P ` k ) ( .s ` M ) X ) )
+      finSupp ( 0g ` M ) ) $.
+    lmhmgsumpiv.x $e |- ( ( ph /\ k e. I ) -> X e. ( Base ` M ) ) $.
+    lmhmgsumpiv.val $e |- ( ( ph /\ k e. I ) -> ( F ` X ) = if ( k = J , Y , (
+      0g ` N ) ) ) $.
+    $( A linear map supported on one generator of a weighted family extracts
+       its coefficient, multiplied by the image of that generator.  The source
+       and target may be different modules over a noncommutative ring, and only
+       the weighted vector family needs finite support.  (Contributed by Zhi
+       Wang, 1-Dec-2026.) $)
+    lmhmgsumpiv $p |- ( ph -> ( F ` ( M gsum ( k e. I |-> ( ( P ` k ) ( .s ` M
+      ) X ) ) ) ) = ( ( P ` J ) ( .s ` N ) Y ) ) $=
+      ( cfv eqid cvsca cmpt cgsu wceq c0g cif csca cbs cvv ffvelcdmda lmhmwgsum
+      cv co wcel wa simpr fveq2d simpl iftrued eqtrd oveq12d eqtr4d wn iffalsed
+      oveq2d clmod clmhm lmhmlmod2 lmhmsca eleqtrrd lmodvs0 pm2.61dan mpteq2dva
+      syl syl2anc cgrp cmnd lmodgrp grpmnd lmodvscl syl3anc gsummptif1n0 3eqtrd
+      ffvelcdmd ) AGCECULZBSZIGUASZUMUBUCUMDSHCEWFIDSZHUASZUMZUBZUCUMHCEWEFUDZF
+      BSZJWIUMZHUESZUFZUBZUCUMWNAWFGUGSZWGWIGUHSZCDEGHWRUHSZUIIWSTWRTZWTTWGTWIT
+      ZKLAEWTWEBNUJZQPUKAWKWQHUCACEWJWPAWEEUNZUOZWLWJWPUDXEWLUOZWJWNWPXFWFWMWHJ
+      WIXFWEFBXEWLUPZUQXFWHWLJWOUFZJXFXEWHXHUDZXEWLURRVNXFWLJWOXGUSUTVAXFWLWNWO
+      XGUSVBXEWLVCZUOZWJWOWPXKWJWFWOWIUMZWOXKWHWOWFWIXKWHXHWOXKXEXIXEXJURZRVNXK
+      WLJWOXEXJUPZVDUTVEXKHVFUNZWFHUGSZUHSZUNXLWOUDXKAXOXKXEAXMAXDURVNZADGHVGUM
+      UNZXOKGHDVHVNZVNXKWFWTXQXKXEWFWTUNXMXCVNXKAXQWTUDXRAXPWRUHAXSXPWRUDKGHDWR
+      XPXAXPTZVIVNUQZVNVJWIXPXQHWFWOYAXBXQTZWOTZVKVOUTXKWLWNWOXNVDVBVLVMVEAWNCW
+      QHEUIFWOYDAHVPUNZHVQUNAXOYEXTHVRVNHVSVNLMWQTAXOWMXQUNJHUHSZUNWNYFUNXTAWMW
+      TXQAEWTFBNMWDYBVJOWMWIXPXQYFHJYFTYAXBYCVTWAWBWC $.
+  $}
+
+  ${
+    $d F c i j l $.  $d G c i $.  $d I c i j l $.  $d K c i j $.  $d R i $.
+    $d V i $.  $d W c i j l $.  $d X c i j $.  $d c i j l ph $.
+    lmdualexp.v $e |- V = ( Base ` W ) $.
+    lmdualexp.r $e |- R = ( Scalar ` W ) $.
+    lmdualexp.k $e |- K = ( Base ` R ) $.
+    lmdualexp.w $e |- ( ph -> W e. LMod ) $.
+    lmdualexp.i $e |- ( ph -> I e. Fin ) $.
+    lmdualexp.f $e |- ( ph -> F : I --> V ) $.
+    lmdualexp.x $e |- ( ph -> X e. ( ( LSpan ` W ) ` ( F " I ) ) ) $.
+    lmdualexp.g $e |- ( ( ph /\ j e. I ) -> ( G ` j ) e. ( W LMHom ( ringLMod `
+      R ) ) ) $.
+    lmdualexp.val $e |- ( ( ph /\ i e. I /\ j e. I ) -> ( ( G ` j ) ` ( F ` i )
+      ) = if ( i = j , ( 1r ` R ) , ( 0g ` R ) ) ) $.
+    $( Biorthogonal linear functionals recover the coefficients of every vector
+       in the span of a finite family.  Summing the corresponding multiples
+       reconstructs the vector.  The scalar ring need not be commutative or a
+       division ring.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    lmdualexp $p |- ( ph -> X = ( W gsum ( j e. I |-> ( ( ( G ` j ) ` X ) ( .s
+      ` W ) ( F ` j ) ) ) ) ) $=
+      ( vl vc cv cfv cvsca co cmpt cgsu wceq cmap wrex csca cbs cima clspn wcel
+      eqid feq23i sylib wss ssid a1i filspcoef mpbid fveq2i eqtri oveq1i rexeqi
+      wf sylibr simpr syl fveq2 oveq12d cbvmptv oveq2i eqtrdi cur crglmod simpl
+      fveq2d clmhm jca cvv cfn elexd elmaprd crg clmod lmodring ringidcl rlmbas
+      wa eleqtrdi c0g cfsupp ffvelcdmd lmodvscl syl3anc fvexd fsuppmptdm eleq2i
+      wbr cif 3jca rlm0 ifeq2d eqtrd lmhmgsumpiv cmulr rlmvsca ringridm syl2anc
+      w3a oveqi eqtr3d 3eqtrd oveq1d mpteq2dva oveq2d eqtr4d rexlimdvaa mpd ) A
+      KJUAGUAUCZUBUCZUDZYDEUDZJUEUDZUFZUGZUHUFZUIZUBHGUJUFZUKZKJDGKDUCZFUDZUDZY
+      OEUDZYHUFZUGZUHUFZUIZAYLUBJULUDZUMUDZGUJUFZUKZYNAKEGUNJUOUDUDUPUUFRAGUAEG
+      JKUBOAGIEVIZGJUMUDZEVIQGIGUUHEGUQZLURUSGGUTAGVAVBPVCVDYLUBYMUUEHUUDGUJHBU
+      MUDZUUDNBUUCUMMVEVFZVGVHVJAYLUUBUBYMAYEYMUPZYLWMZWMZKJDGYOYEUDZYRYHUFZUGZ
+      UHUFZUUAUUNKJCGCUCZYEUDZUUSEUDZYHUFZUGZUHUFZUURUUNKYKUVDUUNUUMYLAUUMVKZUU
+      LYLVKVLYJUVCJUHUACGYIUVBYDUUSUIYFUUTYGUVAYHYDUUSYEVMYDUUSEVMVNVOVPVQZUVCU
+      UQJUHCDGUVBUUPUUSYOUIZUUTUUOUVAYRYHUUSYOYEVMUUSYOEVMVNVOVPVQUUNYTUUQJUHUU
+      NDGYSUUPUUNYOGUPZWMZYQUUOYRYHUVIYQUVDYPUDUUOBVRUDZBVSUDZUEUDZUFZUUOUVIKUV
+      DYPUVIUUNKUVDUIUUNUVHVTZUVFVLWAUVIYECYPGYOJUVKUVAUVJUVIAUVHWMYPJUVKWBUFUP
+      UVIAUVHUVIUUNAUVNAUUMVTZVLZUUNUVHVKZWCSVLUVIAGWDUPUVPAGWEPWFVLUVQUVIGHYEV
+      IZGUUDYEVIUVIUUNUVRUVNUUNGHYEUUNUUMUULUVEUULYLVTVLWGZVLZGHGUUDYEUUIUUKURU
+      SUVIAUVJUVKUMUDZUPUVPAUVJHUWAABWHUPZUVJHUPAJWIUPZUWBOBJMWJVLZHBUVJNUVJUQZ
+      WKVLHUUJUWANBWLVFWNVLUVIUUNUVCJWOUDZWPXCUVNUUNCGUVCIWDUVBUWFUVCUQUUNAGWEU
+      PUVOPVLUUNUUSGUPZWMZUWCUUTHUPUVAIUPZUVBIUPUWHAUWCUWHUUNAUUNUWGVTZUVOVLZOV
+      LUWHGHUUSYEUWHUUNUVRUWJUVSVLUUNUWGVKZWQUWHGIUUSEUWHAUUGUWKQVLUWLWQUUTYHBH
+      IJUVALMYHUQNWRWSUUNJWOWTXAVLUVIUWGWMZUWIUVAUUHUPUWMGIUUSEUWMAUUGUWMUVIAUV
+      IUWGVTZUVPVLZQVLUVIUWGVKZWQIUUHUVALXBUSUWMUVAYPUDZUVGUVJBWOUDZXDZUVGUVJUV
+      KWOUDZXDUWMAUWGUVHXNUWQUWSUIUWMAUWGUVHUWOUWPUWMUVIUVHUWNUVQVLXETVLUWMUVGU
+      WRUWTUVJUWRUWTUIUWMBXFVBXGXHXIUVIUUOUVJBXJUDZUFZUVMUUOUXBUVMUIUVIUXAUVLUU
+      OUVJBXKXOVBUVIUWBUUOHUPUXBUUOUIUVIAUWBUVPUWDVLUVIGHYOYEUVTUVQWQHBUXAUVJUU
+      ONUXAUQUWEXLXMXPXQXRXSXTYAYBYC $.
+  $}
+
+  ${
+    $d ., i j k v $.  $d F i j v $.  $d G i k v $.  $d I i j k $.
+    $d V i j k v $.  $d W i j v $.  $d W t $.  $d X i j v $.  $d Y j $.
+    $d i j ph $.  $d ph t $.
+    ipdualres.v $e |- V = ( Base ` W ) $.
+    ipdualres.ip $e |- ., = ( .i ` W ) $.
+    ipdualres.w $e |- ( ph -> W e. CPreHil ) $.
+    ipdualres.i $e |- ( ph -> I e. Fin ) $.
+    ipdualres.f $e |- ( ph -> F : I --> V ) $.
+    ipdualres.g $e |- ( ph -> G : I --> V ) $.
+    ipdualres.x $e |- ( ph -> X e. ( ( LSpan ` W ) ` ( F " I ) ) ) $.
+    ipdualres.y $e |- ( ph -> Y e. V ) $.
+    ipdualres.on $e |- ( ( ph /\ i e. I /\ j e. I ) -> ( ( F ` i ) ., ( G ` j )
+      ) = if ( i = j , 1 , 0 ) ) $.
+    $( Resolve an inner product through two finite biorthogonal families.  Only
+       the first argument must belong to the span of the first family.  Neither
+       family has to be orthogonal to itself.  The scalar field may be a proper
+       subfield of the complex numbers.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    ipdualres $p |- ( ph -> ( X ., Y ) = sum_ j e. I ( ( X ., ( G ` j ) ) x. (
+      ( F ` j ) ., Y ) ) ) $=
+      ( vk vv vt co cv cfv cvsca csu cmul csca cmpt cgsu eqid ccph wcel cphlmod
+      cbs clmod syl wa crglmod clmhm cvv wceq simpr simpl fvexd eqeltrid mptexd
+      oveq2d mpteq2dv fvmptg syl2anc cphl cphphl ffvelcdmda phllmhm eqeltrd w3a
+      fveq2 c1 cc0 cif cur c0g simp1 simp3 jca fveq1d wf ffvelcdmd ipcl syl3anc
+      simp2 oveq1 eqtrd cclm cphclm clm1 clm0 ifeq12d 3eqtrd lmdualexp cima wss
+      clspn lspssv sseldd oveq1d mpteq2dva cfn elexd lmodvscl fsuppmptdm ipgsum
+      fimassd simpld ccnfld cress cphsca cc caddc cnfldbas cnfldadd cnfldex a1i
+      csubrg cphsubrg subrgss fmpttd subrgsubg subg0cl addlidd addridd gsumress
+      csubg cnfld0 eqtr4d gsumfsum 3jca cphass sumeq2dv ) AJKFUDZGJCUEZEUFZFUDZ
+      UUDDUFZIUGUFZUDZKFUDZCUHZGUUFUUGKFUDUIUDZCUHAUUCIUJUFZCGUUJUKZULUDZUUKAUU
+      CICGUUIUKZULUDZKFUDZUUOAJUUQKFAJICGJUUDUAGUBHUBUEZUAUEZEUFZFUDZUKZUKZUFZU
+      FZUUGUUHUDZUKZULUDUUQAUUMBCDUVDGUUMUQUFZHIJLUUMUMZUVIUMZAIUNUOZIURUOZNIUP
+      USZOPRAUUDGUOZUTZUVEUBHUUSUUEFUDZUKZIUUMVAUFVBUDZUVPUVOUVRVCUOUVEUVRVDZAU
+      VOVEUVPUBHUVQVCUVPAHVCUOAUVOVFZAHIUQUFVCLAIUQVGVHUSVIUAUUDUVCUVRGVCUVDUUT
+      UUDVDZUBHUVBUVQUWBUVAUUEUUSFUUTUUDEVTVJVKUVDUMVLVMZUVPIVNUOZUUEHUOZUVRUVS
+      UOUVPAUWDUWAAUVLUWDNIVOUSZUSZAGHUUDEQVPZUBUUEUUMUVRFHIUVJMLUVRUMZVQVMVRAB
+      UEZGUOZUVOVSZUWJDUFZUVEUFZUWMUUEFUDZUWJUUDVDZWAWBWCUWPUUMWDUFZUUMWEUFZWCU
+      WLUWNUWMUVRUFZUWOUWLUWMUVEUVRUWLUVPUVTUWLAUVOAUWKUVOWFZAUWKUVOWGWHZUWCUSW
+      IUWLUWMHUOZUWOUVIUOZUWSUWOVDUWLGHUWJDUWLAGHDWJUWTPUSAUWKUVOWNWKZUWLUWDUXB
+      UWEUXCUWLAUWDUWTUWFUSUXDUWLUVPUWEUXAUWHUSUWMUUEUUMFUVIHIUVJMLUVKWLWMUBUWM
+      UVQUWOHUVIUVRUUSUWMUUEFWOUWIVLVMWPTUWLUWPWAUWQWBUWRUWLAWAUWQVDZUWTAIWQUOZ
+      UXEAUVLUXFNIWRUSZUUMIUVJWSUSUSUWLAWBUWRVDZUWTAUXFUXHUXGUUMIUVJWTUSUSXAXBX
+      CAUVHUUPIULACGUVGUUIUVPUVFUUFUUGUUHUVPUVFJUVRUFZUUFUVPJUVEUVRUWCWIUVPJHUO
+      ZUUFUVIUOZUXIUUFVDUVPAUXJUWAADGXDZIXFUFZUFZHJAUVMUXLHXEUXNHXEUVNAGHDGPXPU
+      XLUXMHILUXMUMXGVMRXHUSZUVPUWDUXJUWEUXKUWGUXOUWHJUUEUUMFUVIHIUVJMLUVKWLWMZ
+      UBJUVQUUFHUVIUVRUUSJUUEFWOUWIVLVMWPXIXJVJWPXIAUURUUOVDKUUQFUDUUMCGKUUIFUD
+      UKULUDVDAUUIKUUMCFGHILUVJMUWFAGXKOXLZSACGUUPHVCUUIIWEUFUUPUMOUVPUVMUXKUUG
+      HUOZUUIHUOZUVPAUVMUWAUVNUSUXPAGHUUDDPVPZUUFUUHUUMUVIHIUUGLUVJUUHUMZUVKXMW
+      MZAIWEVGXNUYBXOXQWPAUUOXRUUNULUDZUUKAUUOXRUVIXSUDZUUNULUDUYCAUUMUYDUUNULA
+      UVLUUMUYDVDNUUMUVIIUVJUVKXTUSXIAUCGYAYBUVIUUNXRUYDVCVCWBYCYDUYDUMXRVCUOAY
+      EYFUXQAUVIXRYGUFUOZUVIYAXEZAUVLUYENUUMUVIIUVJUVKYHUSZUVIYAXRYCYIUSZACGUUJ
+      UVIUVPUWDUXSKHUOZUUJUVIUOUWGUYBUVPAUYIUWASUSZUUIKUUMFUVIHIUVJMLUVKWLWMZYJ
+      AUVIXRYPUFUOZWBUVIUOAUYEUYLUYGUVIXRYKUSUVIXRWBYQYLUSAUCUEZYAUOZUTZWBUYMYB
+      UDUYMVDUYMWBYBUDUYMVDUYOUYMAUYNVEZYMUYOUYMUYPYNWHYOYRAGUUJCOUVPUVIYAUUJUV
+      PAUYFUWAUYHUSUYKXHYSWPWPAGUUJUULCUVPUVLUXKUXRUYIVSUUJUULVDUVPAUVLUWANUSUV
+      PUXKUXRUYIUXPUXTUYJYTUUFUUGKUUHUUMFUVIHIMLUVJUVKUYAUUAVMUUBWP $.
+  $}
+
+  ${
+    $d B x $.  $d S x $.  $d W x $.  $d ph x $.
+    lspsepbas.v $e |- V = ( Base ` W ) $.
+    lspsepbas.s $e |- S = ( ( LSpan ` W ) ` B ) $.
+    lspsepbas.w $e |- ( ph -> W e. LVec ) $.
+    lspsepbas.b $e |- ( ph -> B C_ V ) $.
+    lspsepbas.t $e |- ( ( ph /\ x e. B ) -> T e. ( LSubSp ` W ) ) $.
+    lspsepbas.d $e |- ( ( ph /\ x e. B ) -> ( B \ { x } ) C_ T ) $.
+    lspsepbas.n $e |- ( ( ph /\ x e. B ) -> -. x e. T ) $.
+    $( A set of vectors is a basis of its span if each generator can be
+       separated from all the others by a subspace.  A different separating
+       subspace may be used for each generator.  No finiteness assumption is
+       needed.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    lspsepbas $p |- ( ph -> B e. ( LBasis ` ( W |`s S ) ) ) $=
+      ( cfv wcel wss wceq syl eqid cress co clbs cbs clspn cv csn cdif wral w3a
+      wn clmod clvec lveclmod lspssid syl2anc sseqtrrdi lspcl eqeltrid ressbas2
+      clss lssss sseqtrd lsslsp syl3anc eqtr4di eqtrd simpl difss sstrid lspssp
+      wa eqsstrd ssneldd ralrimiva 3jca wb lsslvec islbs2 mpbird ) ACGDUAUBZUCO
+      ZPZCWAUDOZQZCWAUEOZOZWDRZBUFZCWIUGZUHZWFOZPUKZBCUIZUJZAWEWHWNACDWDACCGUEO
+      ZOZDAGULPZCFQZCWQQAGUMPZWRJGUNSZKCWPFGHWPTZUOUPIUQZADFQZDWDRADGVAOZPZXDAD
+      WQXEIAWRWSWQXEPXAKXECWPFGHXETZXBURUPUSZXEDFGHXGVBSDFWAGWATZHUTSZVCAWGDWDA
+      WGWQDAWRXFCDQZWGWQRXAXHXCDCXEWPWFGWAXIXBWFTZXGVDVEIVFXJVGAWMBCAWICPZVLZWL
+      EWIXNWLWKWPOZEXNWRXFWKDQWLXORXNAWRAXMVHZXASZXNAXFXPXHSXNWKCDCWJVIXNAXKXPX
+      CSVJDWKXEWPWFGWAXIXBXLXGVDVEXNWREXEPWKEQXOEQXQLMXEWKEWPGXGXBVKVEVMNVNVOVP
+      AWAUMPZWCWOVQAWTXFXRJXHXEDGWAXIXGVRUPBCWBWFWDWAWDTWBTXLVSSVT $.
+  $}
+
+  ${
+    $d ., t $.  $d B x y $.  $d S x $.  $d V t $.  $d W t y $.  $d W x y $.
+    $d Y t y $.  $d ph x y $.
+    ipsepbas.v $e |- V = ( Base ` W ) $.
+    ipsepbas.ip $e |- ., = ( .i ` W ) $.
+    ipsepbas.s $e |- S = ( ( LSpan ` W ) ` B ) $.
+    ipsepbas.w $e |- ( ph -> W e. PreHil ) $.
+    ipsepbas.b $e |- ( ph -> B C_ V ) $.
+    ipsepbas.y $e |- ( ( ph /\ x e. B ) -> Y e. V ) $.
+    ipsepbas.n $e |- ( ( ph /\ x e. B ) -> ( x ., Y ) =/= ( 0g ` ( Scalar ` W )
+      ) ) $.
+    ipsepbas.o $e |- ( ( ph /\ x e. B /\ y e. ( B \ { x } ) ) -> ( y ., Y ) = (
+      0g ` ( Scalar ` W ) ) ) $.
+    $( Pairings can certify an algebraic basis of its span.  For each generator
+       choose a vector pairing nontrivially with that generator and trivially
+       with every other one.  The test vectors need not come from the
+       generating set, and the set may be infinite.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    ipsepbas $p |- ( ph -> B e. ( LBasis ` ( W |`s S ) ) ) $=
+      ( cfv wcel syl vt csn cocv cphl clvec phllvec cv wa clss simpl snssd eqid
+      wss ocvlss syl2anc cdif co csca c0g wceq w3a simpr eldifi sseldd 3expa wb
+      wral oveq2 eqeq1d ralsng mpbird 3jca elocv sylibr ssrdv neneqd snidg ocvi
+      ex mtod lspsepbas ) ABDEIUBZHUCRZRZGHJLAHUDSZHUESMHUFTNABUGZDSZUHZWEWBGUM
+      ZWDHUIRZSWHAWEAWGUJZMTWHIGOUKZWBWJWCGHJWCULZWJULUNUOWHCDWFUBZUPZWDWHCUGZW
+      OSZWPWDSZWHWQUHZWIWPGSZWPUAUGZFUQZHURRZUSRZUTZUAWBVGZVAWRWSWIWTXFWSWHWIWH
+      WQUJZWLTWSDGWPWSADGUMWSWHAXGWKTNTWSWQWPDSWHWQVBWPDWNVCTVDWSXFWPIFUQZXDUTZ
+      AWGWQXIQVEWSIGSZXFXIVFWSWHXJXGOTXEXIUAIGXAIUTXBXHXDXAIWPFVHVIVJTVKVLUAWPW
+      BXCFWCGHXDJKXCULZXDULZWMVMVNVSVOWHWFWDSZWFIFUQZXDUTZWHXNXDPVPWHXMXOWHXMUH
+      ZXMIWBSZXOWHXMVBXPWHXQWHXMUJWHXJXQOIGVQTTWFIWBXCFWCGHXDJKXKXLWMVRUOVSVTWA
+      $.
+  $}
+
+  ${
+    $d ., j k $.  $d F j k $.  $d G j $.  $d I i j k $.  $d J i j k $.
+    $d T k $.  $d U j k $.  $d V j k $.  $d W j k $.  $d i j k ph $.
+    iptrsum.v $e |- V = ( Base ` W ) $.
+    iptrsum.ip $e |- ., = ( .i ` W ) $.
+    iptrsum.w $e |- ( ph -> W e. CPreHil ) $.
+    iptrsum.i $e |- ( ph -> I e. Fin ) $.
+    iptrsum.j $e |- ( ph -> J e. Fin ) $.
+    iptrsum.f $e |- ( ph -> F : I --> V ) $.
+    iptrsum.g $e |- ( ph -> G : I --> V ) $.
+    iptrsum.u $e |- ( ph -> U : J --> V ) $.
+    iptrsum.t $e |- ( ph -> T : J --> V ) $.
+    iptrsum.on $e |- ( ( ph /\ k e. J /\ j e. J ) -> ( ( U ` k ) ., ( T ` j ) )
+      = if ( k = j , 1 , 0 ) ) $.
+    iptrsum.sp $e |- ( ( ph /\ i e. I ) -> ( F ` i ) e. ( ( LSpan ` W ) ` ( U "
+      J ) ) ) $.
+    iptrsum.c $e |- ( ( ph /\ j e. J ) -> C e. RR ) $.
+    iptrsum.bd $e |- ( ( ph /\ j e. J ) -> ( Re ` sum_ i e. I ( ( ( F ` i ) .,
+      ( T ` j ) ) x. ( ( U ` j ) ., ( G ` i ) ) ) ) <_ C ) $.
+    $( Bound the real trace pairing of two finite families by summing the
+       directional bounds of a biorthogonal system.  The directional bounds may
+       vary and have either sign.  Only the first family must lie in the
+       synthesis span.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    iptrsum $p |- ( ph -> ( Re ` sum_ i e. I ( ( F ` i ) ., ( G ` i ) ) ) <_
+      sum_ j e. J C ) $=
+      ( cv cfv co csu cre cmul cle wcel wa ccph simpl syl cfn wf ffvelcdmda w3a
+      wceq c1 cc0 cif simp1 simpld simp2 simp3 3jca ipdualres sumeq2dv cc simpr
+      ffvelcdmd cphipcl syl3anc mulcld fsumcom eqtrd fveq2d fsumcl fsumre recld
+      fsumle eqbrtrd ) AKEUHZHUIZWIIUIZJUJZEUKZULUIZLKWJFUHZCUIZJUJZWODUIZWKJUJ
+      ZUMUJZEUKZULUIZFUKZLBFUKUNAWNLXAFUKZULUIXCAWMXDULAWMKLWTFUKZEUKXDAKWLXEEA
+      WIKUOZUPZGFDCJLMNWJWKOPXGANUQUOZAXFURZQUSXGALUTUOXISUSXGALMDVAZXIUBUSXGAL
+      MCVAZXIUCUSUEAKMWIIUAVBXGGUHZLUOZWOLUOZVCZAXMXNVCXLDUIWPJUJXLWOVDVEVFVGVD
+      XOAXMXNXOAXFXGXMXNVHVIXGXMXNVJXGXMXNVKVLUDUSVMVNAKLWTEFRSAXFXNUPZUPZWQWSX
+      QXHWJMUOZWPMUOZWQVOUOZXQAXHAXPURZQUSZXQKMWIHXQAKMHVAZYATUSXQXPXFAXPVPZXFX
+      NURUSZVQXQLMWOCXQAXKYAUCUSXQXPXNYDXFXNVPUSZVQWJWPJMNOPVRZVSXQXHWRMUOZWKMU
+      OZWSVOUOZYBXQLMWODXQAXJYAUBUSYFVQXQKMWIIXQAKMIVAZYAUAUSYEVQWRWKJMNOPVRZVS
+      VTWAWBWCALXAFSAXNUPZKWTEYMAKUTUOAXNURZRUSYMXFUPZWQWSYOXHXRXSXTYOAXHYOYMAY
+      MXFURZYNUSZQUSZYOKMWIHYOAYCYQTUSYMXFVPZVQYOLMWOCYOAXKYQUCUSYOYMXNYPAXNVPU
+      SZVQYGVSYOXHYHYIYJYRYOLMWODYOAXJYQUBUSYTVQYOKMWIIYOAYKYQUAUSYSVQYLVSVTWDZ
+      WEWBALXBBFSYMXAUUAWFUFUGWGWH $.
+  $}
+
+  ${
+    $d J x $.  $d J y $.  $d J z $.  $d W x $.  $d W y $.  $d W z $.
+    $d ph x $.  $d ph y $.  $d ph z $.  $d t x $.  $d t y $.  $d t z $.
+    $d x y $.  $d x z $.  $d y z $.  $d B t $.  $d J t $.  $d ph t $.
+    lbshashfi.j $e |- J = ( LBasis ` W ) $.
+    lbshashfi.w $e |- ( ph -> W e. LVec ) $.
+    lbshashfi.b $e |- ( ph -> B e. J ) $.
+    lbshashfi.f $e |- ( ph -> B e. Fin ) $.
+    $( The set of sizes of the bases of a vector space with a finite basis is
+       the singleton containing the size of that basis.  Finite exchange
+       suffices over any division ring.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    lbshashfi $p |- ( ph -> ( # " J ) = { ( # ` B ) } ) $=
+      ( vy vz vx chash cfv csn cvv syl cv wcel wa wceq vt cima nfv cn0 cpnf cun
+      wfun hashf a1i ffun cen wbr clss cmri cmrc cbs cacs cdif wral clvec simpl
+      cpw eqid lssacsex simpld acsmred simprd lbsacsbs biimpa syl2anc simpr cfn
+      wf eqtr4d mreexfidimd hasheni eqcomd fvex elsn sylibr funimassd wfn elexd
+      ffn fnimasnd wss snssd imass2 eqsstrrd eqssd ) ALCUBZBLMZNZAUACWMLAUAUCAO
+      UDUENUFZLVMZLUGWOAUHUIZOWNLUJPAUAQZCRZSZWQLMZWLTWTWMRWSWLWTWSBWQUKULWLWTT
+      WSIJDUMMZBWQXAUNMZXAUOMZDUPMZKWSXAXDWSXAXDUQMRZIQZKQZJQNUFXCMRJXGXFNUFXCM
+      XGXCMURUSIXDUSKXDVBUSZWSDUTRZXEXHSWSAXIAWRVAZFPZIJXAXCDXDKXAVCZXCVCZXDVCZ
+      VDPZVEVFXMXBVCZWSXEXHXOVGWSBXBRZBXCMZXDTZWSXIBCRZXQXSSZXKWSAXTXJGPXIXTYAX
+      ABXBCXCDXDXLXMXNXPEVHVIVJZVEWSWQXBRZWQXCMZXDTZWSXIWRYCYESZXKAWRVKXIWRYFXA
+      WQXBCXCDXDXLXMXNXPEVHVIVJZVEWSABVLRXJHPWSXRXDYDWSXQXSYBVGWSYCYEYGVGVNVOBW
+      QVPPVQWTWLWQLVRVSVTWAAWMLBNZUBZWKAOBLAWOLOWBWPOWNLWDPABCGWCWEAYHCWFYIWKWF
+      ABCGWGYHCLWHPWIWJ $.
+  $}
+
+  ${
+    $d ., a b c g k u $.  $d ., b g i u $.  $d ., g i v $.  $d ., a b c x y $.
+    $d C b g $.  $d C g v $.  $d D b $.  $d F a b c g k u $.  $d F b g i u $.
+    $d F g i v $.  $d F a b c x y $.  $d G b g i u $.  $d G g i v $.
+    $d I b g i u $.  $d I b g k u $.  $d I g i v $.  $d L v $.
+    $d V a b c g k u $.  $d V a b c x y $.  $d W a b c g k u $.
+    $d W a b c x y $.  $d a b c g k ph u $.  $d ph v $.  $d ph x y $.
+    iptrbd.v $e |- V = ( Base ` W ) $.
+    iptrbd.ip $e |- ., = ( .i ` W ) $.
+    iptrbd.l $e |- L = ( ( LSpan ` W ) ` ran F ) $.
+    iptrbd.d $e |- D = U. ( # " ( LBasis ` ( W |`s L ) ) ) $.
+    iptrbd.w $e |- ( ph -> W e. CPreHil ) $.
+    iptrbd.i $e |- ( ph -> I e. Fin ) $.
+    iptrbd.f $e |- ( ph -> F : I --> V ) $.
+    iptrbd.g $e |- ( ph -> G : I --> V ) $.
+    iptrbd.c $e |- ( ph -> C e. RR ) $.
+    iptrbd.bd $e |- ( ( ph /\ v e. L /\ ( v ., v ) = 1 ) -> ( Re ` sum_ i e. I
+      ( ( ( F ` i ) ., v ) x. ( v ., ( G ` i ) ) ) ) <_ C ) $.
+    $( A uniform bound on the real directional pairing of two finite families
+       bounds their total real pairing by that bound times the dimension of the
+       span of the first family.  The second family can lie anywhere in the
+       ambient space, and the directional bound can have either sign.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    iptrbd $p |- ( ph -> ( Re ` sum_ i e. I ( ( F ` i ) ., ( G ` i ) ) ) <_ ( C
+      x. D ) ) $=
+      ( vb va vc vu vg vk vx vy c0 cv wss co wceq c1 cc0 cif wral clspn cfv crn
+      wa cun cfn cpw cin wrex csu cre cmul cle wbr wcel wfn wf ffn fnfi syl2anc
+      syl rnfi frnd wb elpwg mpbird elind 0fi a1i 0elpw w3a simp2 noel fiorthsp
+      pm2.21i fveq2 oveq12d cbvsumv fveq2i cres simpl simpr elin1d fvresi simp3
+      cid ccph simp1 simprd oveq1d eqeq1d eqeq12d ralbidv rspccva oveq2d eqeq2d
+      id ifbid eqtrd cima lspssid sseldd eleqtrrd eqtrdi eqtrid sumeq2dv fveq2d
+      eqid iftruei eleqtrd mpd eqbrtrd chash cress clbs cuni csn clvec wne cvv
+      wi wf1o f1oi f1of elin2d elpwid fssd clmod cphlmod fnfvelrnd ssid resiima
+      simpld ax-mp 0un eqtr4di cr 3expa ex ralrimiva oveq2 oveq1 adantr imbi12d
+      breq1d eqbrtrrd iptrsum cc recnd fsumconst cn0 hashcl nn0cnd mulcomd clss
+      cphlvec lspcl eqeltrid lsslvec cphl cphphl csca c0g ax-1ne0 cphclm eqcomd
+      cclm clm0 3netr4d cdif eldifi eldifsni ifnefalse ipsepbas lbshashfi fvexd
+      unieqd unisng eqtr4d breqtrd rexlimdvaa ) AUKUCULZUMZUDULZUEULZHUNZUXCUXD
+      UOZUPUQURZUOZUEUXAUSZUDUXAUSZVCZUXALUTVAZVAZUKFVBZVDZUXLVAZUOZVCZUCVEKVFZ
+      VGZVHIEULZFVAZUYAGVAZHUNZEVIZVJVAZCDVKUNZVLVMZAUCUKUXNUDUEHKLMNQAVEUXSUXN
+      AFVEVNZUXNVEVNZAFIVOZIVEVNZUYIAIKFVPZUYKSIKFVQVTZRIFVRVSFWAVTZAUXNUXSVNZU
+      XNKUMZAIKFSWBZAUYJUYPUYQWCUYOUXNKVEWDVTWEWFAVEUXSUKUKVEVNAWGWHUKUXSVNAKWI
+      WHWFAUXCUKVNZUXDUKVNZWJUYSUXHAUYSUYTWKUYSUXHUXCWLWNVTWMAUXRUYHUCUXTAUXAUX
+      TVNZUXRVCZVCZUYFIUFULZFVAZVUDGVAZHUNZUFVIZVJVAZUYGVLUYFVUIUOVUCUYEVUHVJIU
+      YDVUGEUFUYAVUDUOZUYBVUEUYCVUFHUYAVUDFWOZUYAVUDGWOZWPWQWRWHVUCVUIUXACUGVIZ
+      UYGVLVUCCXEUXAWSZVUNUFUGUHFGHIUXAKLMNVUCALXFVNZAVUBWTZQVTVUCAUYLVUPRVTVUC
+      VEUXSUXAVUCVUBVUAAVUBXAZVUAUXRWTVTZXBZVUCAUYMVUPSVTVUCAIKGVPVUPTVTVUCUXAU
+      XAKVUNVUCUXAUXAVUNUUAZUXAUXAVUNVPVUTVUCUXAUUBWHUXAUXAVUNUUCVTVUCUXAKVUCVE
+      UXSUXAVURUUDUUEZUUFZVVBVUCUHULZUXAVNZUGULZUXAVNZWJZVVCVUNVAZVVEVUNVAZHUNV
+      VCVVEHUNZVVCVVEUOZUPUQURZVVGVVHVVCVVIVVEHVVGVVDVVHVVCUOVUCVVDVVFWKZUXAVVC
+      XCVTVVGVVFVVIVVEUOZVUCVVDVVFXDZUXAVVEXCZVTWPVVGVVCUXDHUNZVVCUXDUOZUPUQURZ
+      UOZUEUXAUSZVVFVVJVVLUOZVVGUXJVVDVWAVVGVUCUXJVUCVVDVVFXGVUCUXBUXJVUCUXKUXQ
+      VUCVUBUXRVUQVUAUXRXAVTZUULXHZVTVVMUXIVWAUDVVCUXAUXCVVCUOZUXHVVTUEUXAVWEUX
+      EVVQUXGVVSVWEUXCVVCUXDHVWEXPZXIVWEUXFVVRUPUQVWEUXCVVCUXDVWFXJXQXKXLXMVSVV
+      OVVTVWBUEVVEUXAUXDVVEUOZVVQVVJVVSVVLVWGUXDVVEVVCHVWGXPZXNVWGVVRVVKUPUQVWG
+      UXDVVEVVCVWHXOXQXKXMVSXRVUCVUDIVNZVCZVUEJVUNUXAXSZUXLVAZVWJVUEUXNUXLVAZJV
+      WJUXNVWMVUEVWJAUXNVWMUMZVWJVUCAVUCVWIWTZVUPVTZALUUGVNZUYQVWNAVUOVWQQLUUHV
+      TZUYRUXNUXLKLMUXLYGZXTVSVTVWJIVUDFVWJAUYKVWPUYNVTVUCVWIXAUUIYAJVWMUOVWJOW
+      HYBVWJVUCVWLJUOVWOVUCVWLUXMJVWKUXAUXLUXAUXAUMVWKUXAUOUXAUUJUXAUXAUUKUUMWR
+      VUCUXMVWMJVUCUXMUXPVWMVUCUXKUXQVWCXHUXOUXNUXLUXNUUNWRYCOUUOZYDVTYBVUCVVFV
+      CZACUUPVNZVXAVUCAVUCVVFWTZVUPVTZUAVTVXAIVUEVVIHUNZVVIVUFHUNZVKUNZUFVIZVJV
+      AIVUEVVEHUNZVVEVUFHUNZVKUNZUFVIZVJVAZCVLVXAVXHVXLVJVXAIVXGVXKUFVXAVWIVCZV
+      XEVXIVXFVXJVKVXNVVIVVEVUEHVXNVXAVVNVXAVWIWTVXAVVFVVNVUCVVFXAZVVPVTVTZXNVX
+      NVVIVVEVUFHVXPXIWPYEYFVXAIUYBVVEHUNZVVEUYCHUNZVKUNZEVIZVJVAZVXMCVLVYAVXMU
+      OVXAVXTVXLVJIVXSVXKEUFVUJVXQVXIVXRVXJVKVUJUYBVUEVVEHVUKXIVUJUYCVUFVVEHVUL
+      XNWPWQWRWHVXAVVEVVEHUNZUPUOZVYACVLVMZVXAVYBVVEVVEUOZUPUQURZUPVXAVVEUXDHUN
+      ZVVEUXDUOZUPUQURZUOZUEUXAUSZVVFVYBVYFUOZVXAUXJVVFVYKVXAVUCUXJVXCVWDVTVXOU
+      XIVYKUDVVEUXAUXCVVEUOZUXHVYJUEUXAVYMUXEVYGUXGVYIVYMUXCVVEUXDHVYMXPZXIVYMU
+      XFVYHUPUQVYMUXCVVEUXDVYNXJXQXKXLXMVSVXOVYJVYLUEVVEUXAVWGVYGVYBVYIVYFVWGUX
+      DVVEVVEHVWHXNVWGVYHVYEUPUQVWGUXDVVEVVEVWHXOXQXKXMVSVYEUPUQVVEYGYHYCVXABUL
+      ZVYOHUNZUPUOZIUYBVYOHUNZVYOUYCHUNZVKUNZEVIZVJVAZCVLVMZYTZBJUSZVVEJVNVYCVY
+      DYTZVXAAWUEVXDAWUDBJAVYOJVNZVCVYQWUCAWUGVYQWUCUBUUQUURUUSVTVXAVVEUXMJVXAU
+      XAUXMVVEVXAVUCUXAUXMUMZVXCVUCVWQUXAKUMZWUHVUCAVWQVUPVWRVTVVAUXAUXLKLMVWSX
+      TVSVTVXOYAVXAVUCUXMJUOVXCVWTVTYIWUDWUFBVVEJVYOVVEUOZVYQVYCWUCVYDWUJVYPVYB
+      UPWUJVYOVVEVYOVVEHWUJXPZWUKWPXJWUJWUBVYACVLWUJWUAVXTVJWUJIVYTVXSEWUJVYTVX
+      SUOUYAIVNWUJVYRVXQVYSVXRVKVYOVVEUYBHUUTVYOVVEUYCHUVAWPUVBYEYFUVDUVCXMVSYJ
+      UVEYKUVFVUCVUMCUXAYLVAZVKUNZUYGVUCVUMWULCVKUNZWUMVUCUXAVEVNZCUVGVNVUMWUNU
+      OVUSVUCCVUCAVXBVUPUAVTUVHZUXACUGUVIVSVUCWULCVUCWULVUCWUOWULUVJVNVUSUXAUVK
+      VTUVLWUPUVMXRVUCDWULCVKVUCDYLLJYMUNZYNVAZXSZYOZWULPVUCWUTWULYPZYOZWULVUCW
+      USWVAVUCUXAWURWUQWURYGVUCAWUQYQVNZVUPALYQVNZJLUVNVAZVNWVCAVUOWVDQLUVOVTAJ
+      VWMWVEOAVWQUYQVWMWVEVNVWRUYRWVEUXNUXLKLMWVEYGZVWSUVPVSUVQWVEJLWUQWUQYGWVF
+      UVRVSVTVUCUXALUXMYMUNZYNVAWURVUCUIUJUXAUXMHKLUIULZMNUXMYGVUCALUVSVNZVUPAV
+      UOWVIQLUVTVTVTVVAVUCWVHUXAVNZVCZUXAKWVHWVKVUCWUIVUCWVJWTZVVAVTVUCWVJXAZYA
+      WVKUPUQWVHWVHHUNZLUWAVAZUWBVAZUPUQYRWVKUWCWHWVKWVNWVHWVHUOZUPUQURZUPWVKWV
+      HUXDHUNZWVHUXDUOZUPUQURZUOZUEUXAUSZWVJWVNWVRUOZWVKUXJWVJWWCWVKVUCUXJWVLVW
+      DVTWVMUXIWWCUDWVHUXAUXCWVHUOZUXHWWBUEUXAWWEUXEWVSUXGWWAWWEUXCWVHUXDHWWEXP
+      ZXIWWEUXFWVTUPUQWWEUXCWVHUXDWWFXJXQXKXLXMVSWVMWWBWWDUEWVHUXAUXDWVHUOZWVSW
+      VNWWAWVRWWGUXDWVHWVHHWWGXPZXNWWGWVTWVQUPUQWWGUXDWVHWVHWWHXOXQXKXMVSWVQUPU
+      QWVHYGYHYCWVKUQWVPWVKAUQWVPUOZWVKVUCAWVLVUPVTALUWFVNZWWIAVUOWWJQLUWDVTWVO
+      LWVOYGUWGVTZVTUWEUWHVUCWVJUJULZUXAWVHYPZUWIVNZWJZWWLWVHHUNZUQWVPWWOWWPWWL
+      WVHUOZUPUQURZUQWWOWWLUXDHUNZWWLUXDUOZUPUQURZUOZUEUXAUSZWVJWWPWWRUOZWWOUXJ
+      WWLUXAVNZWXCWWOVUCUXJVUCWVJWWNXGZVWDVTWWOWWNWXEVUCWVJWWNXDZWWLUXAWWMUWJVT
+      UXIWXCUDWWLUXAUXCWWLUOZUXHWXBUEUXAWXHUXEWWSUXGWXAWXHUXCWWLUXDHWXHXPZXIWXH
+      UXFWWTUPUQWXHUXCWWLUXDWXIXJXQXKXLXMVSVUCWVJWWNWKWXBWXDUEWVHUXAWWGWWSWWPWX
+      AWWRWWGUXDWVHWWLHWWHXNWWGWWTWWQUPUQWWGUXDWVHWWLWWHXOXQXKXMVSWWOWWLWVHYRZW
+      WRUQUOWWOWWNWXJWXGWWLUXAWVHUWKVTWWLWVHUPUQUWLVTXRWWOAWWIWWOVUCAWXFVUPVTWW
+      KVTXRUWMVUCWVGWUQYNVUCUXMJLYMVWTXNYFYIVUSUWNUWPVUCWULYSVNWVBWULUOVUCUXAYL
+      UWOWULYSUWQVTXRYDXNUWRUWSYKUWTYJ $.
+  $}
+
+  ${
+    $d F x $.  $d G x $.  $d I i x $.  $d R i $.  $d V i x $.  $d i ph $.
+    rhmieql.v $e |- V = ( Base ` R ) $.
+    rhmieql.k $e |- K = { x e. V | A. i e. I ( F ` x ) = ( G ` x ) } $.
+    rhmieql.r $e |- ( ph -> R e. Ring ) $.
+    rhmieql.f $e |- ( ( ph /\ i e. I ) -> F e. ( R RingHom T ) ) $.
+    rhmieql.g $e |- ( ( ph /\ i e. I ) -> G e. ( R RingHom T ) ) $.
+    $( The elements on which every indexed pair of ring homomorphisms agrees
+       form a subring of the common source.  Each pair may have its own target
+       ring.  An empty family gives the whole ring, and pairing endomorphisms
+       with the identity gives their common fixed subring.  (Contributed by Zhi
+       Wang, 1-Dec-2026.) $)
+    rhmieql $p |- ( ph -> K e. ( SubRing ` R ) ) $=
+      ( cfv wceq wcel syl syl2anc cv wral crab csubrg ciin cin riinrab a1i cmre
+      crg subrgmre wa cdm wfn cbs wf crh co eqid rhmf fndmin eqeltrrd ralrimiva
+      ffn rhmeql mreriincl eqeltrid ) AIBUAZFPVHGPQZEHUBBJUCZCUDPZLAJEHVIBJUCZU
+      EUFZVJVKVMVJQAVIEBJHUGUHAVKJUIPRZVLVKRZEHUBVMVKRACUJRVNMJCKUKSAVOEHAEUAHR
+      ULZFGUFUMZVLVKVPFJUNZGJUNZVQVLQVPJDUOPZFUPZVRVPFCDUQURZRZWANJVTCDFKVTUSZU
+      TSJVTFVDSVPJVTGUPZVSVPGWBRZWEOJVTCDGKWDUTSJVTGVDSBJFGVATVPWCWFVQVKRNOCDFG
+      VETVBVCEVKVLHJVFTVBVG $.
+  $}
+
+  ${
+    $d F x $.  $d G x $.  $d I i x $.  $d K i y $.  $d R i x y $.  $d V i x $.
+    $d i ph y $.
+    rhmidreql.v $e |- V = ( Base ` R ) $.
+    rhmidreql.k $e |- K = { x e. V | A. i e. I ( F ` x ) = ( G ` x ) } $.
+    rhmidreql.r $e |- ( ph -> R e. DivRing ) $.
+    rhmidreql.f $e |- ( ( ph /\ i e. I ) -> F e. ( R RingHom T ) ) $.
+    rhmidreql.g $e |- ( ( ph /\ i e. I ) -> G e. ( R RingHom T ) ) $.
+    $( An indexed family of pairs of ring homomorphisms on a division ring
+       agrees on a subdivision ring.  Each target may be an arbitrary ring.
+       With identity maps on one side this gives the common fixed division
+       ring, without a group hypothesis on the maps.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    rhmidreql $p |- ( ph -> K e. ( SubDRing ` R ) ) $=
+      ( wcel cfv syl wa wceq vy cdr csubrg cv cinvr c0g csn cdif wral w3a csdrg
+      crg drngring rhmieql eqid simpl simpr eldifad fveq2 eqeq12d ralbidv sylib
+      elrab2 simpld wne eldifsni drnginvrcld simprd rspa syl2anc fveq2d crh cui
+      co wb drngunit mpbir2and rhmunitinv 3eqtr4d ralrimiva sylibr 3jca issdrg2
+      jca ) ACUBPZICUCQPZUAUDZCUEQZQZIPZUAICUFQZUGZUHZUIZUJICUKQPAWEWFWNMABCDEF
+      GHIJKLAWECULPMCUMRNOUNAWJUAWMAWGWMPZSZWIJPZWIFQZWIGQZTZEHUIZSWJWPWQXAWPJC
+      WHWGWKKWKUOZWHUOZWPAWEAWOUPZMRZWPWGJPZWGFQZWGGQZTZEHUIZWPWGIPXFXJSWPWGIWL
+      AWOUQZURBUDZFQZXLGQZTZEHUIZXJBWGJIXLWGTZXOXIEHXQXMXGXNXHXLWGFUSXLWGGUSUTV
+      ALVCVBZVDZWPWOWGWKVEZXKWGIWKVFRZVGWPWTEHWPEUDHPZSZXGDUEQZQZXHYDQZWRWSYCXG
+      XHYDYCXJYBXIYCWPXJWPYBUPZWPXFXJXRVHRWPYBUQZXIEHVIVJVKYCFCDVLVNZPZWGCVMQZP
+      ZWRYETYCAYBSZYJYCAYBYCWPAYGXDRYHWDZNRYCWPYLYGWPYLXFXTXSYAWPWEYLXFXTSVOXEJ
+      CYKWGWKKYKUOXBVPRVQRZWGCDFVRVJYCGYIPZYLWSYFTYCYMYPYNORYOWGCDGVRVJVSVTWDXP
+      XABWIJIXLWITZXOWTEHYQXMWRXNWSXLWIFUSXLWIGUSUTVALVCWAVTWBUACIWHWKXCXBWCWA
+      $.
+  $}
+
+  ${
+    $d F i $.  $d I i $.  $d K i $.  $d T i $.  $d i ph $.
+    mhmgsumperm.b $e |- B = ( Base ` G ) $.
+    mhmgsumperm.i $e |- ( ph -> I e. _V ) $.
+    mhmgsumperm.k $e |- ( ph -> K e. ( G MndHom G ) ) $.
+    mhmgsumperm.f $e |- ( ph -> F : I --> B ) $.
+    mhmgsumperm.c $e |- ( ph -> ran F C_ ( ( Cntz ` G ) ` ran F ) ) $.
+    mhmgsumperm.w $e |- ( ph -> F finSupp ( 0g ` G ) ) $.
+    mhmgsumperm.t $e |- ( ph -> T : I -1-1-onto-> I ) $.
+    mhmgsumperm.p $e |- ( ( ph /\ i e. I ) -> ( K ` ( F ` i ) ) = ( F ` ( T ` i
+      ) ) ) $.
+    $( An endomorphism that permutes the terms of a finitely supported family
+       fixes their sum.  Only the terms must commute with one another.  The
+       ambient monoid and its endomorphism need not be commutative or
+       invertible, respectively.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    mhmgsumperm $p |- ( ph -> ( K ` ( G gsum F ) ) = ( G gsum F ) ) $=
+      ( cgsu cfv syl wf ccom cvv c0g ccntz eqid cmhm wcel cmnd mhmrcl1 gsumzmhm
+      co wfn mhmf fco syl2anc ffn wf1o cv wa simpl simpr fvco3d 3eqtr4d eqfnfvd
+      f1of oveq2d eqtr3d gsumzf1o eqtr4d ) AFEQUKZHRZFECUAZQUKZVJAFHEUAZQUKVKVM
+      AGBEFFHUBFUCRZFUDRZIVPUEZAHFFUFUKUGZFUHUGKFFHUISZVSJKLMVOUEZNUJAVNVLFQADG
+      VNVLAGBVNTZVNGULABBHTZGBETZWAAVRWBKBBFFHIIUMSLGBBHEUNUOGBVNUPSAGBVLTZVLGU
+      LAWCGGCTZWDLAGGCUQWEOGGCVESZGGBECUNUOGBVLUPSADURZGUGZUSZWGERHRWGCRERWGVNR
+      WGVLRPWIGBWGHEWIAWCAWHUTZLSAWHVAZVBWIGGWGECWIAWEWJWFSWKVBVCVDVFVGAGBGEFCU
+      BVOVPIVTVQVSJLMNOVHVI $.
+  $}
+
+  ${
+    $d P b k $.  $d R k $.  $d S b k $.  $d b k ph $.
+    ply1subgen.p $e |- P = ( Poly1 ` R ) $.
+    ply1subgen.r $e |- ( ph -> R e. Ring ) $.
+    ply1subgen.s $e |- ( ph -> S e. ( SubRing ` P ) ) $.
+    ply1subgen.c $e |- ( ph -> ran ( algSc ` P ) C_ S ) $.
+    ply1subgen.x $e |- ( ph -> ( var1 ` R ) e. S ) $.
+    $( The indeterminate and the constant polynomials generate the univariate
+       polynomial ring as a ring.  The coefficient ring may be noncommutative.
+       Every subring containing these generators therefore contains every
+       polynomial.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    ply1subgen $p |- ( ph -> S = ( Base ` P ) ) $=
+      ( vb vk cbs cfv wcel eqid syl cn0 co wceq syl2anc csubrg wss subrgss cco1
+      cv cv1 cmgp cmg cvsca cmpt cgsu crg simpl simpr ply1coe cvv cabl ply1ring
+      wa c0g ringabl nn0ex a1i csubg subrgsubg cascl cmulr cur coe1f ffvelcdmda
+      cc0 wf ply1scltm ply1idvr1 oveq2d eqtrd oveq1d ringidcl csubmnd subrgsubm
+      w3a submmulgcl syl3anc sseldd ply1ass23l ringlidm 3eqtrd crn wfn ply1sclf
+      ffn fnfvelrnd subrgmcl eqeltrrd fmpttd cfsupp wbr ply1coefsupp gsumsubgcl
+      3jca eqeltrd ex ssrdv eqssd ) ADBLMZADBUAMNZDXEUBZGDXEBXEOZUCPZAJXEDAJUEZ
+      XENZXJDNAXKUSZXJBKQKUEZXJUDMZMZXMCUFMZBUGMZUHMZRZBUIMZRZUJZUKRZDXLCULNZXK
+      XJYCSXLAYDAXKUMZFPZAXKUNZXNXEBCXTKXRXJXQXPEXPOZXHXTOZXQOZXROZXNOZUOTXLQDY
+      BBUPBUTMZYMOXLBULNZBUQNXLAYNYEAYDYNFBCEURPZPBVAPQUPNXLVBVCXLADBVDMNZYEAXF
+      YPGDBVEPPXLKQYADXLXMQNZUSZXOBVFMZMZXSBVGMZRZYADYRUUBXOBVHMZXTRZXSUUARZXOU
+      UCXSUUARZXTRZYAYRYTUUDXSUUAYRYTXOVKXPXRRZXTRZUUDYRYDXOCLMZNZYTUUISYRAYDYR
+      XLAXLYQUMYEPZFPZXLQUUJXMXNXLXKQUUJXNVLYGXNXEBCXJUUJYLXHEUUJOZVIPVJZYSBCXT
+      XRXOUUJXQXPUUNEYHYIYJYKYSOZVMTYRUUHUUCXOXTYRYDUUHUUCSUUMBCXRXQXPEYHYJYKVN
+      PVOVPVQYRYDUUKUUCXENZXSXENZWAUUEUUGSUUMYRUUKUUQUURUUOYRYNUUQYRAYNUULYOPZX
+      EBUUCXHUUCOZVRPYRDXEXSYRAXGUULXIPYRDXQVSMNZYQXPDNZXSDNZYRAUVAUULAXFUVAGDB
+      XQYJVTPPXLYQUNYRAUVBUULIPDXRXQXMXPYKWBWCZWDZWTXOXEBCXTUUAUUJUUCXSEUUAOZXH
+      UUNYIWETYRUUFXSXOXTYRYNUURUUFXSSUUSUVEXEBUUAUUCXSXHUVFUUTWFTVOWGYRXFYTDNU
+      VCUUBDNYRAXFUULGPYRYSWHZDYTYRAUVGDUBUULHPYRUUJXOYSYRUUJXEYSVLZYSUUJWIYRAU
+      VHUULAYDUVHFYSXEBCUUJEUUPUUNXHWJPPUUJXEYSWKPUUOWLWDUVDDBUUAYTXSUVFWMWCWNW
+      OXLYDXKYBYMWPWQYFYGXNXEBCXTKXRXJXQXPEYHXHYIYJYKYLWRTWSXAXBXCXD $.
+  $}
+
+  ${
+    $d F v x $.  $d G v x $.  $d P v x $.  $d R v x $.  $d ph v $.
+    ply1rhmext.p $e |- P = ( Poly1 ` R ) $.
+    ply1rhmext.r $e |- ( ph -> R e. Ring ) $.
+    ply1rhmext.f $e |- ( ph -> F e. ( P RingHom T ) ) $.
+    ply1rhmext.g $e |- ( ph -> G e. ( P RingHom T ) ) $.
+    ply1rhmext.x $e |- ( ph -> ( F ` ( var1 ` R ) ) = ( G ` ( var1 ` R ) ) ) $.
+    ply1rhmext.c $e |- ( ( ph /\ v e. ( Base ` R ) ) -> ( F ` ( ( algSc ` P ) `
+      v ) ) = ( G ` ( ( algSc ` P ) ` v ) ) ) $.
+    $( Two ring homomorphisms from a univariate polynomial ring into any common
+       target agree if they send the indeterminate to the same element and
+       agree on each constant.  Neither the coefficient ring nor the target
+       needs to be commutative.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    ply1rhmext $p |- ( ph -> F = G ) $=
+      ( vx wceq cfv wcel eqid syl fveq2 cin cdm cbs crh co csubrg syl2anc cascl
+      rhmeql crn cima wfn wf crg ply1sclf ffn fnima nfv wfun ffun cv ffvelcdmda
+      wa crab jca eqeq12d elrab sylibr simpl fndmin eleqtrrd funimassd eqsstrrd
+      rhmf cv1 vr1cl ply1subgen wb fneqeql mpbird ) AFGOZFGUAUBZCUCPZOZACDWBHIA
+      FCEUDUEZQZGWEQZWBCUFPQJKCEFGUIUGACUHPZUJZWHDUCPZUKZWBAWHWJULZWKWIOAWJWCWH
+      UMZWLADUNQZWMIWHWCCDWJHWHRWJRWCRZUOSZWJWCWHUPSWJWHUQSABWJWBWHABURAWMWHUSW
+      PWJWCWHUTSABVAZWJQZVCZWQWHPZNVAZFPZXAGPZOZNWCVDZWBWSWTWCQZWTFPZWTGPZOZVCW
+      TXEQWSXFXIAWJWCWQWHWPVBMVEXDXINWTWCXAWTOXBXGXCXHXAWTFTXAWTGTVFVGVHWSAWBXE
+      OZAWRVIAFWCULZGWCULZXJAWCEUCPZFUMZXKAWFXNJWCXMCEFWOXMRZVNSWCXMFUPSZAWCXMG
+      UMZXLAWGXQKWCXMCEGWOXOVNSWCXMGUPSZNWCFGVJUGZSVKVLVMADVOPZXEWBAXTWCQZXTFPZ
+      XTGPZOZVCXTXEQAYAYDAWNYAIWCCDXTXTRHWOVPSLVEXDYDNXTWCXAXTOXBYBXCYCXAXTFTXA
+      XTGTVFVGVHXSVKVQAXKXLWAWDVRXPXRWCFGVSUGVT $.
+  $}
+
+  ${
+    $d C p $.  $d H p $.  $d P p $.  $d R p $.  $d S p $.  $d p ph $.
+    rhmply1scl.p $e |- P = ( Poly1 ` R ) $.
+    rhmply1scl.q $e |- Q = ( Poly1 ` S ) $.
+    rhmply1scl.f $e |- F = ( p e. ( Base ` P ) |-> ( H o. p ) ) $.
+    rhmply1scl.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
+    rhmply1scl.c $e |- ( ph -> C e. ( Base ` R ) ) $.
+    $( Applying a ring homomorphism to the coefficients of a constant
+       polynomial gives the constant polynomial of its image.  This holds over
+       arbitrary rings and is compatible with their canonical scalar
+       embeddings.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    rhmply1scl $p |- ( ph -> ( F ` ( ( algSc ` P ) ` C ) ) = ( ( algSc ` Q ) `
+      ( H ` C ) ) ) $=
+      ( cfv cc0 co wcel cbs eqid cascl cv1 cmgp cmg cvsca crg rhmrcl1 ply1scltm
+      wceq crh syl syl2anc fveq2d cn0 0nn0 a1i rhmply1mon eqtrd rhmrcl2 wf rhmf
+      ffvelcdmd eqtr4d ) ABCUAOZOZGOZBHOZPFUBOZDUCOZUDOZQDUEOZQZVGDUAOZOZAVFBPE
+      UBOZCUCOZUDOZQCUEOZQZGOVLAVEVSGAEUFRZBESOZRVEVSUIAHEFUJQRZVTMEFHUGUKNVDCE
+      VRVQBWAVPVOWATZJVOTZVRTZVPTZVQTZVDTUHULUMACSOZBCDEFVKVRPVQGHWAVPVJVIVOVHI
+      JKWHTWCLWDVHTZWEVKTZWFVITZWGVJTZMNPUNRAUOUPUQURAFUFRZVGFSOZRVNVLUIAWBWMME
+      FHUSUKAWAWNBHAWBWAWNHUTMWAWNEFHWCWNTZVAUKNVBVMDFVKVJVGWNVIVHWOKWIWJWKWLVM
+      TUHULVC $.
+  $}
+
+  ${
+    $d F b $.  $d F t $.  $d H b c $.  $d H c t $.  $d R b c $.  $d R c t $.
+    $d S b c $.  $d S c t $.  $d X c t $.  $d b c ph $.  $d ph t $.
+    rhmply1evl.r $e |- ( ph -> R e. CRing ) $.
+    rhmply1evl.s $e |- ( ph -> S e. CRing ) $.
+    rhmply1evl.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
+    rhmply1evl.x $e |- ( ph -> X e. ( Base ` R ) ) $.
+    rhmply1evl.f $e |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $.
+    $( Evaluation of a univariate polynomial commutes with every homomorphism
+       of commutative rings when both the coefficients and the evaluation point
+       are transported.  No injectivity or surjectivity assumption is needed.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    rhmply1evl $p |- ( ph -> ( H ` ( ( ( eval1 ` R ) ` F ) ` X ) ) = ( ( (
+      eval1 ` S ) ` ( H o. F ) ) ` ( H ` X ) ) ) $=
+      ( vt cfv eqid wcel syl wceq cvv fveq1d fveq2d vb vc cpl1 cbs cv cmpt ccom
+      ce1 ccrg crg crngring crh evl1maprhm rhmco syl2anc rhmf ffvelcdmd rhmply1
+      co cv1 evl1vard simpld fvco3d fveq2 fvexd fvmptd3 eqtrd simprd rhmply1vr1
+      wf 3eqtrd eqtr4d wa cascl simpl evl1scad rhmply1scl ffvelcdmda ply1rhmext
+      simpr eqcomd coeq2 elexd coexg eqeltrrd 3eqtr4d ) ADELBUCMZUDMZFLUEZBUHMZ
+      MZMZUFZUGZMZDLCUCMZUDMZFEMZWICUHMZMZMZUFZUAWHEUAUEZUGZUFZUGZMZFDWJMZMZEMZ
+      WREDUGZWSMZMZADWNXFAUBWGBCWNXFWGNZABUIOZBUJOGBUKPAEBCULUSZOZWMWGBULUSOZWN
+      WGCULUSZOIABUDMZWGBWHWMWJFLWJNZXNXTNZWHNZGJWMNZUMZWGBCEWMUNUOAXBWPCULUSOX
+      EWGWPULUSOZXFXSOACUDMZWPCWQXBWSWRLWSNZWPNZYGNZWQNZHAXTYGFEAXQXTYGEVJIXTYG
+      BCEYBYJUPPZJUQZXBNZUMAWHWGWPBCXEEUAXNYIYCXENZIURZWGWPCXBXEUNUOABUTMZWNMZW
+      RYQXFMZAYRFYQWJMZMZEMZWRAYRYQWMMZEMUUBAWHXTYQEWMAXRWHXTWMVJZYEWHXTWGBWMYC
+      YBUPPZAYQWHOZUUAFQZAXTWGBWHWJYQFYAYQNZYBXNYCGJVAZVBZVCAUUCUUAEALYQWLUUAWH
+      WMRYDWIYQQFWKYTWIYQWJVDSUUJAFYTVEVFTVGAUUAFEAUUFUUGUUIVHTVGAYSWRCUTMZWSMZ
+      MZWRAYSYQXEMZXBMUUKXBMUUMAWHWQYQXBXEAYFWHWQXEVJZYPWHWQWGWPXEYCYKUPPZUUJVC
+      AUUNUUKXBAWHWGWPBCXEEYQUUKUAXNYIYCYOUUHUUKNZIVITALUUKXAUUMWQXBRYNWIUUKQWR
+      WTUULWIUUKWSVDSAUUKWQOZUUMWRQZAYGWPCWQWSUUKWRYHUUQYJYIYKHYMVAZVBAWRUULVEV
+      FVKAUURUUSUUTVHVGVLAUBUEZXTOZVMZUVAWGVNMZMZWNMZUVAEMZUVEXFMZUVCUVFFUVEWJM
+      ZMZEMZUVGUVCUVFUVEWMMZEMUVKUVCWHXTUVEEWMUVCAUUDAUVBVOZUUEPUVCUVEWHOZUVJUV
+      AQZUVCUVDXTWGBWHWJUVAFYAXNYBUVDNYCUVCAXOUVMGPAUVBVTZUVCAFXTOUVMJPVPZVBZVC
+      UVCUVLUVJEUVCLUVEWLUVJWHWMRYDWIUVEQFWKUVIWIUVEWJVDSUVRUVCFUVIVEVFTVGUVCUV
+      JUVAEUVCUVNUVOUVQVHTVGUVCUVHWRUVGWPVNMZMZWSMZMZUVGUVCUVHUVEXEMZXBMUVTXBMU
+      WBUVCWHWQUVEXBXEUVCAUUOUVMUUPPUVRVCUVCUWCUVTXBUVCUVAWGWPBCXEEUAXNYIYOUVCA
+      XQUVMIPUVPVQTUVCLUVTXAUWBWQXBRYNWIUVTQWRWTUWAWIUVTWSVDSUVCUVTWQOZUWBUVGQZ
+      UVCUVSYGWPCWQWSUVGWRYHYIYJUVSNYKUVCACUIOUVMHPAXTYGUVAEYLVRUVCAWRYGOUVMYMP
+      VPZVBUVCWRUWAVEVFVKUVCUWDUWEUWFVHVGVLVSSAWOXJAWODWMMZEMXJAWHXTDEWMUUEKVCA
+      UWGXIEALDWLXIWHWMRYDWIDQFWKXHWIDWJVDSKAFXHVEVFTVGWAAXGXMAXGDXEMZXBMXKXBMX
+      MAWHWQDXBXEUUPKVCAUWHXKXBAUADXDXKWHXERYOXCDEWBKAERODROXKROAEXPIWCADWHKWCE
+      DRRWDUOVFZTALXKXAXMWQXBRYNWIXKQWRWTXLWIXKWSVDSAUWHXKWQUWIAWHWQDXEUUPKUQWE
+      AWRXLVEVFVKWAWF $.
+  $}
+
+  ${
+    imacopre.h $e |- ( ph -> Fun H ) $.
+    imacopre.k $e |- ( ph -> K : A -1-1-> B ) $.
+    imacopre.s $e |- ( ph -> S C_ A ) $.
+    imacopre.c $e |- ( ph -> ( K o. F ) = ( G o. H ) ) $.
+    $( Transport an inverse image through a commuting square.  An injection on
+       the values distinguishes membership in the chosen subset, and the image
+       on the other side is exactly the transported inverse image intersected
+       with the range of the point map.  The two horizontal relations need not
+       be functions.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    imacopre $p |- ( ph -> ( H " ( `' F " S ) ) = ( ( `' G " ( K " S ) ) i^i
+      ran H ) ) $=
+      ( ccnv cima wceq imaeq2d ccom cnvco imaeq1i imaco crn cin wf1 wss syl2anc
+      f1imacnv eqtri a1i cnveqd imaeq1d eqtr3d eqtrdi wfun funimacnv syl eqtrd
+      ) AGEMZDNZNGGMZFMZHDNZNZNZNZVBGUAUBZAURVCGAUQHMZVANZNZURVCAVGDUQABCHUCDBU
+      DVGDOJKBCDHUFUEPAVHFGQZMZVANZVCAHEQZMZVANZVHVKVNVHOAVNUQVFQZVANVHVMVOVAHE
+      RSUQVFVATUGUHAVMVJVAAVLVILUIUJUKVKUSUTQZVANVCVJVPVAFGRSUSUTVATUGULUKPAGUM
+      VDVEOIVBGUNUOUP $.
+  $}
+
+  ${
+    $d F x $.  $d H x $.  $d R x $.  $d S x $.  $d ph x $.
+    rhmply1pre.r $e |- ( ph -> R e. CRing ) $.
+    rhmply1pre.s $e |- ( ph -> S e. CRing ) $.
+    rhmply1pre.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
+    rhmply1pre.i $e |- ( ph -> H : ( Base ` R ) -1-1-> ( Base ` S ) ) $.
+    rhmply1pre.f $e |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $.
+    rhmply1pre.a $e |- ( ph -> A C_ ( Base ` R ) ) $.
+    $( An embedding of commutative rings carries any polynomial inverse image
+       to the inverse image of the transported set of values inside the
+       embedded ring.  Intersecting with the range accounts for additional
+       roots after extending the coefficient ring.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    rhmply1pre $p |- ( ph -> ( H " ( `' ( ( eval1 ` R ) ` F ) " A ) ) = ( ( `'
+      ( ( eval1 ` S ) ` ( H o. F ) ) " ( H " A ) ) i^i ran H ) ) $=
+      ( cbs cfv wf syl co cvv eqid wcel vx ce1 ccom wfun wf1 f1f ffun cpws ccrg
+      wfn elexd fvexd cpl1 crh evl1rhm rhmf ffvelcdmd pwselbas fco syl2anc cghm
+      ffn cmhm rhmghm ghmmhm mhmcoply1 cv simpl simpr rhmply1evl fvco3d 3eqtr4d
+      wa eqfnfvd imacopre ) ACMNZDMNZBECUBNZNZFEUCZDUBNZNZFFAVPVQFOZFUDAVPVQFUE
+      WCJVPVQFUFPZVPVQFUGPJLAUAVPFVSUCZWBFUCZAVPVQWEOZWEVPUJAWCVPVPVSOZWGWDAVPC
+      VPCVPUHQZMNZRVSWIRWISZVPSZWJSZACUIGUKACMULACUMNZMNZWJEVRAVRWNWIUNQTZWOWJV
+      ROACUITZWPGVPWNCWIVRVRSWNSZWKWLUOPWOWJWNWIVRWOSZWMUPPKUQURZVPVPVQFVSUSUTV
+      PVQWEVBPAVPVQWFOZWFVPUJAVQVQWBOWCXAAVQDVQDVQUHQZMNZRWBXBRXBSZVQSZXCSZADUI
+      HUKADMULADUMNZMNZXCVTWAAWAXGXBUNQTZXHXCWAOADUITZXIHVQXGDXBWAWASXGSZXDXEUO
+      PXHXCXGXBWAXHSZXFUPPAWOXHWNXGCDEFWRXKWSXLAFCDVAQTZFCDVCQTAFCDUNQTZXMICDFV
+      DPCDFVEPKVFUQURWDVPVQVQWBFUSUTVPVQWFVBPAUAVGZVPTZVMZXOVSNFNXOFNWBNXOWENXO
+      WFNXQCDEFXOXQAWQAXPVHZGPXQAXJXRHPXQAXNXRIPAXPVIZXQAEWOTXRKPVJXQVPVPXOFVSX
+      QAWHXRWTPXSVKXQVPVQXOWBFXQAWCXRWDPXSVKVLVNVO $.
+  $}
+
+  ${
+    $d h ph $.
+    ply1rootperm.y $e |- Y = ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) $.
+    ply1rootperm.r $e |- ( ph -> R e. IDomn ) $.
+    ply1rootperm.f $e |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $.
+    ply1rootperm.n $e |- ( ph -> F =/= ( 0g ` ( Poly1 ` R ) ) ) $.
+    ply1rootperm.h $e |- ( ( ph /\ h e. H ) -> h e. ( R RingHom R ) ) $.
+    ply1rootperm.i $e |- ( ( ph /\ h e. H ) -> h : ( Base ` R ) -1-1-> ( Base `
+      R ) ) $.
+    ply1rootperm.c $e |- ( ( ph /\ h e. H ) -> ( h o. F ) = F ) $.
+    $( The roots of a nonzero polynomial over an integral domain form a finite
+       set permuted by every injective endomorphism in a family that fixes its
+       coefficients.  An endomorphism need not be surjective on the ambient
+       domain.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    ply1rootperm $p |- ( ph -> ( Y e. Fin /\ A. h e. H ( h " Y ) = Y ) ) $=
+      ( wcel cima wceq cfv cvv eqid syl cfn cv wral ce1 ccnv c0g csn cdg1 chash
+      cn0 cle wbr cbs fvexd cdm wss cnvimass a1i wf cpws co ccrg cdomn cidom wa
+      wfn isidom sylib simpld cpl1 crh evl1rhm rhmf ffvelcdmd pwselbas ffn fndm
+      elexd sseqtrd ssexd wne crngring deg1nn0clb syl2anc mpbid hashbnd syl3anc
+      crg wb fta1g eqeltrid imaeq2d cen simpl ccom crn ring0cl snssd rhmply1pre
+      cin inss1 eqsstrdi fveq2d cnveqd wf1 f1f fnimasnd rhm0 imaeq12d f1imaenfi
+      sneqd eqtrd fisseneq eqtr4di ralrimiva jca ) AFUANCUBZFOZFPZCEUCAFDBUDQZQ
+      ZUEZBUFQZUGZOZUAGAYERNDBUHQZQZUJNZYEUIQYGUKULYEUANZAYEBUMQZRABUMUNZAYEYAU
+      OZYJYEYLUPAYAYDUQURAYAYJVFZYLYJPAYJYJYAUSYMAYJBYJBYJUTVAZUMQZRYAYNRYNSZYJ
+      SZYOSZABVBABVBNZBVCNZABVDNYSYTVEHBVGVHVIZVRYKABVJQZUMQZYODXTAXTUUBYNVKVAN
+      ZUUCYOXTUSAYSUUDUUAYJUUBBYNXTXTSZUUBSZYPYQVLTUUCYOUUBYNXTUUCSZYRVMTIVNVOY
+      JYJYAVPTYJYAVQTVSZVTADUUBUFQZWAZYHJABWHNZDUUCNZUUJYHWIAYSUUKUUABWBTZIUUCY
+      FUUBBDUUIYFSZUUFUUISZUUGWCWDWEAUUCYFUUBBDXTYCUUIUUFUUGUUNUUEYCSZUUOHIJWJY
+      EYGRWFWGZWKAXSCEAXQENZVEZXRYEFUUSXRXQYEOZYEUUSFYEXQFYEPUUSGURWLUUSYIUUTYE
+      UPUUTYEWMULZUUTYEPUUSAYIAUURWNZUUQTZUUSUUTXQDWOZXTQZUEZXQYDOZOZYEUUSUUTUV
+      HXQWPZWTUVHUUSYDBBDXQUUSAYSUVBUUATZUVJKLUUSAUULUVBITUUSAYDYJUPUVBAYCYJAUU
+      KYCYJNZUUMYJBYCYQUUPWQTZWRTWSUVHUVIXAXBUUSUVFYBUVGYDUUSUVEYAUUSUVDDXTMXCX
+      DUUSUVGYCXQQZUGYDUUSYJYCXQUUSYJYJXQUSZXQYJVFUUSYJYJXQXEZUVNLYJYJXQXFTYJYJ
+      XQVPTUUSAUVKUVBUVLTXGUUSUVMYCUUSXQBBVKVANUVMYCPKBBXQYCYCUUPUUPXHTXKXLXIVS
+      UUSUVOYEYJUPZYIUVALUUSAUVPUVBUUHTUVCYJYJYEXQXJWGUUTYEXMWGXLGXNXOXP $.
+  $}
+
+  ${
+    $d D i t $.  $d F t x $.  $d G t x $.  $d I t x $.  $d K t $.  $d V x $.
+    $d X i t x $.  $d i ph t $.
+    fcoieql.k $e |- K = { x e. V | A. i e. I ( F ` x ) = ( G ` x ) } $.
+    fcoieql.x $e |- ( ph -> X : D --> V ) $.
+    fcoieql.f $e |- ( ( ph /\ i e. I ) -> F Fn V ) $.
+    fcoieql.g $e |- ( ( ph /\ i e. I ) -> G Fn V ) $.
+    $( A map takes values in the common agreement set of an indexed family of
+       pairs of functions exactly when composition with it makes every pair
+       equal.  The functions in a pair need only have the common domain, and
+       the index family may be empty.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    fcoieql $p |- ( ph -> ( X : D --> K <-> A. i e. I ( F o. X ) = ( G o. X ) )
+      ) $=
+      ( vt cfv wceq wral wfn wa wf ccom wcel ffnfv ffnd biantrurd bitr4id fveq2
+      cv eqeq12d ralbidv elrab2 ffvelcdmda ralbidva ralcom bitrdi bitrd crn wss
+      wb simpl syl frnd fnco syl3anc eqfnfv syl2anc simpr fvco3d bitr4d ) ACHJU
+      AZOUIZJPZEPZVMFPZQZOCRZDGRZEJUBZFJUBZQZDGRAVKVMHUCZOCRZVRAVKJCSZWCTWCOCHJ
+      UDAWDWCACIJLUEZUFUGAWCVPDGRZOCRVRAWBWFOCAVLCUCZTZWBVMIUCZWFTWFBUIZEPZWJFP
+      ZQZDGRWFBVMIHWJVMQZWMVPDGWNWKVNWLVOWJVMEUHWJVMFUHUJUKKULWHWIWFACIVLJLUMUF
+      UGUNVPODCGUOUPUQAWAVQDGADUIGUCZTZWAVLVSPZVLVTPZQZOCRZVQWPVSCSZVTCSZWAWTUT
+      WPEISWDJURIUSZXAMWPAWDAWOVAZWEVBZWPAXCXDACIJLVCVBZICEJVDVEWPFISWDXCXBNXEX
+      FICFJVDVEOCVSVTVFVGWPWSVPOCWPWGTZWQVNWRVOXGCIVLEJXGACIJUAXGWPAWPWGVAXDVBL
+      VBZWPWGVHZVIXGCIVLFJXHXIVIUJUNUQUNVJ $.
+  $}
+
+  ${
+    $d F x $.  $d G x $.  $d I i x $.  $d R i $.  $d V i x $.  $d X i x $.
+    $d i ph $.
+    ply1eql.v $e |- V = ( Base ` R ) $.
+    ply1eql.k $e |- K = { x e. V | A. i e. I ( F ` x ) = ( G ` x ) } $.
+    ply1eql.r $e |- ( ph -> R e. Ring ) $.
+    ply1eql.f $e |- ( ( ph /\ i e. I ) -> F e. ( R RingHom T ) ) $.
+    ply1eql.g $e |- ( ( ph /\ i e. I ) -> G e. ( R RingHom T ) ) $.
+    ply1eql.x $e |- ( ph -> X e. ( Base ` ( Poly1 ` R ) ) ) $.
+    $( A polynomial has coefficients in the common agreement subring of pairs
+       of ring homomorphisms exactly when applying the two maps to its
+       coefficients gives the same polynomial for each pair.  The target ring
+       may vary across pairs.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    ply1eql $p |- ( ph -> ( X e. ( Base ` ( Poly1 ` ( R |`s K ) ) ) <-> A. i e.
+      I ( F o. X ) = ( G o. X ) ) ) $=
+      ( cfv wcel eqid cress co cpl1 cbs cps1 cn0 c1o cmap wf ccom wceq wral cin
+      wa rhmieql ressply1bas2 eleq2d elin bitrdi biantrud bitr4d psr1bas csubrg
+      wss subrgss syl ressbas2 oveq1d eqtr4id cvv wb elexd ovexd elmapg syl2anc
+      bitrd ply1basf cv wfn crh rhmf ffn fcoieql 3bitrd ) AKCIUAUBZUCRZUDRZSZKW
+      EUERZUDRZSZUFUGUHUBZIKUIZFKUJGKUJUKEHULAWHWKKCUCRZUDRZSZUNZWKAWHKWJWOUMZS
+      WQAWGWRKAWGWJCWNIWFWEWOWIWNTZWETZWFTWGTABCDEFGHIJLMNOPUOZWITZWJTZWOTZUPUQ
+      KWJWOURUSAWPWKQUTVAAWKKIWLUHUBZSZWMAWJXEKAWJWEUDRZWLUHUBXEWJWEWIXGXBXCXGT
+      VBAIXGWLUHAIJVDZIXGUKAICVCRZSXHXAIJCLVEVFIJWECWTLVGVFVHVIUQAIVJSWLVJSXFWM
+      VKAIXIXAVLAUFUGUHVMIWLKVJVJVNVOVPABWLEFGHIJKMAWPWLJKUIQWOWNCKJWSXDLVQVFAE
+      VRHSUNZJDUDRZFUIZFJVSXJFCDVTUBZSXLOJXKCDFLXKTZWAVFJXKFWBVFXJJXKGUIZGJVSXJ
+      GXMSXOPJXKCDGLXNWAVFJXKGWBVFWCWD $.
+  $}
+
+  ${
+    $d H h x $.  $d R h $.  $d V h x $.  $d X h x $.  $d h ph $.
+    ply1fix.v $e |- V = ( Base ` R ) $.
+    ply1fix.k $e |- K = { x e. V | A. h e. H ( h ` x ) = x } $.
+    ply1fix.r $e |- ( ph -> R e. Ring ) $.
+    ply1fix.h $e |- ( ( ph /\ h e. H ) -> h e. ( R RingHom R ) ) $.
+    ply1fix.x $e |- ( ph -> X e. ( Base ` ( Poly1 ` R ) ) ) $.
+    $( A polynomial over a ring descends to the common fixed subring of any
+       family of endomorphisms exactly when every endomorphism fixes the
+       polynomial under coefficient transport.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    ply1fix $p |- ( ph -> ( X e. ( Base ` ( Poly1 ` ( R |`s K ) ) ) <-> A. h e.
+      H ( h o. X ) = X ) ) $=
+      ( co cpl1 cfv wcel wceq wral syl cress cbs cv ccom cid cres fvresi eqeq2d
+      crab ralbidv rabbiia eqtr4i crh simpl crg idrhm ply1eql cn0 c1o cmap eqid
+      wa wf ply1basf fcoi2 ralbidva bitrd ) AHCFUANOPUBPQDUCZHUDZUEGUFZHUDZRZDE
+      SVIHRZDESABCCDVHVJEFGHIFBUCZVHPZVNRZDESZBGUIVOVNVJPZRZDESZBGUIJVTVQBGVNGQ
+      ZVSVPDEWAVRVNVOGVNUGUHUJUKULKLAVHEQZVBZAVJCCUMNQZAWBUNZACUOQWDKGCIUPTTMUQ
+      AVLVMDEWCVKHVIWCAVKHRZWEAURUSUTNZGHVCZWFAHCOPZUBPZQWHMWJWICHGWIVAWJVAIVDT
+      WGGHVETTUHVFVG $.
+  $}
+
+  ${
+    $d K p $.  $d R p $.  $d p ph $.  $d H h x $.  $d R h $.  $d V h x $.
+    $d X h x $.  $d h ph $.
+    mon1pfix.v $e |- V = ( Base ` R ) $.
+    mon1pfix.k $e |- K = { x e. V | A. h e. H ( h ` x ) = x } $.
+    mon1pfix.r $e |- ( ph -> R e. Ring ) $.
+    mon1pfix.h $e |- ( ( ph /\ h e. H ) -> h e. ( R RingHom R ) ) $.
+    $( A monic polynomial over a common fixed subring is exactly an ambient
+       monic polynomial invariant under the action on its coefficients.  This
+       applies to endomorphisms of any ring, with no invertibility assumption.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    mon1pfix $p |- ( ph -> ( X e. ( Monic1p ` ( R |`s K ) ) <-> ( X e. (
+      Monic1p ` R ) /\ A. h e. H ( h o. X ) = X ) ) ) $=
+      ( co cfv wcel cbs wa wceq eqid syl vp cress cmn1 cpl1 cv ccom cin c0g wne
+      wral cdg1 cco1 cur w3a ismon1p anbi2i cid cres crab fvresi eqeq2d ralbidv
+      rabbiia eqtr4i crh simpl crg idrhm rhmieql ressply1bas ressbasss eqsstrdi
+      sseld pm4.71d anbi1d 13an22anass bitr4di wb cascl fveq1d csubrg subrgring
+      subrg1ascl ply1ascl0 subrg0 csubg subrgsubg subg0cl 3syl eqeltrrd 3eqtr3d
+      fvresd fveq2d subrgrcl 3eqtr2rd neeq2d adantr cxr clt csup oveq2d supeq1d
+      csupp ressply1bas2 eleqtrd elin2d deg1val 3eqtr4d subrg1 eqeq12d pm5.32da
+      cps1 simpr anbi12d 3anass bitr3d bitr2id elin 3bitr4g eqrdv eleq2d bitrdi
+      ancom jca mon1pcl ply1fix bitrd ) AHCFUBMZUCNZOZHCUCNZOZHYHUDNZPNZOZQZYLD
+      UEZHUFHRDEUJZQAYJYOYLQZYPAYJHYNYKUGZOYSAYIYTHAUAYIYTAUAUEZYNOZUUAYMUHNZUI
+      ZUUAYHUKNZNZUUAULNZNZYHUMNZRZUNZUUBUUAYKOZQZUUAYIOUUAYTOUUMUUBUUACUDNZPNZ
+      OZUUAUUNUHNZUIZUUACUKNZNZUUGNZCUMNZRZUNZQZAUUKUULUVDUUBUUOUUSUUNCUVBUUAYK
+      UUQUUNSZUUOSZUUQSZUUSSZYKSZUVBSZUOUPAUUBUURUVCQZQZUVEUUKAUVMUUBUUPQZUVLQU
+      VEAUUBUVNUVLAUUBUUPAYNUUOUUAAYNUUNYNUBMZPNUUOAYNUVOCUUNFYMYHUVFYHSZYMSZYN
+      SZABCCDYQUQGURZEFGIFBUEZYQNZUVTRZDEUJZBGUSUWAUVTUVSNZRZDEUJZBGUSJUWFUWCBG
+      UVTGOZUWEUWBDEUWGUWDUVTUWAGUVTUTVAVBVCVDKLAYQEOZQZAUVSCCVEMZOZAUWHVFACVGO
+      ZUWKKGCIVHTTVIZUVOSZVJYNUUOUVOUUNUWNUVGVKVLVMVNVOUUBUUPUURUVCVPVQAUVMUUBU
+      UDUUJQZQUUKAUUBUVLUWOAUUBQZUURUUDUVCUUJAUURUUDVRUUBAUUQUUCUUAAUUCYHUHNZUU
+      NVSNZNZCUHNZUWRNUUQAUWQYMVSNZNUWQUWRFURZNUUCUWSAUWQUXAUXBAUWRUXAUUNCFYMYH
+      UVFUWRSZUVPUVQUWMUXASZWCVTAUXAYHUWQYMUUCUVQUXDUWQSZUUCSZAFCWANOZYHVGOUWMF
+      CYHUVPWBTWDAUWQFUWRAUWTUWQFAUXGUWTUWQRZUWMFCYHUWTUVPUWTSZWEZTZAUXGFCWFNOU
+      WTFOUWMFCWGFCUWTUXIWHWIWJWLWKAUWTUWQUWRUXKWMAUWRCUWTUUNUUQUVFUXCUXIUVHAUX
+      GUWLUWMFCWNTWDWOWPWQUWPUVAUUHUVBUUIUWPUUTUUFUUGUWPUUGUWTXCMZWRWSWTZUUGUWQ
+      XCMZWRWSWTZUUTUUFUWPWRUXLUXNWSUWPUWTUWQUUGXCUWPUXGUXHAUXGUUBUWMWQZUXJTXAX
+      BUWPUUPUUTUXMRUWPYHXLNZPNZUUOUUAUWPUUAYNUXRUUOUGAUUBXMZUWPYNUXRCUUNFYMYHU
+      UOUXQUVFUVPUVQUVRUXPUXQSUXRSUVGXDXEXFUUGUUOUUSUUNCUUAUWTUVIUVFUVGUXIUUGSZ
+      XGTUWPUUBUUFUXORUXSUUGYNUUEYMYHUUAUWQUUESZUVQUVRUXEUXTXGTXHWMAUVBUUIRZUUB
+      AUXGUYBUWMFCYHUVBUVPUVKXITWQXJXNXKUUBUUDUUJXOVQXPXQYNUUEYMYHUUIUUAYIUUCUV
+      QUVRUXFUYAYISUUISUOUUAYNYKXRXSXTYAHYNYKXRYBYOYLYCYBAYLYOYRAYLQZBCDEFGHIJU
+      YCAUWLAYLVFZKTUYCUWHQZUWIYQUWJOUYEAUWHUYEUYCAUYCUWHVFUYDTUYCUWHXMYDLTUYCY
+      LHUUOOAYLXMUUOUUNCHYKUVFUVGUVJYETYFXKYG $.
+  $}
+
+  ${
+    $d G x $.  $d G y $.  $d M x $.  $d M y $.  $d R x $.  $d R y $.  $d x y $.
+    mon1pprod.g $e |- G = ( mulGrp ` ( Poly1 ` R ) ) $.
+    mon1pprod.m $e |- M = ( Monic1p ` R ) $.
+    mon1pprod.r $e |- ( ph -> R e. NzRing ) $.
+    mon1pprod.i $e |- ( ph -> I e. _V ) $.
+    mon1pprod.f $e |- ( ph -> F : I --> M ) $.
+    mon1pprod.c $e |- ( ph -> ran F C_ ( ( Cntz ` G ) ` ran F ) ) $.
+    mon1pprod.w $e |- ( ph -> F finSupp ( 0g ` G ) ) $.
+    $( A product of pairwise commuting monic polynomials with finite support
+       relative to the identity polynomial is monic.  The coefficient ring need
+       not be commutative.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    mon1pprod $p |- ( ph -> ( G gsum F ) e. M ) $=
+      ( vx vy cfv eqid wcel syl wceq cvv c0g ccntz cpl1 crg cmnd ply1nz nzrring
+      cnzr ringmgp csubmnd cbs wss cur cv cmulr wral mon1pcl ssriv a1i cdg1 cc0
+      co mon1pid simpld wa wne adantr ad2antrl simprr sselid ringcl syl3anc cn0
+      cco1 caddc crlreg mon1pn0 mon1pldg unitrrg 1unit sseldd ad2antll deg1mul2
+      cui eqeltrd deg1nn0cl nn0addcld deg1nn0clb syl2anc mpbird fveq2d coe1mul4
+      oveq12d ringidcl ringlidm syl2anc2 eqtrd ismon1p syl3anbrc ralrimivva w3a
+      wb mgpbas ringidval mgpplusg issubm mpbir3and gsumzsubmcl ) AEFCDUADUBPZD
+      UCPZXJQXKQABUDPZUERZDUFRZAXLUIRZXMABUIRZXOIXLBXLQZUGZSXLUHZSXLDGUJZSJAXPF
+      DUKPRZIXPYAFXLULPZUMZXLUNPZFRZNUOZOUOZXLUPPZVCZFRZOFUQNFUQZYCXPNFYBYBXLBY
+      FFXQYBQZHURZUSZUTXPYEYDBVAPZPVBTYOXLBYDFXQYDQZHYOQZVDVEXPYJNOFFXPYFFRZYGF
+      RZVFZVFZYIYBRZYIXLUBPZVGZYIYOPZYIVOPZPZBUNPZTYJUUAXMYFYBRZYGYBRZUUBXPXMYT
+      XPXOXMXRXSSZVHYRUUIXPYSYMVIZUUAFYBYGYNXPYRYSVJVKZYBXLYHYFYGYLYHQZVLVMZUUA
+      UUDUUEVNRZUUAUUEYFYOPZYGYOPZVPVCZVNUUAYBYOXLBYHBVQPZYFYGUUCYQXQUUTQZYLUUN
+      UUCQZXPBUERZYTBUHZVHZUULYRYFUUCVGZXPYSXLBYFFUUCXQUVBHVRVIZUUAUUQYFVOPPZUU
+      HUUTYRUVHUUHTXPYSYOBUUHYFFYQUUHQZHVSVIZXPUUHUUTRYTXPBWEPZUUTUUHXPUVCUVKUU
+      TUMUVDBUVKUUTUVAUVKQZVTSXPUVCUUHUVKRUVDBUVKUUHUVLUVIWASWBVHWFUUMYSYGUUCVG
+      ZXPYRXLBYGFUUCXQUVBHVRWCZWDZUUAUUQUURUUAUVCUUIUVFUUQVNRUVEUULUVGYBYOXLBYF
+      UUCYQXQUVBYLWGVMUUAUVCUUJUVMUURVNRUVEUUMUVNYBYOXLBYGUUCYQXQUVBYLWGVMWHWFU
+      UAUVCUUBUUDUUPXCUVEUUOYBYOXLBYIUUCYQXQUVBYLWIWJWKUUAUUGUUSUUFPZUUHUUAUUEU
+      USUUFUVOWLUUAUVPUVHUURYGVOPPZBUPPZVCZUUHUUAYBYOBYHUVRYFYGXLUUCXQUUNUVRQZY
+      LYQUVBUVEUULUVGUUMUVNWMUUAUVSUUHUUHUVRVCZUUHUUAUVHUUHUVQUUHUVRUVJYSUVQUUH
+      TXPYRYOBUUHYGFYQUVIHVSWCWNXPUWAUUHTZYTXPUVCUUHBULPZRUWBUVDUWCBUUHUWCQZUVI
+      WOUWCBUVRUUHUUHUWDUVTUVIWPWQVHWRWRWRYBYOXLBUUHYIFUUCXQYLUVBYQHUVIWSWTXAXP
+      XNYAYCYEYKXBXCXPXMXNUUKXTSNOYBYHFDYDYBXLDGYLXDXLYDDGYPXEXLYHDGUUNXFXGSXHS
+      KLMXI $.
+  $}
+
+  ${
+    $d F a $.  $d F b $.  $d F k $.  $d F l $.  $d I a $.  $d I b $.  $d I k $.
+    $d I l $.  $d K a $.  $d K b $.  $d K k $.  $d K l $.  $d R a $.  $d R b $.
+    $d R k $.  $d R l $.  $d a b $.  $d a k $.  $d a l $.  $d a ph $.
+    $d b k $.  $d b l $.  $d b ph $.  $d k l $.  $d k ph $.  $d l ph $.
+    $d F i $.  $d I i $.  $d K i $.  $d R i $.  $d i ph $.
+    mhmprod0.r $e |- ( ph -> R e. IDomn ) $.
+    mhmprod0.k $e |- ( ph -> K e. ( G MndHom ( mulGrp ` R ) ) ) $.
+    mhmprod0.i $e |- ( ph -> I e. Fin ) $.
+    mhmprod0.f $e |- ( ph -> F : I --> ( Base ` G ) ) $.
+    mhmprod0.c $e |- ( ph -> ran F C_ ( ( Cntz ` G ) ` ran F ) ) $.
+    $( A multiplicative map into an integral domain sends a finite product of
+       commuting terms to zero exactly when it sends some factor to zero.  The
+       source can be any monoid.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    mhmprod0 $p |- ( ph -> ( ( K ` ( G gsum F ) ) = ( 0g ` R ) <-> E. i e. I (
+      K ` ( F ` i ) ) = ( 0g ` R ) ) ) $=
+      ( vk cgsu co cfv wceq wcel eqid c0 va vb vl c0g ccom crn cv wrex cmgp cbs
+      cvv ccntz cmhm cmnd mhmrcl1 syl mhmrcl2 cfn elexd fvexd fdmfifsupp eqeq1d
+      gsumzmhm cmpt wb csn cun mpteq1 mpt0 eqtrdi oveq2d rneqd eleq2d ringidval
+      bibi12d cur gsum0 a1i cdomn cnzr wne ccrg df-idom eleqtrdi elin2d domnnzr
+      cidom cin nzrnz 3syl eqnetrd neneqd wn noel rn0 eleq2i mtbir 2falsed cdif
+      wss wi wa simpr orbi1d cmulr mgpbas mgpplusg ccmn elin1d crngmgp ad2antrr
+      wo simplr ssfid wf fco syl2anc ad3antrrr sselda ffvelcdmd eldifbd eldifad
+      mhmf fveq2 gsumunsn ralrimiva gsummptcl domneq0 syl3anc bitrd adantr fvex
+      elrnmpti rexun bicomi vex eqeq2d eqcom bitrdi 3bitr4d rexsn 3bitri anasss
+      orbi12i ex findcard2d feqmptd bitr3d wfn ffn simpl fvco3d rexbidva 3bitrd
+      fvelrnb ) AEDNOGPZBUDPZQZUUQGDUEZUFZRZCUGZUUSPZUUQQZCFUHZUVBDPGPZUUQQZCFU
+      HABUIPZUUSNOZUUQQZUURUVAAUVIUUPUUQAFEUJPZDEUVHGUKEUDPZEULPZUVKSZUVMSAGEUV
+      HUMORZEUNRIEUVHGUOUPAUVOUVHUNRIEUVHGUQUPAFURJUSIKLUVLSAFUVKDUKUVLKJAEUDUT
+      VAVCVBAUVHMFMUGZUUSPZVDZNOZUUQQZUUQUVRUFZRZUVJUVAAUVHMUAUGZUVQVDZNOZUUQQZ
+      UUQUWDUFZRZVEUVHTNOZUUQQZUUQTUFZRZVEUVHMUBUGZUVQVDZNOZUUQQZUUQUWNUFZRZVEZ
+      UVHMUWMUCUGZVFZVGZUVQVDZNOZUUQQZUUQUXCUFZRZVEZUVTUWBVEUAUBUCFUWCTQZUWFUWJ
+      UWHUWLUXIUWEUWIUUQUXIUWDTUVHNUXIUWDMTUVQVDTMUWCTUVQVHMUVQVIVJZVKVBUXIUWGU
+      WKUUQUXIUWDTUXJVLVMVOUWCUWMQZUWFUWPUWHUWRUXKUWEUWOUUQUXKUWDUWNUVHNMUWCUWM
+      UVQVHZVKVBUXKUWGUWQUUQUXKUWDUWNUXLVLVMVOUWCUXBQZUWFUXEUWHUXGUXMUWEUXDUUQU
+      XMUWDUXCUVHNMUWCUXBUVQVHZVKVBUXMUWGUXFUUQUXMUWDUXCUXNVLVMVOUWCFQZUWFUVTUW
+      HUWBUXOUWEUVSUUQUXOUWDUVRUVHNMUWCFUVQVHZVKVBUXOUWGUWAUUQUXOUWDUVRUXPVLVMV
+      OAUWJUWLAUWIUUQAUWIBVPPZUUQUWIUXQQAUVHUXQBUXQUVHUVHSZUXQSZVNVQVRABVSRZBVT
+      RUXQUUQWAAWBVSBABWGWBVSWHHWCWDZWEZBWFBUXQUUQUXSUUQSZWIWJWKWLUWLWMAUWLUUQT
+      RUUQWNUWKTUUQWOWPWQVRWRAUWMFWTZUWTFUWMWSZRZUWSUXHXAAUYDXBZUYFXBZUWSUXHUYH
+      UWSXBZUWPUWTUUSPZUUQQZXLZUWRUYKXLZUXEUXGUYIUWPUWRUYKUYHUWSXCXDUYHUXEUYLVE
+      UWSUYHUXEUWOUYJBXEPZOZUUQQZUYLUYHUXDUYOUUQUYHUWMBUJPZUYNMUVHUWTUYEUVQUYJU
+      YQBUVHUXRUYQSZXFZBUYNUVHUXRUYNSZXGAUVHXHRZUYDUYFABWBRVUAAWBVSBUYAXIBUVHUX
+      RXJUPXKZUYHFUWMAFURRUYDUYFJXKAUYDUYFXMZXNZUYHUVPUWMRZXBFUYQUVPUUSAFUYQUUS
+      XOZUYDUYFVUEAUVKUYQGXOZFUVKDXOZVUFAUVOVUGIUVKUYQEUVHGUVNUYSYCUPKFUVKUYQGD
+      XPXQZXRUYHUWMFUVPVUCXSXTZUYGUYFXCZUYHUWTFUWMVUKYAUYHFUYQUWTUUSAVUFUYDUYFV
+      UIXKUYHUWTFUWMVUKYBXTZUVPUWTUUSYDZYEVBUYHUXTUWOUYQRUYJUYQRUYPUYLVEAUXTUYD
+      UYFUYBXKUYHUYQMUVHUWMUVQUYSVUBVUDUYHUVQUYQRMUWMVUJYFYGVULUYQBUYNUWOUYJUUQ
+      UYRUYTUYCYHYIYJYKUXGUYMVEUYIUXGUUQUVQQZMUXBUHVUNMUWMUHZVUNMUXAUHZXLUYMMUX
+      BUVQUUQUXCUXCSUVPUUSYLZYMVUNMUWMUXAYNVUOUWRVUPUYKUWRVUOMUWMUVQUUQUWNUWNSV
+      UQYMYOVUNUYKMUWTUCYPUVPUWTQZVUNUUQUYJQUYKVURUVQUYJUUQVUMYQUUQUYJYRYSUUAUU
+      DUUBVRYTUUEUUCJUUFAUVIUVSUUQAUUSUVRUVHNAMFUYQUUSVUIUUGZVKVBAUUTUWAUUQAUUS
+      UVRVUSVLVMYTUUHAUUSFUUIZUVAUVEVEAVUFVUTVUIFUYQUUSUUJUPCFUUQUUSUUOUPAUVDUV
+      GCFAUVBFRZXBZUVCUVFUUQVVBFUVKUVBGDVVBAVUHAVVAUUKKUPAVVAXCUULVBUUMUUN $.
+  $}
+
+  ${
+    $d F u $.  $d L i $.  $d R i u $.  $d S i $.  $d Z i u $.  $d i ph u $.
+    ply1prdlin.l $e |- L = ( i e. S |-> ( ( var1 ` R ) ( -g ` ( Poly1 ` R ) ) (
+      ( algSc ` ( Poly1 ` R ) ) ` i ) ) ) $.
+    ply1prdlin.f $e |- F = ( ( mulGrp ` ( Poly1 ` R ) ) gsum L ) $.
+    ply1prdlin.r $e |- ( ph -> R e. IDomn ) $.
+    ply1prdlin.s $e |- ( ph -> S C_ ( Base ` R ) ) $.
+    ply1prdlin.i $e |- ( ph -> S e. Fin ) $.
+    ply1prdlin.z $e |- ( ph -> Z e. ( Base ` R ) ) $.
+    $( The product of the monic linear factors belonging to a finite subset of
+       an integral domain is monic and vanishes at precisely the elements of
+       that subset, including when the subset is empty.  (Contributed by Zhi
+       Wang, 1-Dec-2026.) $)
+    ply1prdlin $p |- ( ph -> ( F e. ( Monic1p ` R ) /\ ( ( ( ( eval1 ` R ) ` F
+      ) ` Z ) = ( 0g ` R ) <-> Z e. S ) ) ) $=
+      ( cfv wcel wceq co eqid syl wf vu cmn1 ce1 c0g wb cpl1 cmgp cgsu idomdomd
+      cdomn cnzr domnnzr cfn elexd cv1 cv cascl csg cmpt cdg1 ccnv csn cima cbs
+      wa c1 simpl idomcringd sselda ply1remlem simp1d fmpttd feq1i sylibr ccntz
+      ccrg mgpbas ccmn ply1crng crngmgp cntzcmnf cvv fvexd fdmfifsupp mon1pprod
+      mon1pcl eqeltrid fveq2 fveq1d fvmptd3 a1i fveq2d eqtr3d eqeq1d evl1maprhm
+      wrex crh cmhm rhmmhm feq3dd mhmprod0 ovexd fvmpt2d eqtrd wfn cpws evl1rhm
+      rhmf ffvelcdmd pwselbas ffn fniniseg biantrurd bitr4d simp3d eleq2d elsn2
+      vex bitrdi bitr3d bitrd rexbidva 3bitrd clel5 bitr4di jca ) AEBUBNZOZGEBU
+      CNZNZNZBUDNZPZGCOZUEAEBUFNZUGNZFUHQZYGIABFYPCYGYPRZYGRZABUJOBUKOZABJUIBUL
+      SZACUMLUNACYGDCBUONZDUPZYOUQNZNZYOURNZQZUSZTCYGFTADCUUGYGAUUCCOZVEZUUGYGO
+      ZUUGBUTNZNVFPZUUGYINZVAYLVBVCZUUCVBZPZUUJUUDYOVDNZUULYOBYGUUGBVDNZUUFUUCY
+      IUUBYLYORZUURRZUUSRZUUBRUUFRUUDRUUGRYIRZUUJAYTAUUIVGZUUASUUJABVPOZUVDABJV
+      HZSZACUUSUUCKVIYSUULRYLRVJZVKZVLCYGFUUHHVMVNACUURFYPYPVONZUURYOYPYRUVAVQZ
+      UVJRAYOVPOZYPVROAUVEUVLUVFYOBUUTVSSYOYPYRVTSACUURUUHTCUURFTADCUUGUURUUJUU
+      KUUGUUROUVIUURYOBUUGYGUUTUVAYSWFSZVLCUURFUUHHVMVNZWAZACUURFWBYPUDNUVNLAYP
+      UDWCWDWEWGZAYMGUUCPZDCWPZYNAYMYQUAUURGUAUPZYINZNZUSZNZYLPUUCFNZUWBNZYLPZD
+      CWPUVRAYKUWCYLAEUWBNYKUWCAUAEUWAYKUURUWBWBUWBRZUVSEPGUVTYJUVSEYIWHWIAYHEU
+      UROUVPUURYOBEYGUUTUVAYSWFSAGYJWCWJAEYQUWBEYQPAIWKWLWMWNABDFYPCUWBJAUWBYOB
+      WQQOUWBYPBUGNZWRQOAUUSYOBUURUWBYIGUAUVCUUTUVBUVAUVFMUWGWOYOBUWBYPUWHYRUWH
+      RWSSLACUURYPVDNZFUURUWIPAUVKWKUVNWTUVOXAAUWFUVQDCUUJUWFGUUNNZYLPZUVQUUJUW
+      EUWJYLUUJUWEUUGUWBNUWJUUJUWDUUGUWBADCUUGFWBFUUHPAHWKUUJUUBUUEUUFXBXCWLUUJ
+      UAUUGUWAUWJUURUWBWBUWGUVSUUGPGUVTUUNUVSUUGYIWHWIUVMUUJGUUNWCWJXDWNUUJGUUO
+      OZUWKUVQUUJUWLGUUSOZUWKVEZUWKUUJUUNUUSXEZUWLUWNUEUUJUUSUUSUUNTUWOUUJUUSBU
+      USBUUSXFQZVDNZWBUUNUWPWBUWPRZUVBUWQRZUUJBVPUVGUNUUJBVDWCUUJUURUWQUUGYIUUJ
+      YIYOUWPWQQOZUURUWQYITUUJUVEUWTUVGUUSYOBUWPYIUVCUUTUWRUVBXGSUURUWQYOUWPYIU
+      VAUWSXHSUVMXIXJUUSUUSUUNXKSUUSYLGUUNXLSUUJUWMUWKUUJAUWMUVDMSXMXNUUJUWLGUU
+      POUVQUUJUUOUUPGUUJUUKUUMUUQUVHXOXPGUUCDXRXQXSXTYAYBYCDCGYDYEYF $.
+  $}
+
+  ${
+    $d F u $.  $d H i u $.  $d I a i $.  $d I i u $.  $d L i $.  $d N a $.
+    $d N u $.  $d R a i $.  $d R i u $.  $d T a i $.  $d a i ph $.  $d ph u $.
+    ply1prdperm.l $e |- L = ( a e. I |-> ( ( var1 ` R ) ( -g ` ( Poly1 ` R ) )
+      ( ( algSc ` ( Poly1 ` R ) ) ` ( N ` a ) ) ) ) $.
+    ply1prdperm.f $e |- F = ( ( mulGrp ` ( Poly1 ` R ) ) gsum L ) $.
+    ply1prdperm.r $e |- ( ph -> R e. CRing ) $.
+    ply1prdperm.h $e |- ( ph -> H e. ( R RingHom R ) ) $.
+    ply1prdperm.i $e |- ( ph -> I e. Fin ) $.
+    ply1prdperm.n $e |- ( ph -> N : I --> ( Base ` R ) ) $.
+    ply1prdperm.t $e |- ( ph -> T : I -1-1-onto-> I ) $.
+    ply1prdperm.p $e |- ( ( ph /\ i e. I ) -> ( H ` ( N ` i ) ) = ( N ` ( T ` i
+      ) ) ) $.
+    $( The product of monic linear factors is invariant under coefficient
+       transport by an endomorphism that permutes the indexed roots.  Repeated
+       roots are allowed, and the endomorphism need not be invertible on the
+       coefficient ring.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    ply1prdperm $p |- ( ph -> ( H o. F ) = F ) $=
+      ( cfv syl vu cpl1 cbs cv ccom cmpt cvv eqid coeq2 cmgp cgsu co c0g mgpbas
+      ccrg wcel ccmn ply1crng crngmgp cfn elexd cv1 cascl csg wf cgrp simpl crg
+      wa crngring ringgrp vr1cl ply1sclf simpr ffvelcdmd grpsubcl syl3anc feq1i
+      fmpttd sylibr fvexd fdmfifsupp gsumcl eqeltrid crh coexd fvmptd3 wceq a1i
+      fveq2d rhmply1 rhmmhm ccntz cntzcmnf fveq2 oveq2d rhmsub rhmply1vr1 eqtrd
+      cmhm rhmply1scl oveq12d wf1o ffvelcdmda eqtr4d mhmgsumperm eqtr4di eqtr3d
+      f1of ) AEUABUBSZUCSZFUAUDZUEZUFZSZFEUEZEAUAEXMXPXKXNUGXNUHZXLEFUIAEXJUJSZ
+      HUKULZXKLAGXKHXRUGXRUMSZXKXJXRXRUHZXKUHZUNZXTUHAXJUOUPZXRUQUPABUOUPZYDMXJ
+      BXJUHZURTZXJXRYAUSTZAGUTOVAZAGXKJGBVBSZJUDZISZXJVCSZSZXJVDSZULZUFZVEGXKHV
+      EAJGYPXKAYKGUPZVIZXJVFUPZYJXKUPZYNXKUPYPXKUPYSAYTAYRVGZAXJVHUPZYTAYDUUCYG
+      XJVJTXJVKTZTYSAUUAUUBABVHUPZUUAAYEUUEMBVJTZXKXJBYJYJUHZYFYBVLTZTYSBUCSZXK
+      YLYMYSAUUIXKYMVEZUUBAUUEUUJUUFYMXKXJBUUIYFYMUHUUIUHYBVMTZTYSGUUIYKIYSAGUU
+      IIVEZUUBPTAYRVNVOVOXKXJYOYJYNYBYOUHZVPVQVSGXKHYQKVRVTZAGXKHUGXTUUNOAXRUMW
+      AWBZWCWDZAFEUGUGAFBBWEULZNVAAEXKUUPVAWFWGAXOXSEAXOXSXNSXSAEXSXNEXSWHALWIW
+      JAXKCDHXRGXNYCYIAXNXJXJWEULUPZXNXRXRWTULUPAXKXJXJBBXNFUAYFYFYBXQNWKZXJXJX
+      NXRXRYAYAWLTUUNAGXKHXRXRWMSZYCUUTUHYHUUNWNUUOQADUDZGUPZVIZUVAHSZXNSZYJUVA
+      CSZISZYMSZYOULZUVFHSUVCUVEYJUVAISZYMSZYOULZXNSZUVIUVCUVDUVLXNUVCJUVAYPUVL
+      GHXKKYKUVAWHZYNUVKYJYOUVNYLUVJYMYKUVAIWOWJWPAUVBVNZUVCYTUUAUVKXKUPZUVLXKU
+      PUVCAYTAUVBVGZUUDTZUVCAUUAUVQUUHTZUVCUUIXKUVJYMUVCAUUJUVQUUKTZUVCGUUIUVAI
+      UVCAUULUVQPTZUVOVOZVOZXKXJYOYJUVKYBUUMVPVQWGWJUVCUVMYJXNSZUVKXNSZYOULZUVI
+      UVCUURUUAUVPUVMUWFWHUVCAUURUVQUUSTUVSUWCYJUVKXJXJXNYOYOXKYBUUMUUMWQVQUVCU
+      WDYJUWEUVHYOUVCAUWDYJWHUVQAXKXJXJBBXNFYJYJUAYFYFYBXQUUGUUGNWRTUVCUWEUVJFS
+      ZYMSUVHUVCUVJXJXJBBXNFUAYFYFXQUVCAFUUQUPUVQNTUWBXAUVCUWGUVGYMRWJWSXBWSWSU
+      VCJUVFYPUVIGHXKKYKUVFWHZYNUVHYJYOUWHYLUVGYMYKUVFIWOWJWPAGGUVACAGGCXCGGCVE
+      QGGCXITXDZUVCYTUUAUVHXKUPUVIXKUPUVRUVSUVCUUIXKUVGYMUVTUVCGUUIUVFIUWAUWIVO
+      VOXKXJYOYJUVHYBUUMVPVQWGXEXFWSLXGXH $.
+  $}
+
+  ${
+    $d H a g h i o $.  $d H b g h o $.  $d H b g o x $.  $d K b g o $.
+    $d R a g h i o $.  $d R b g h o $.  $d R a g i o v $.  $d R b g o v x $.
+    $d Z a g i o $.  $d Z b g o $.  $d a g i o ph $.  $d b g o ph $.
+    autfiint.k $e |- K = { x e. ( Base ` R ) | A. g e. H ( g ` x ) = x } $.
+    autfiint.r $e |- ( ph -> R e. IDomn ) $.
+    autfiint.h $e |- ( ph -> H C_ ( R RingHom R ) ) $.
+    autfiint.z $e |- ( ph -> Z e. ( Base ` R ) ) $.
+    autfiint.i $e |- ( ( ph /\ g e. H ) -> g : ( Base ` R ) -1-1-> ( Base ` R )
+      ) $.
+    $( An element of an integral domain satisfies a monic polynomial over the
+       common fixed subring of a family of injective endomorphisms exactly when
+       it belongs to a finite subset permuted by them all.  The endomorphisms
+       need not be surjective or form a group.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    autfiint $p |- ( ph -> ( E. b e. ( Monic1p ` ( R |`s K ) ) ( ( ( eval1 ` R
+      ) ` b ) ` Z ) = ( 0g ` R ) <-> E. o e. ( Fin i^i ~P ( Base ` R ) ) ( Z e.
+      o /\ A. h e. H ( h " o ) = o ) ) ) $=
+      ( cfv wceq wcel wa syl vv va vi ce1 c0g cress cmn1 wrex cima wral cfn cbs
+      cv co cpw cin ccnv csn eleq2 imaeq2 id eqeq12d ralbidv anbi12d simpl eqid
+      cidom cpl1 ccom simpr crg idomringd crh wss sseldd mon1pfix mpbid mon1pcl
+      simpld wne mon1pn0 wf1 jca simprd r19.21bi ply1rootperm cdm cnvimass cpws
+      a1i wfn wf cvv ccrg idomcringd elexd fvexd evl1rhm ffvelcdmd pwselbas ffn
+      rhmf fndm sseqtrd wb elpw2g mpbird elind fniniseg mpbir2and imaeq1 eqeq1d
+      cbvralvw sylib rspcedvdw ex rexlimdva cmgp cv1 cascl csg cmpt cgsu fveq1d
+      fveq2 oveq2d cbvmptv elin2d elin1d ply1prdlin cres fvresi eqcomd mpteq2ia
+      cid fveq2d eqtri wf1o f1of syl2anc ax-mp f1ores rspcva f1oeq3d ffvelcdmda
+      f1oi fssd fvresd eqtrd eqtr4d ply1prdperm ralrimiva impbid ) AIJUMZCUDPZP
+      ZPZCUEPZQZJCHUFUNUGPZUHZIFUMZRZEUMZUVBUIZUVBQZEGUJZSZFUKCULPZUOZUPZUHZAUU
+      SUVLJUUTAUUNUUTRZSZUUSUVLUVNUUSSZUVHIUUPUQUURURZUIZRZUVDUVQUIZUVQQZEGUJZS
+      FUVQUVKUVBUVQQZUVCUVRUVGUWAUVBUVQIUSUWBUVFUVTEGUWBUVEUVSUVBUVQUVBUVQUVDUT
+      UWBVAVBVCVDUVOUVNUVQUVKRUVNUUSVEZUVNUKUVJUVQUVNUVQUKRZDUMZUVQUIZUVQQZDGUJ
+      ZUVNCDUUNGUVQUVQVFUVNACVGRZAUVMVEZLTUVNUUNCUGPZRZUUNCVHPZULPZRUVNUWLUWEUU
+      NVIUUNQZDGUJZUVNUVMUWLUWPSAUVMVJUVNBCDGHUVIUUNUVIVFZKUVNACVKRZUWJACLVLZTU
+      VNUWEGRZSZGCCVMUNZUWEUXAAGUXBVNZUXAUVNAUVNUWTVEUWJTZMTUVNUWTVJZVOZVPVQZVS
+      ZUWNUWMCUUNUWKUWMVFZUWNVFZUWKVFZVRTZUVNUWLUUNUWMUEPZVTUXHUWMCUUNUWKUXMUXI
+      UXMVFUXKWATUXFUXAAUWTSZUVIUVIUWEWBZUXAAUWTUXDUXEWCOTUVNUWODGUVNUWLUWPUXGW
+      DWEWFZVSUVNUVQUVJRZUVQUVIVNZUVNUVQUUPWGZUVIUVQUXSVNUVNUUPUVPWHWJUVNUUPUVI
+      WKZUXSUVIQUVNUVIUVIUUPWLUXTUVNUVICUVICUVIWIUNZULPZWMUUPUYAWMUYAVFZUWQUYBV
+      FZUVNCWNUVNACWNRZUWJACLWOZTZWPUVNCULWQZUVNUWNUYBUUNUUOUVNUUOUWMUYAVMUNRZU
+      WNUYBUUOWLUVNUYEUYIUYGUVIUWMCUYAUUOUUOVFUXIUYCUWQWRTUWNUYBUWMUYAUUOUXJUYD
+      XBTUXLWSWTUVIUVIUUPXATZUVIUUPXCTXDUVNUVIWMRZUXQUXRXEUYHUVQUVIWMXFTXGXHTUV
+      OUVRUWAUVOUVRIUVIRZUUSUVOAUYLUVOUVNAUWCUWJTNTUVNUUSVJUVOUVNUVRUYLUUSSXEZU
+      WCUVNUXTUYMUYJUVIUURIUUPXITTXJUVOUVNUWAUWCUVNUWHUWAUVNUWDUWHUXPWDUWGUVTDE
+      GUWEUVDQUWFUVSUVQUWEUVDUVQXKXLXMXNTWCXOXPXQAUVHUVAFUVKAUVBUVKRZSZUVHUVAUY
+      OUVHSZUUSIUWMXRPUAUVBCXSPZUAUMZUWMXTPZPZUWMYAPZUNZYBZYCUNZUUOPZPZUURQZJVU
+      DUUTUUNVUDQZUUQVUFUURVUHIUUPVUEUUNVUDUUOYEYDXLUYPVUDUUTRVUDUWKRZUWEVUDVIV
+      UDQZDGUJUYPUYOVUIUYOUVHVEZUYOVUIVUGUVCXEZUYOCUVBUBVUDVUCIUAUBUVBVUBUYQUBU
+      MZUYSPZVUAUNZUYRVUMQUYTVUNUYQVUAUYRVUMUYSYEYFYGZVUDVFZUYOAUWIAUYNVEZLTUYO
+      UVBUVJRZUVBUVIVNZUYOUKUVJUVBAUYNVJZYHUYOUYKVUSVUTXEUYOCULWQUVBUVIWMXFTVQZ
+      UYOUKUVJUVBVVAYIZUYOAUYLVURNTYJZVSTUYPVUJDGUYPUWTSZCUWEUVBYKZUCVUDUWEUVBV
+      UCYOUVBYKZUBVUCUBUVBVUOYBUBUVBUYQVUMVVGPZUYSPZVUAUNZYBVUPUBUVBVUOVVJVUMUV
+      BRZVUNVVIUYQVUAVVKVUMVVHUYSVVKVVHVUMUVBVUMYLYMYPYFYNYQVUQVVEAUYEVVEUYPAUY
+      PUWTVEZUYPUYOAVUKVURTZTZUYFTVVEGUXBUWEVVEAUXCVVNMTUYPUWTVJZVOZVVEUYOUVBUK
+      RVVEUYPUYOVVLVUKTZVVCTVVEUVBUVBUVIVVGUVBUVBVVGWLZVVEUVBUVBVVGYRVVRUVBUUFU
+      VBUVBVVGYSUUAWJVVEUYOVUTVVQVVBTZUUGVVEUVBUWEUVBUIZVVFYRZUVBUVBVVFYRZVVEUX
+      OVUTVWAVVEUXNUXOVVEAUWTVVNVVOWCOTVVSUVIUVIUVBUWEUUBYTVVEVVTUVBUVBVVFVVEUW
+      TUVGVVTUVBQZVVOVVEUYPUVGVVLUYPUVCUVGUYOUVHVJZWDTUVFVWCEUWEGUVDUWEQUVEVVTU
+      VBUVDUWEUVBXKXLUUCYTUUDVQZVVEUCUMZUVBRZSZVWFVVGPZUWEPVWFUWEPZVWFVVFPZVVGP
+      ZVWHVWIVWFUWEVWHVWGVWIVWFQVVEVWGVJZUVBVWFYLTYPVWHVWLVWKVWJVWHVWKUVBRVWLVW
+      KQVVEUVBUVBVWFVVFVVEVWBUVBUVBVVFWLVWEUVBUVBVVFYSTUUEUVBVWKYLTVWHVWFUVBUWE
+      VWMUUHUUIUUJUUKUULUYPBCDGHUVIVUDUWQKUYPAUWRVVMUWSTVVPVPXJUYPVUGUVCUYPUVCU
+      VGVWDVSUYPUYOVULVUKUYOVUIVULVVDWDTXGXOXPXQUUM $.
+  $}
+
+  ${
+    $d F t $.  $d R t $.  $d S t $.  $d ph t $.
+    ply1rhminj.r $e |- ( ph -> R e. DivRing ) $.
+    ply1rhminj.f $e |- ( ph -> F e. ( ( Poly1 ` R ) RingHom S ) ) $.
+    $( A ring homomorphism out of a univariate polynomial ring over a division
+       ring is injective exactly when the image of the monic polynomials omits
+       zero.  This applies to evaluation in any target ring.  (Contributed by
+       Zhi Wang, 1-Dec-2026.) $)
+    ply1rhminj $p |- ( ph -> ( F : ( Base ` ( Poly1 ` R ) ) -1-1-> ( Base ` S )
+      <-> ( 0g ` S ) e/ ( F " ( Monic1p ` R ) ) ) ) $=
+      ( vt cfv cbs c0g cima wcel wn wceq wb eqid syl wa simpl simpr wf1 csn wne
+      cpl1 cmn1 wnel ccnv crh co rhmkerinj bicomd necon3abid cig1p cdg1 cdif cr
+      clt cinf cdr w3a kerlidl ig1pval3 syl3anc simp1d wfn wf rhmf ffn fniniseg
+      clidl mpbid simprd simpld simp2d fnfvimad eqeltrrd ex cv wrex wss mon1pcl
+      ssriv a1i fvelimab syl2anc mon1pn0 neneqd mpbir2and elsni mtand rexlimdva
+      eleqtrd neqned sylbid impbid bitr3d con1bid df-nel bitr4di ) ABUDHZIHZCIH
+      ZDUAZCJHZDBUEHZKZLZMZXDXFUFAXHXCAXCXGADUGXDUBKZWTJHZUBZUCZXCMXGAXCXIXKAXC
+      XIXKNZADWTCUHUILZXCXMOFXAXBWTCDXJXDXAPZXBPZXJPZXDPZUJQUKULAXLXGAXLXGAXLRZ
+      XIBUMHZHZDHZXDXFXSYAXALZYBXDNZXSYAXILZYCYDRZXSYEYAXELZYABUNHZHYHXIXKUOKUP
+      UQURNZXSBUSLZXIWTVJHZLZXLYEYGYIUTXSAYJAXLSZEQXSAYLYMAXNYLFWTCDYKXDYKPZXRV
+      AQQAXLTYHWTBYKXTXIXEXJWTPZXTPXQYNYHPXEPZVBVCZVDXSDXAVEZYEYFOXSAYRYMAXAXBD
+      VFZYRAXNYSFXAXBWTCDXOXPVGQXAXBDVHQZQZXAXDYADVIQVKZVLXSXAYAXEDUUAXSYCYDUUB
+      VMXSYEYGYIYQVNVOVPVQAXGGVRZDHXDNZGXEVSZXLAYRXEXAVTZXGUUEOYTUUFAGXEXAXAWTB
+      UUCXEYOXOYPWAZWBWCGXAXEXDDWDWEAUUDXLGXEAUUCXELZRZUUDXLUUIUUDRZXIXKUUJXMUU
+      CXJNZUUJUUCXJUUJUUIUUCXJUCZUUIUUDSZUUIUUHUULAUUHTZWTBUUCXEXJYOXQYPWFQQWGU
+      UJXMRZUUCXKLUUKUUOUUCXIXKUUOUUJUUCXILZUUJXMSUUJUUPUUCXALZUUDUUJUUIUUQUUMU
+      UIUUHUUQUUNUUGQQUUIUUDTUUJYRUUPUUQUUDROUUJAYRUUJUUIAUUMAUUHSQYTQXAXDUUCDV
+      IQWHQUUJXMTWLUUCXJWIQWJWMVQWKWNWOWPWQUKXDXFWRWS $.
+  $}
+
+  ${
+    $d F x y $.  $d P x y $.  $d T x y $.  $d U x y $.  $d V x y $.
+    $d ph x y $.
+    rhmfocan.p $e |- ( ph -> P e. ( U RingHom V ) ) $.
+    rhmfocan.r $e |- ( ph -> ran P = ( Base ` V ) ) $.
+    rhmfocan.f $e |- ( ph -> F Fn ( Base ` V ) ) $.
+    $( A function on the range of a surjective ring homomorphism is a ring
+       homomorphism exactly when its composite is one.  Addition,
+       multiplication, and the identity can all be checked before passage to
+       the range.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    rhmfocan $p |- ( ph -> ( F e. ( V RingHom T ) <-> ( F o. P ) e. ( U RingHom
+      T ) ) ) $=
+      ( co wcel wa simpr simpl syl cbs cfv eqid wceq cmgmhm vx crh ccom syl2anc
+      vy rhmco cplusg cmulr cur crg rhmrcl2 rhmf rhmrcl1 ringidcl fvco3d fveq2d
+      wf rhm1 eqtrd eqtr3d cv cmgp cmhm rhmmhm mhmismgmhm crn mgpbas eqtrdi wfn
+      fneq2i sylib mgmhmfocan mpbird mgpplusg syl3anc cghm rhmghm ghmmhm mgmhmf
+      mgmhmlin isrhmd impbida ) AEFCUBJKZEBUCZDCUBJKZAWCLZWCBDFUBJKZWEAWCMWFAWG
+      AWCNGODFCEBUFUDAWELZUAUEFPQZCPQZFUGQZCUGQZFCFUHQZCUHQZFUIQZECUIQZWIRZWORZ
+      WPRZWMRZWNRZWHWGFUJKWHAWGAWENZGOZDFBUKOWHWECUJKAWEMZDCWDUKOWHDUIQZWDQZWOE
+      QZWPWHXFXEBQZEQXGWHDPQZWIXEEBWHWGXIWIBUQXCXIWIDFBXIRZWQULOWHDUJKZXEXIKWHW
+      GXKXCDFBUMOXIDXEXJXERZUNOUOWHXHWOEWHWGXHWOSXCDFXEBWOXLWRUROUPUSWHWEXFWPSX
+      DDCXEWDWPXLWSUROUTWHUAVAZWIKZUEVAZWIKZLZLZEFVBQZCVBQZTJKZXNXPXMXOWMJEQXME
+      QZXOEQZWNJSXRWHYAWHXQNZWHYAWDDVBQZXTTJKZWHWDYEXTVCJKZYFWHWEYGXDDCWDYEXTYE
+      RZXTRZVDOYEXTWDVEOWHBXTEYEXSWHBYEXSVCJKZBYEXSTJKWHWGYJXCDFBYEXSYHXSRZVDOY
+      EXSBVEOWHBVFZWIXSPQZWHAYLWISXBHOZWIFXSYKWQVGZVHWHEWIVIZEYMVIWHAYPXBIOZWIY
+      MEYOVJVKVLVMOXRXQXNWHXQMZXNXPNOZXRXQXPYRXNXPMOZWIWMWNXSXTEXMXOYOFWMXSYKWT
+      VNCWNXTYIXAVNVTVOWJRZWKRZWLRZWHEFCTJKZWIWJEUQWHUUDWDDCTJKZWHWDDCVCJKZUUEW
+      HWDDCVPJKZUUFWHWEUUGXDDCWDVQODCWDVRODCWDVEOWHBCEDFWHBDFVCJKZBDFTJKWHBDFVP
+      JKZUUHWHWGUUIXCDFBVQODFBVRODFBVEOWHYLWIWIYNWQVHWHYPYPYQWIWIEWQVJVKVLVMZWI
+      WJFCEWQUUAVSOXRUUDXNXPXMXOWKJEQYBYCWLJSXRWHUUDYDUUJOYSYTWIWKWLFCEXMXOWQUU
+      BUUCVTVOWAWB $.
+  $}
+
+  ${
+    rhmimiso.k $e |- K = ( `' P " { ( 0g ` V ) } ) $.
+    rhmimiso.l $e |- L = ( `' Q " { ( 0g ` W ) } ) $.
+    rhmimiso.f $e |- F = ( Q o. `' P ) $.
+    rhmimiso.p $e |- ( ph -> P e. ( U RingHom V ) ) $.
+    rhmimiso.q $e |- ( ph -> Q e. ( U RingHom W ) ) $.
+    $( Two ring homomorphisms out of a common source have equal kernels exactly
+       when their canonical correspondence is a ring isomorphism between their
+       images and intertwines the two maps.  This includes injective
+       evaluations at transcendental elements and evaluations satisfying the
+       same polynomial relations.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    rhmimiso $p |- ( ph -> ( K = L <-> ( F e. ( ( V |`s ran P ) RingIso ( W |`s
+      ran Q ) ) /\ ( F o. P ) = Q ) ) ) $=
+      ( wceq co cfv wcel syl eqid ccnv crn cress c0g csn cima crs wa csubrg crh
+      ccom rnrhmsubrg subrg0 sneqd imaeq2d eqtrid eqeq12d cbs wf1o cqg cghm wss
+      simpl ssid a1i resrhm2b syl2anc mpbid rhmghm ghmfibker simpr oveq2d eqtrd
+      wb eqtr3d wfn wfo wf rhmf ffnd subrgss ressbas2 jca sylibr fofibbj simprd
+      df-fo eqeltrd simpld f1ofn rhmfocan mpbird isrim cec cnsg ghmker eqeltrid
+      csubg nsgsubg eqgid rimf1o eqtr4d eceq2d impbida bitrd ) AFGOBUAZHBUBZUCP
+      ZUDQZUEZUFZCUAZICUBZUCPZUDQZUEZUFZOZEXHXNUGPRZEBUKZCOZUHZAFXKGXQAFXFHUDQZ
+      UEZUFXKJAYDXJXFAYCXIAXGHUIQRZYCXIOABDHUJPRZYEMBDHULSZXGHXHYCXHTZYCTUMSUNU
+      OUPAGXLIUDQZUEZUFXQKAYJXPXLAYIXOAXMIUIQRZYIXOOACDIUJPRZYKNCDIULSZXMIXNYIX
+      NTZYITUMSUNUOUPUQAXRYBAXRUHZXSYAYOEXHXNUJPRZXHURQZXNURQZEUSZUHXSYOYPYSYOY
+      PXTDXNUJPZRYOXTCYTYOYSYAYOXFBUKZXLCUKZOZYSYAUHZYODXKUTPZUUAUUBYOAUUEUUAOZ
+      AXRVCZABDXHXKXKTZABDXHUJPRZBDXHVAPRZAYFUUIMAYEXGXGVBZYFUUIVNYGUUKAXGVDVED
+      HXHBXGYHVFVGVHZDXHBVISZVJZSYOUUEDXQUTPZUUBYOXKXQDUTAXRVKVLYOAUUOUUBOZUUGA
+      CDXNXQXQTZACYTRZCDXNVAPRZAYLUURNAYKXMXMVBZYLUURVNYMUUTAXMVDVEDIXNCXMYNVFV
+      GVHZDXNCVISZVJZSVMVOYOAUUCUUDVNZUUGADURQZYQYRBCELABUVEVPZXGYQOZUHUVEYQBVQ
+      AUVFUVGAUVEYQBAUUIUVEYQBVRUULUVEYQDXHBUVETZYQTZVSSVTAXGHURQZVBZUVGAYEUVKY
+      GXGUVJHUVJTZWASXGUVJXHHYHUVLWBSZWCUVEYQBWGWDACUVEVPZXMYROZUHUVEYRCVQAUVNU
+      VOAUVEYRCAUURUVEYRCVRUVAUVEYRDXNCUVHYRTZVSSVTAXMIURQZVBZUVOAYKUVRYMXMUVQI
+      UVQTZWASXMUVQXNIYNUVSWBSWCUVEYRCWGWDWEZSVHZWFZYOAUURUUGUVASWHYOBXNDEXHYOA
+      UUIUUGUULSYOAUVGUUGUVMSYOYSEYQVPYOYSYAUWAWIZYQYREWJSWKWLUWCWCYQYRXHXNEUVI
+      UVPWMWDUWBWCAYBUHZDUDQZUUEWNZXKXQUWDAUWFXKOZAYBVCZAXKDWRQZRZUWGAXKDWOQZRZ
+      UWJAXKXKUWKUUHAUUJUWLUUMDXHBXIXITWPSWQXKDWSSUUEDUVEXKUWEUVHUUETUWETZWTSSU
+      WDUWFUWEUUOWNZXQUWDUUEUUOUWEUWDUUEUUBUUOUWDUUEUUAUUBUWDAUUFUWHUUNSUWDUUCU
+      UDUWDYSYAUWDXSYSUWDYBXSAYBVKZXSYAVCSYQYRXHXNEUVIUVPXASUWDYBYAUWOXSYAVKSWC
+      UWDAUVDUWHUVTSWLVMUWDAUUPUWHUVCSXBXCUWDAUWNXQOZUWHAXQUWIRZUWPAXQUWKRZUWQA
+      XQXQUWKUUQAUUSUWRUVBDXNCXOXOTWPSWQXQDWSSUUODUVEXQUWEUVHUUOTUWMWTSSVMVOXDX
+      E $.
+  $}
+
+  ${
+    $d F x y $.  $d R x y $.  $d T x y $.  $d ph x y $.
+    rhmpresubrg.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    rhmpresubrg.t $e |- ( ph -> T e. ( SubRing ` S ) ) $.
+    $( The inverse image of a subring under a ring homomorphism is a subring of
+       the source.  The homomorphism may have a kernel and its image need not
+       contain the target subring.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    rhmpresubrg $p |- ( ph -> ( `' F " T ) e. ( SubRing ` R ) ) $=
+      ( vx vy csubrg cfv wcel csubg cur co syl eqid wa wb syl3anc ccnv cv cmulr
+      cima wral w3a cghm crh rhmghm subrgsubg ghmpreima syl2anc cbs wf wfn rhmf
+      ffn crg rhmrcl1 ringidcl wceq rhm1 subrg1cl eqeltrd elpreimad simpl simpr
+      elpreima mpbid simpld ringcl rhmmul simprd subrgmcl ralrimiva 3jca mpbird
+      issubrg2 ) AEUADUDZBJKLZVSBMKLZBNKZVSLZHUBZIUBZBUCKZOZVSLZIVSUEZHVSUEZUFZ
+      AWAWCWJAEBCUGOLZDCMKLZWAAEBCUHOLZWLFBCEUIPADCJKLZWMGDCUJPBCEDUKULABUMKZWB
+      DEAWPCUMKZEUNZEWPUOZAWNWRFWPWQBCEWPQZWQQUPPWPWQEUQPZABURLZWBWPLAWNXBFBCEU
+      SPZWPBWBWTWBQZUTPAWBEKZCNKZDAWNXEXFVAFBCWBEXFXDXFQZVBPAWOXFDLGDCXFXGVCPVD
+      VEAWIHVSAWDVSLZRZWHIVSXIWEVSLZRZWPWGDEXKAWSXKXIAXIXJVFZAXHVFPZXAPZXKXBWDW
+      PLZWEWPLZWGWPLXKAXBXMXCPXKXOWDEKZDLZXKXHXOXRRZXKXIXHXLAXHVGPXKWSXHXSSXNWP
+      WDDEVHPVIZVJZXKXPWEEKZDLZXKXJXPYCRZXIXJVGXKWSXJYDSXNWPWEDEVHPVIZVJZWPBWFW
+      DWEWTWFQZVKTXKWGEKZXQYBCUCKZOZDXKWNXOXPYHYJVAXKAWNXMFPYAYFWDWEBCWFYIEWPWT
+      YGYIQZVLTXKWOXRYCYJDLXKAWOXMGPXKXOXRXTVMXKXPYCYEVMDCYIXQYBYKVNTVDVEVOVOVP
+      AXBVTWKSXCHIVSWPBWFWBWTXDYGVRPVQ $.
+  $}
+
+  ${
+    $d A x $.  $d C x $.  $d D x $.  $d F x $.  $d ph x $.
+    mrcimacl.c $e |- ( ph -> C e. ( Moore ` X ) ) $.
+    mrcimacl.d $e |- ( ph -> D e. ( Moore ` Y ) ) $.
+    mrcimacl.f $e |- ( ph -> F : X --> Y ) $.
+    mrcimacl.a $e |- ( ph -> A C_ X ) $.
+    mrcimacl.t $e |- ( ph -> ( `' F " ( ( mrCls ` D ) ` ( F " A ) ) ) e. C ) $.
+    $( In two closure systems, the image of a generated set is contained in the
+       closure of its image if the inverse image of that target closure is
+       closed.  Equality holds exactly when the image of the generated set is
+       itself closed.  Only the two closedness tests for this set are relevant.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    mrcimacl $p |- ( ph -> ( ( F " ( ( mrCls ` C ) ` A ) ) C_ ( ( mrCls ` D ) `
+      ( F " A ) ) /\ ( ( F " ( ( mrCls ` C ) ` A ) ) = ( ( mrCls ` D ) ` ( F "
+      A ) ) <-> ( F " ( ( mrCls ` C ) ` A ) ) e. D ) ) ) $=
+      ( vx cfv cima wss wcel syl wa simpl cmrc wceq wb nfv wf wfun ffun cv ccnv
+      cmre wfn ffn sselda fimass mrcssidd simpr fnfvimad sseldd elpreimad ssrdv
+      ex mrcsscl syl3anc fvimacnvi syl2anc funimassd mrccl eqeltrd imass2 eqssd
+      eqid impbida jca ) AEBCUANZNZOZEBOZDUANZNZPZVPVSUBZVPDQZUCAMVOVSEAMUDAFGE
+      UEZEUFZJFGEUGRZAMUHZVOQZSZWDWFEUIVSOZQZWFENZVSQWHAWDAWGTWERAVOWIWFACFUJNQ
+      BWIPWICQVOWIPHAMBWIAWFBQZWJAWLSZFWFVSEWMAEFUKZAWLTZAWCWNJFGEULRRZABFWFKUM
+      ZWMVQVSWKWMAVQVSPWOADVQVRGIVRVKZAWCVQGPZJFGEBUNRZUORWMFWFBEWPWQAWLUPUQURU
+      SVAUTLCBVNWIFVNVKZVBVCUMWFVSEVDVEVFZAWAWBAWASZVPVSDAWAUPXCAVSDQZAWATADGUJ
+      NQZWSXDIWTDVQVRGWRVGVERVHAWBSZVPVSXFAVTAWBTZXBRXFXEVQVPPZWBVSVPPXFAXEXGIR
+      XFAXHXGABVOPXHACBVNFHXAKUOBVOEVIRRAWBUPDVQVRVPGWRVBVCVJVLVM $.
+  $}
+
+  ${
+    rhmimgen.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    rhmimgen.a $e |- ( ph -> A C_ ( Base ` R ) ) $.
+    $( A ring homomorphism carries the subring generated by any subset onto the
+       subring generated by its image.  The source and target rings may be
+       noncommutative.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    rhmimgen $p |- ( ph -> ( F " ( ( mrCls ` ( SubRing ` R ) ) ` A ) ) = ( (
+      mrCls ` ( SubRing ` S ) ) ` ( F " A ) ) ) $=
+      ( csubrg cfv cmrc cima wcel cbs cmre wss crg syl eqid subrgmre syl2anc co
+      wceq crh rhmrcl1 mrccl rhmima wb rhmrcl2 rhmf fimass rhmpresubrg mrcimacl
+      wf simprd mpbird ) AEBCHIZJIZIZKZEBKZDHIZJIZIZUBZUSVALZAECDUCUALZURUPLZVE
+      FAUPCMIZNILZBVHOVGACPLZVIAVFVJFCDEUDQVHCVHRZSQZGUPBUQVHUQRUETECDURUFTAUSV
+      COVDVEUGABUPVAEVHDMIZVLADPLZVAVMNILZAVFVNFCDEUHQVMDVMRZSQZAVFVHVMEUMZFVHV
+      MCDEVKVPUIQZGACDVCEFAVOUTVMOZVCVALVQAVRVTVSVHVMEBUJQVAUTVBVMVBRUETUKULUNU
+      O $.
+  $}
+
+  ${
+    ply1rhmrn.p $e |- P = ( Poly1 ` R ) $.
+    ply1rhmrn.r $e |- ( ph -> R e. Ring ) $.
+    ply1rhmrn.h $e |- ( ph -> H e. ( P RingHom S ) ) $.
+    $( The image of a univariate polynomial ring homomorphism is generated as a
+       subring by the images of the constants and the image of the
+       indeterminate.  At an evaluation map this is exactly the subring
+       obtained by adjoining the evaluation point.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    ply1rhmrn $p |- ( ph -> ran H = ( ( mrCls ` ( SubRing ` S ) ) ` ( ran ( H
+      o. ( algSc ` P ) ) u. { ( H ` ( var1 ` R ) ) } ) ) ) $=
+      ( cfv crn csn cun csubrg cmrc cima cbs wcel wss syl eqid cv1 ccom crg crh
+      cascl cmre co rhmrcl1 subrgmre wf ply1sclf frnd vr1cl snssd unssd syl2anc
+      mrccl ssun1 mrcssidd sstrid ssun2 wb snssg mpbird ply1subgen imaeq2d wceq
+      wfn rhmf ffn fnima eqtrd rhmimgen imaundi rnco2 eqcomi a1i uneq12d eqtrid
+      fnimasnd fveq2d eqtr3d ) AEBUEIZJZCUAIZKZLZBMIZNIZIZOZEJZEWCUBJZWEEIKZLZD
+      MINIZIZAWKEBPIZOZWLAWJWREABCWJFGAWHWRUFIQZWGWRRWJWHQABUCQZWTAEBDUDUGQZXAH
+      BDEUHSWRBWRTZUISZAWDWFWRACPIZWRWCACUCQZXEWRWCUJGWCWRBCXEFWCTXETXCUKSULAWE
+      WRAXFWEWRQZGWRBCWEWETFXCUMSZUNUOZWHWGWIWRWITZUQUPAWDWGWJWDWFURAWHWGWIWRXD
+      XJXIUSZUTAWEWJQZWFWJRZAWFWGWJWFWDVAXKUTAXGXLXMVBXHWEWJWRVCSVDVEVFAEWRVHZW
+      SWLVGAWRDPIZEUJZXNAXBXPHWRXOBDEXCXOTVISWRXOEVJSZWREVKSVLAWKEWGOZWPIWQAWGB
+      DEHXIVMAXRWOWPAXREWDOZEWFOZLWOEWDWFVNAXSWMXTWNXSWMVGAWMXSEWCVOVPVQAWRWEEX
+      QXHVTVRVSWAVLWB $.
+  $}
+
+  ${
+    $d F a $.  $d O p $.  $d P a p $.  $d R p $.  $d S a p $.  $d X p $.
+    $d a p ph $.
+    evls1maprn.o $e |- O = ( R evalSub1 S ) $.
+    evls1maprn.p $e |- P = ( Poly1 ` ( R |`s S ) ) $.
+    evls1maprn.f $e |- F = ( p e. ( Base ` P ) |-> ( ( O ` p ) ` X ) ) $.
+    evls1maprn.r $e |- ( ph -> R e. CRing ) $.
+    evls1maprn.s $e |- ( ph -> S e. ( SubRing ` R ) ) $.
+    evls1maprn.x $e |- ( ph -> X e. ( Base ` R ) ) $.
+    $( The values at a point of all polynomials over a subring form precisely
+       the subring generated by that subring and the point.  This applies in
+       every commutative ring, even when the point satisfies polynomial
+       relations.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    evls1maprn $p |- ( ph -> ran F = ( ( mrCls ` ( SubRing ` R ) ) ` ( S u. { X
+      } ) ) ) $=
+      ( cfv wcel eqid syl wf wceq va crn cascl ccom cress co cv1 csn cun csubrg
+      cmrc crg subrgring cbs evls1maprhm ply1rhmrn cid cres wfn crh wss subrgss
+      ressbas2 eqcomd ply1sclf feq2dd fco syl2anc ffn fnresi a1i cv simpl simpr
+      rhmf wa fvco3d cvv fveq2 fveq1d ffvelcdmda fvmptd3 ccrg evls1scafv 3eqtrd
+      fvexd fvresi eqtr4d eqfnfvd rneqd rnresi eqtrdi vr1cl sneqd uneq12d eqtrd
+      evls1var fveq2d ) AEUBEBUCOZUDZUBZCDUEUFZUGOZEOZUHZUIZCUJOZUKOZODGUHZUIZX
+      HOABXBCEJADXGPZXBULPZMDCXBXBQZUMRZACUNOZBCDBUNOZEFGHIJXOQZXPQZLMNKUOZUPAX
+      FXJXHAXADXEXIAXAUQDURZUBDAWTXTAUADWTXTADXOWTSZWTDUSAXPXOESZDXPWSSZYAAEBCU
+      TUFPYBXSXPXOBCEXRXQVORAXBUNOZDXPWSADYDADXOVAZDYDTAXKYEMDXOCXQVBRDXOXBCXMX
+      QVCRVDAXLYDXPWSSXNWSXPBXBYDJWSQZYDQXRVERVFZDXPXOEWSVGVHDXOWTVIRXTDUSADVJV
+      KAUAVLZDPZVPZYHWTOZYHYHXTOZYJYKYHWSOZEOGYMFOZOZYHYJDXPYHEWSYJAYCAYIVMZYGR
+      AYIVNZVQYJHYMGHVLZFOZOZYOXPEVRKYRYMTGYSYNYRYMFVSVTADXPYHWSYGWAYJGYNWFWBYJ
+      WSXOGFDCXBBYHIJXMXQYFYJACWCPYPLRYJAXKYPMRYQYJAGXOPZYPNRWDWEYJYIYLYHTYQDYH
+      WGRWHWIWJDWKWLAXDGAXDGXCFOZOZGUQXOURZOZGAHXCYTUUCXPEVRKYRXCTGYSUUBYRXCFVS
+      VTAXLXCXPPXNXPBXBXCXCQZJXRWMRAGUUBWFWBAGUUBUUDAXOFDCXBXCIUUFXMXQLMWQVTAUU
+      AUUEGTNXOGWGRWEWNWOWRWP $.
+  $}
+
+  ${
+    $d I b t $.  $d R b t $.  $d X b t $.  $d b ph t $.
+    lpiirred.r $e |- ( ph -> R e. Ring ) $.
+    lpiirred.i $e |- ( ph -> I e. ( LPIdeal ` R ) ) $.
+    lpiirred.x $e |- ( ph -> X e. ( Irred ` R ) ) $.
+    lpiirred.m $e |- ( ph -> X e. I ) $.
+    $( A principal left ideal containing an irreducible element is the whole
+       ring or the left ideal generated by that element.  The ambient ring need
+       not be commutative or principal.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    lpiirred $p |- ( ph -> ( I = ( Base ` R ) \/ I = ( ( RSpan ` R ) ` { X } )
+      ) ) $=
+      ( vb cfv wceq wcel wa co simpl simpr syl wss eqid syl2anc vt csn crsp cbs
+      cv cmulr cui crg clidl cir irredcl snssd rspcl cinvr cur oveq2d unitinvcl
+      unitcl ringassd eqtr4d unitlinv oveq1d ringlidmd 3eqtrd lidlmcld eqeltrrd
+      wo rspsnid rspssp syl3anc eqsstrd clpidl lpiss sseldd eqssd olcd eleqtrrd
+      lidl1el mpbid orcd irredmul mpjaodan wrex eleqtrd elrspsn r19.29a islpidl
+      wb ) ACIUEZUBZBUCJZJZKZCBUDJZKZCDUBZWKJZKZVGZIWNAWIWNLZMZWMMZDUAUEZWIBUFJ
+      ZNZKZWSUAWNXBXCWNLZMZXFMZXCBUGJZLZWSWIXJLZXIXKMZWRWOXMCWQXMCWLWQXMXIWMXIX
+      KOZXIXHWMXHXFOZXHXBWMXBXGOZXAWMPZQQZQXMBUHLZWQBUIJZLZWJWQRWLWQRXMAXSXMXIA
+      XNXIXHAXOXHXBAXPXBXAAXAWMOZAWTOQZQQZQZEQZXMAYAYEAXSWPWNRYAEADWNADBUJJZLZD
+      WNLZGWNBYGDYGSZWNSZUKQZULWNBXTWPWKWKSZYKXTSZUMTQZXMWIWQXMXCBUNJZJZDXDNZWI
+      WQXMYRYQXCXDNZWIXDNZBUOJZWIXDNWIXMYRYQXEXDNYTXMDXEYQXDXMXIXFXNXHXFPZQUPXM
+      WNBXDYQXCWIYKXDSZYFXMYQXJLZYQWNLXMXSXKUUDYFXIXKPZBXJYPXCXJSZYPSZUQTWNBXJY
+      QYKUUFURQZXMXIXGXNXIXHXGXOXBXGPQZQXMXIWTXNXIXHWTXOXHXBWTXPXBXAWTYBAWTPQZQ
+      QZQZUSUTXMYSUUAWIXDXMXSXKYSUUAKYFUUEBXDXJUUAYPXCUUFUUGUUCUUASZVATVBXMWNBX
+      DUUAWIYKUUCUUMYFUULVCVDXMWNBXDXTWQYQDYNYKUUCYFYOUUHXMADWQLZYEAXSYIUUNEYLW
+      NBDWKYKYMVHTQVEVFULBXTWJWQWKYMYNVIVJVKXMAWQCRZYEAXSCXTLZWPCRUUOEABVLJZXTC
+      AXSUUQXTREUUQBXTUUQSZYNVMQFVNZADCHULBXTWPCWKYMYNVIVJQVOVPXIXLMZWOWRUUTUUA
+      CLZWOUUTWIYPJZWIXDNZUUACUUTXSXLUVCUUAKUUTAXSUUTXIAXIXLOZYDQZEQZXIXLPZBXDX
+      JUUAYPWIUUFUUGUUCUUMVATUUTWNBXDXTCUVBWIYNYKUUCUVFUUTAUUPUVEUUSQZUUTUVBXJL
+      ZUVBWNLUUTXSXLUVIUVFUVGBXJYPWIUUFUUGUQTWNBXJUVBYKUUFURQUUTWIWLCUUTXSWTWIW
+      LLUVFUUTXIWTUVDUUKQWNBWIWKYKYMVHTUUTXIWMUVDXRQVQVEVFUUTXSUUPUVAWOWHUVFUVH
+      WNBXTUUACYNYKUUMVRTVSVTXIXGWTXEYGLXKXLVGUUIUUKXIDXEYGUUBXIAYHYDGQVFWNBXDX
+      JYGXCWIYJYKUUFUUCWAVJWBXBDWLLZXFUAWNWCZXBDCWLXBADCLYCHQXQWDXBXSWTUVJUVKWH
+      XBAXSYCEQUUJUAWNBXDDWKWIYKUUCYMWETVSWFACUUQLZWMIWNWCZFAXSUVLUVMWHEWNUUQBI
+      CWKUURYMYKWGQVSWF $.
+  $}
+
+  ${
+    rhmkerirred.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    rhmkerirred.r $e |- ( ph -> R e. LPIR ) $.
+    rhmkerirred.s $e |- ( ph -> S e. NzRing ) $.
+    rhmkerirred.x $e |- ( ph -> X e. ( Irred ` R ) ) $.
+    rhmkerirred.z $e |- ( ph -> ( F ` X ) = ( 0g ` S ) ) $.
+    $( A homomorphism from a left principal ideal ring to a nonzero ring that
+       annihilates an irreducible element has exactly the left ideal generated
+       by that element as its kernel.  Thus a single irreducible relation
+       determines all the relations of an evaluation.  (Contributed by Zhi
+       Wang, 1-Dec-2026.) $)
+    rhmkerirred $p |- ( ph -> ( `' F " { ( 0g ` S ) } ) = ( ( RSpan ` R ) ` { X
+      } ) ) $=
+      ( cfv csn cbs wceq cur wcel eqid syl wa wb ccnv c0g cima wn crsp cnzr wne
+      nzrnz neneqd crh co simpl rhm1 crg clpir lpirring ringidcl simpr eleqtrrd
+      wfn wf ffn fniniseg mpbid simprd eqtr3d mtand clidl clpidl kerlidl islpir
+      rhmf sylib eleqtrd cir irredcl jca mpbird lpiirred ord mpd ) ADUACUBKZLUC
+      ZBMKZNZUDWCELBUEKKNZAWECOKZWBNAWGWBACUFPWGWBUGHCWGWBWGQZWBQZUHRUIAWESZBOK
+      ZDKZWGWBWJDBCUJUKPZWLWGNWJAWMAWEULZFRBCWKDWGWKQZWHUMRWJWKWDPZWLWBNZWJWKWC
+      PZWPWQSZWJWKWDWCWJAWPWNABUNPZWPABUOPZWTGBUPRZWDBWKWDQZWOUQRRAWEURUSWJDWDU
+      TZWRWSTWJAXDWNAWDCMKZDVAZXDAWMXFFWDXEBCDXCXEQVLRWDXEDVBRZRWDWBWKDVCRVDVEV
+      FVGAWEWFABWCEXBAWCBVHKZBVIKZAWMWCXHPFBCDXHWBXHQZWIVJRAWTXHXINZAXAWTXKSGXI
+      BXHXIQXJVKVMVEVNIAEWCPZEWDPZEDKWBNZSZAXMXNAEBVOKZPXMIWDBXPEXPQXCVPRJVQAXD
+      XLXOTXGWDWBEDVCRVRVSVTWA $.
+  $}
+
+  ${
+    rrglcanb.m $e |- .x. = ( .r ` R ) $.
+    rrglcanb.r $e |- ( ph -> R e. Rng ) $.
+    rrglcanb.a $e |- ( ph -> A e. ( RLReg ` R ) ) $.
+    rrglcanb.x $e |- ( ph -> X e. ( Base ` R ) ) $.
+    rrglcanb.y $e |- ( ph -> Y e. ( Base ` R ) ) $.
+    $( Left multiplication by a regular element reflects equality in any ring
+       without requiring a multiplicative identity.  Other elements of the ring
+       may be zero divisors.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    rrglcanb $p |- ( ph -> ( ( A .x. X ) = ( A .x. Y ) <-> X = Y ) ) $=
+      ( co wceq cfv eqid syl wb wcel rngcl syl3anc wa csg c0g cbs crlreg sselid
+      simpl rrgss rngsubdi simpr cgrp rnggrp grpsubeq0 mpbird eqtrd wi grpsubcl
+      crng rrgeq0i syl2anc mpd mpbid ex oveq2 impbid1 ) ABEDLZBFDLZMZEFMZAVHVIA
+      VHUAZEFCUBNZLZCUCNZMZVIVJBVLDLZVMMZVNVJVOVFVGVKLZVMVJAVOVQMAVHUGZACUDNZCD
+      VKBEFVSOZGVKOZHACUENZVSBVSCWBWBOZVTUHIUFZJKUIPVJVQVMMZVHAVHUJVJAWEVHQZVRA
+      CUKRZVFVSRZVGVSRZWFACURRZWGHCULPZAWJBVSRZEVSRZWHHWDJVSCDBEVTGSTAWJWLFVSRZ
+      WIHWDKVSCDBFVTGSTVSCVKVFVGVMVTVMOZWAUMTPUNUOVJAVPVNUPZVRABWBRVLVSRZWPIAWG
+      WMWNWQWKJKVSCVKEFVTWAUQTVSCDWBBVLVMWCVTGWOUSUTPVAVJAVNVIQZVRAWGWMWNWRWKJK
+      VSCVKEFVMVTWOWAUMTPVBVCEFBDVDVE $.
+  $}
+
+  ${
+    $d A t x y $.  $d R t x y $.  $d ph t x y $.
+    prmidlgenirred.r $e |- ( ph -> R e. CRing ) $.
+    prmidlgenirred.a $e |- ( ph -> A e. ( RLReg ` R ) ) $.
+    prmidlgenirred.p $e |- ( ph -> ( ( RSpan ` R ) ` { A } ) e. ( PrmIdeal ` R
+      ) ) $.
+    $( A regular generator of a prime ideal in a commutative ring is
+       irreducible.  Only the generator must act injectively by multiplication.
+       The ring can contain zero divisors and its other ideals need not be
+       principal.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    prmidlgenirred $p |- ( ph -> A e. ( Irred ` R ) ) $=
+      ( vx vy vt cfv wcel co wceq eqid syl syl2anc wa simpl simpr wbr cbs wn cv
+      cui cmulr wo wral w3a cir crlreg rrgss sselid cur csn crsp crg clidl ccrg
+      wi wne crngring cprmidl prmidlidl prmidlnr pridln1 syl3anc cinvr unitlinv
+      unitinvcl unitcl rspsnid lidlmcld eqeltrrd mtand dvdsrmul crng32d ringcld
+      cdsr oveq1d crngcomd 3eqtrd eqtr3d ringridmd eqtr4d crng ringrng ringidcl
+      rrglcanb mpbid breqtrd wb crngunit mpbird olcd wrex elrspsn r19.29a eqtrd
+      orcd eqeltrd prmidlprop mpjaodan ex ralrimiva 3jca isirred2 sylibr ) ABCU
+      AJZKZBCUDJZKZUBZGUCZHUCZCUEJZLZBMZXMXJKZXNXJKZUFZUSZHXHUGZGXHUGZUHBCUIJZK
+      AXIXLYCACUJJZXHBXHCYEYENXHNZUKEULZAXKCUMJZBUNCUOJZJZKZACUPKZYJCUQJZKZYJXH
+      UTZYKUBACURKZYLDCVAOZAYLYJCVBJKZYNYQFYJCVCPZAYLYRYOYQFXHYJCXOYFXONZVDPXHC
+      YHYJYFYHNZVEVFAXKQZBCVGJZJZBXOLZYHYJUUBYLXKUUEYHMUUBAYLAXKRZYQOZAXKSZCXOX
+      JYHUUCBXJNZUUCNZYTUUAVHPUUBXHCXOYMYJUUDBYMNYFYTUUGUUBAYNUUFYSOUUBUUDXJKZU
+      UDXHKUUBYLXKUUKUUGUUHCXJUUCBUUIUUJVIPXHCXJUUDYFUUIVJOUUBABYJKZUUFAYLXIUUL
+      YQYGXHCBYIYFYINZVKPZOVLVMVNAYBGXHAXMXHKZQZYAHXHUUPXNXHKZQZXQXTUURXQQZXMYJ
+      KZXTXNYJKZUUSUUTQZXMIUCZBXOLZMZXTIXHUVBUVCXHKZQZUVEQZXSXRUVHXSXNYHCVRJZTZ
+      UVHXNUVCXNXOLZYHUVIUVHUUQUVFXNUVKUVITUVHUVGUUQUVGUVERZUVGUVBUUQUVBUVFRZUV
+      BUUSUUQUUSUUTRZUUSUURUUQUURXQRZUUPUUQSOZOOOZUVHUVGUVFUVLUVBUVFSOZXHUVICXO
+      XNUVCYFUVINZYTVOPUVHBUVKXOLZBYHXOLZMUVKYHMUVHUVTBUWAUVHXPUVTBUVHXPUVDXNXO
+      LUVKBXOLUVTUVHXMUVDXNXOUVGUVESVSUVHXHCXOUVCBXNYFYTUVHAYPUVHUVGAUVLUVGUVBA
+      UVMUVBUUSAUVNUUSUURAUVOUURUUPAUUPUUQRZAUUOROOZOZOOZDOZUVRUVHAXIUWEYGOZUVQ
+      VPUVHXHCXOUVKBYFYTUWFUVHXHCXOUVCXNYFYTUVHAYLUWEYQOZUVRUVQVQZUWGVTWAUVHUVG
+      XQUVLUVGUVBXQUVMUVBUUSXQUVNUURXQSZOOOWBUVHXHCXOYHBYFYTUUAUWHUWGWCWDUVHBCX
+      OUVKYHYTUVHACWEKZUWEAYLUWKYQCWFOZOUVHABYEKZUWEEOUWIUVHAYHXHKZUWEAYLUWNYQX
+      HCYHYFUUAWGOZOWHWIWJUVHYPXSUVJWKUWFUVICXJYHXNUUIUUAUVSWLOWMWNUVBUUTUVEIXH
+      WOZUUSUUTSUVBYLXIUUTUWPWKUVBAYLUWDYQOUVBAXIUWDYGOIXHCXOXMYIBYFYTUUMWPPWIW
+      QUUSUVAQZXNUVDMZXTIXHUWQUVFQZUWRQZXRXSUWTXRXMYHUVITZUWTXMUVCXMXOLZYHUVIUW
+      TUUOUVFXMUXBUVITUWTUWSUUOUWSUWRRZUWSUWQUUOUWQUVFRZUWQUUSUUOUUSUVARZUUSUUR
+      UUOUVOUURUUPUUOUWBAUUOSOOZOOOZUWTUWSUVFUXCUWQUVFSOZXHUVICXOXMUVCYFUVSYTVO
+      PUWTBUXBXOLZUWAMUXBYHMUWTUXIBUWAUWTXNXMXOLZUXIBUWTUXJUVDXMXOLUXBBXOLUXIUW
+      TXNUVDXMXOUWSUWRSVSUWTXHCXOUVCBXMYFYTUWTAYPUWTUWSAUXCUWSUWQAUXDUWQUUSAUXE
+      UWCOZOOZDOZUXHUWTAXIUXLYGOZUXGVPUWTXHCXOUXBBYFYTUXMUWTXHCXOUVCXMYFYTUWTAY
+      LUXLYQOZUXHUXGVQZUXNVTWAUWTUXJXPBUWTXHCXOXNXMYFYTUXMUWTUWSUUQUXCUWSUWQUUQ
+      UXDUWQUUSUUQUXEUVPOOOUXGVTUWTUWSXQUXCUWSUWQXQUXDUWQUUSXQUXEUWJOOOWRWBUWTX
+      HCXOYHBYFYTUUAUXOUXNWCWDUWTBCXOUXBYHYTUWTAUWKUXLUWLOUWTAUWMUXLEOUXPUWTAUW
+      NUXLUWOOWHWIWJUWTYPXRUXAWKUXMUVICXJYHXMUUIUUAUVSWLOWMWSUWQUVAUWRIXHWOZUUS
+      UVASUWQYLXIUVAUXQWKUWQAYLUXKYQOUWQAXIUXKYGOIXHCXOXNYIBYFYTUUMWPPWIWQUUSXH
+      YJCXOXMXNYFYTUUSAYPUWCDOUUSAYRUWCFOUXFUVPUUSXPBYJUWJUUSAUULUWCUUNOWTXAXBX
+      CXDXDXEGHXHCXOXJYDBYFUUIYDNYTXFXG $.
+  $}
+
+  ${
+    rhmreliso.j $e |- J = ( G o. `' F ) $.
+    rhmreliso.r $e |- ( ph -> R e. CRing ) $.
+    rhmreliso.l $e |- ( ph -> R e. LPIR ) $.
+    rhmreliso.s $e |- ( ph -> S e. IDomn ) $.
+    rhmreliso.t $e |- ( ph -> T e. NzRing ) $.
+    rhmreliso.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    rhmreliso.g $e |- ( ph -> G e. ( R RingHom T ) ) $.
+    rhmreliso.a $e |- ( ph -> A e. ( RLReg ` R ) ) $.
+    rhmreliso.k $e |- ( ph -> ( `' F " { ( 0g ` S ) } ) = ( ( RSpan ` R ) ` { A
+      } ) ) $.
+    $( A single relation tests whether two maps induce an isomorphism of image
+       rings.  If the kernel of the first map into an integral domain is
+       generated by a regular element, a second map into any nonzero ring
+       matches it exactly when it annihilates this generator.  For polynomial
+       maps the generator is a minimal polynomial.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    rhmreliso $p |- ( ph -> ( ( G ` A ) = ( 0g ` T ) <-> ( J e. ( ( S |`s ran F
+      ) RingIso ( T |`s ran G ) ) /\ ( J o. F ) = G ) ) ) $=
+      ( cfv wcel syl c0g wceq ccnv csn cima crn cress co crs ccom wa crsp simpl
+      crh clpir cnzr cir cprmidl ccrg cidom eqid prmidl0 sylibr rhmpreimaprmidl
+      simpld jca simprd syl2anc prmidlgenirred simpr rhmkerirred eqtr4d cbs crg
+      eqeltrrd crngring crlreg rrgss sselid rspsnid eleqtrrd eleqtrd wb wf rhmf
+      wfn ffn fniniseg mpbid impbida rhmimiso bitrd ) ABGREUARZUBZFUCDUARZUDZUE
+      ZGUCWMUDUEZUBZHDFUFUGUHEGUFUGUHUIUHSHFUJGUBUKAWNWSAWNUKZWQBUDCULRZRZWRWTA
+      WQXBUBAWNUMZQTWTCEGBWTAGCEUNUHSZXCOTWTACUOSXCKTWTAEUPSXCMTWTABCUQRSXCABCJ
+      PAWQXBCURRZQADUSSZFCDUNUHSZUKWPDURRSZWQXESAXFXGAXFXHADUTSXFXHUKLDWOWOVAVB
+      VCZVENVFAXFXHXIVGXECDFWPXEVAVDVHVOVITAWNVJVKVLAWSUKZBCVMRZSZWNXJBWRSZXLWN
+      UKZXJBWQWRXJABWQSAWSUMZABXBWQACVNSZXLBXBSACUSSXPJCVPTACVQRZXKBXKCXQXQVAXK
+      VAZVRPVSXKCBXAXRXAVAVTVHQWATAWSVJWBXJGXKWFZXMXNWCXJAXSXOAXKEVMRZGWDZXSAXD
+      YAOXKXTCEGXRXTVAWETXKXTGWGTTXKWMBGWHTWIVGWJAFGCHWQWRDEWQVAWRVAINOWKWL $.
+  $}
+
+  ${
+    dvrcomeq.m $e |- .x. = ( .r ` R ) $.
+    dvrcomeq.d $e |- ./ = ( /r ` R ) $.
+    dvrcomeq.r $e |- ( ph -> R e. Ring ) $.
+    dvrcomeq.a $e |- ( ph -> A e. ( Base ` R ) ) $.
+    dvrcomeq.b $e |- ( ph -> B e. ( Unit ` R ) ) $.
+    dvrcomeq.c $e |- ( ph -> C e. ( Base ` R ) ) $.
+    dvrcomeq.e $e |- ( ph -> D e. ( Unit ` R ) ) $.
+    dvrcomeq.p $e |- ( ph -> P e. ( Base ` R ) ) $.
+    dvrcomeq.q $e |- ( ph -> Q e. ( Base ` R ) ) $.
+    dvrcomeq.u $e |- ( ph -> ( B .x. P ) e. ( Unit ` R ) ) $.
+    dvrcomeq.v $e |- ( ph -> ( B .x. P ) = ( D .x. Q ) ) $.
+    $( Two right fractions are equal exactly when their numerators agree after
+       passage to a common unit denominator.  The right multipliers may be
+       different, and neither the ring nor the denominators need commute.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    dvrcomeq $p |- ( ph -> ( ( A ./ B ) = ( C ./ D ) <-> ( A .x. P ) = ( C .x.
+      Q ) ) ) $=
+      ( co wceq wa simpl cbs cfv eqid crg cui dvrcl syl3anc unitcl syl ringassd
+      wcel dvrcan1 oveq1d eqtr3d simpr oveq2d eqtrd dvrcan3 3eqtr4d impbida ) A
+      BCFUBZDEFUBZUCZBGJUBZDHJUBZUCZAVHUDZVFCGJUBZJUBZVIVJVLAVNVIUCZAVHUEZAVFCJ
+      UBZGJUBVNVIAIUFUGZIJVFCGVRUHZKMAIUIUPZBVRUPZCIUJUGZUPZVFVRUPZMNOVRFIWBBCV
+      SWBUHZLUKULZAWCCVRUPOVRIWBCVSWEUMUNRUOAVQBGJAVTWAWCVQBUCMNOVRFIJWBBCVSWEL
+      KUQULURUSZUNVLVNVGVMJUBZVJVLVFVGVMJAVHUTURVLAWHVJUCZVPAWHVGEHJUBZJUBZVJAV
+      MWJVGJUAVAAVGEJUBZHJUBWKVJAVRIJVGEHVSKMAVTDVRUPZEWBUPZVGVRUPZMPQVRFIWBDEV
+      SWELUKULZAWNEVRUPQVRIWBEVSWEUMUNSUOAWLDHJAVTWMWNWLDUCMPQVRFIJWBDEVSWELKUQ
+      ULURUSVBZUNVBUSAVKUDZVNVMFUBZVFVGWRAWSVFUCZAVKUEZAVTWDVMWBUPZWTMWFTVRFIJW
+      BVFVMVSWELKVCULUNWRWSWHVMFUBZVGWRVNWHVMFWRVIVJVNWHAVKUTWRAVOXAWGUNWRAWIXA
+      WQUNVDURWRAXCVGUCZXAAVTWOXBXDMWPTVRFIJWBVGVMVSWELKVCULUNVBUSVE $.
+  $}
+
+  ${
+    ply1rhmiso.p $e |- P = ( Poly1 ` R ) $.
+    ply1rhmiso.a $e |- A = ( ( idlGen1p ` R ) ` ( `' F " { ( 0g ` S ) } ) ) $.
+    ply1rhmiso.j $e |- J = ( G o. `' F ) $.
+    ply1rhmiso.r $e |- ( ph -> R e. Field ) $.
+    ply1rhmiso.s $e |- ( ph -> S e. IDomn ) $.
+    ply1rhmiso.t $e |- ( ph -> T e. NzRing ) $.
+    ply1rhmiso.f $e |- ( ph -> F e. ( P RingHom S ) ) $.
+    ply1rhmiso.g $e |- ( ph -> G e. ( P RingHom T ) ) $.
+    $( A single polynomial test for matching two simple ring images over a
+       field.  The second map must annihilate the canonical generator of the
+       first kernel and be injective whenever the first is.  These conditions
+       are necessary and sufficient for the canonical isomorphism to intertwine
+       both maps, including when the points are transcendental.  (Contributed
+       by Zhi Wang, 1-Dec-2026.) $)
+    ply1rhmiso $p |- ( ph -> ( ( ( G ` A ) = ( 0g ` T ) /\ ( F : ( Base ` P )
+      -1-1-> ( Base ` S ) -> G : ( Base ` P ) -1-1-> ( Base ` T ) ) ) <-> ( J
+      e. ( ( S |`s ran F ) RingIso ( T |`s ran G ) ) /\ ( J o. F ) = G ) ) ) $=
+      ( cfv wcel syl c0g wceq cbs wf1 wi wa crn cress co crs ccom ccnv csn cima
+      simpr wb simpl crh eqid rhmkerinj mpbird simprd mpd mpbid eqtr4d rhmimiso
+      wn simpld ccrg cdomn cidom cfield fldidom ply1idom isidom sylib clpir cdr
+      flddrngd ply1lpir cnzr wne crlreg cmn1 cig1p cdg1 cdif clt cinf clidl w3a
+      cr kerlidl neqned ig1pval3 syl3anc simp2d mon1pcl mon1pn0 domnrrg ig1prsp
+      eqeltrid crsp syl2anc sneqi fveq2i eqtr4di rhmreliso pm2.61dan ig1pcl wfn
+      eleqtrd wf rhmf ffn fniniseg eqtr3d ex jca impbida ) ABHRFUARZUBZCUCRZEUC
+      RZGUDZYCFUCRZHUDZUEZUFZIEGUGUHUIFHUGUHUIUJUISIGUKHUBUFZAYIUFZGULEUARZUMUN
+      ZCUARZUMZUBZYJYKYPUFZYMHULYAUMUNZUBZYJYQYMYOYRYKYPUOZYQYGYRYOUBZYQYEYGYQY
+      EYPYTYQAYEYPUPZYQYKAYKYPUQZAYIUQZTZAGCEURUISZUUBPYCYDCEGYNYLYCUSZYDUSYNUS
+      ZYLUSZUTTZTVAYQYBYHYQYKYIUUCAYIUOZTVBVCYQAYGUUAUPZUUEAHCFURUISZUULQYCYFCF
+      HYNYAUUGYFUSZUUHYAUSUTTZTVDVEYQAYSYJUPZUUEAGHCIYMYREFYMUSYRUSLPQVFZTVDYKY
+      PVGZUFZYBYJUUSYBYHUUSYKYIYKUURUQZUUKTVHUUSBCEFGHILUUSACVISZUUSYKAUUTUUDTZ
+      AUVACVJSZACVKSZUVAUVCUFADVKSZUVDADVLSUVEMDVMTCDJVNTCVOVPZVHTUUSACVQSZUVBA
+      DVRSZUVGADMVSZCDJVTTTUUSAEVKSUVBNTUUSAFWASUVBOTUUSAUUFUVBPTUUSAUUMUVBQTUU
+      SUVCBYCSZBYNWBZBCWCRZSUUSAUVCUVBAUVAUVCUVFVBTUUSBDWDRZSZUVJUUSBYMDWERZRZU
+      VMKUUSUVPYMSZUVPUVMSZUVPDWFRZRUVSYMYOWGUNWLWHWIUBZUUSUVHYMCWJRZSZYMYOWBUV
+      QUVRUVTWKUUSAUVHUVBUVITUUSAUWBUVBAUUFUWBPCEGUWAYLUWAUSZUUIWMTZTUUSYMYOYKU
+      URUOWNUVSCDUWAUVOYMUVMYNJUVOUSZUUHUWCUVSUSUVMUSZWOWPWQXBZYCCDBUVMJUUGUWFW
+      RTUUSUVNUVKUWGCDBUVMYNJUUHUWFWSTYCCUVLBYNUUGUVLUSUUHWTWPUUSAYMBUMZCXCRZRZ
+      UBUVBAYMUVPUMZUWIRZUWJAUVHUWBYMUWLUBUVIUWDCDUWAUVOYMUWIJUWEUWCUWIUSXAXDUW
+      HUWKUWIBUVPKXEXFXGTXHVDXIAYJUFZYBYHUWMUVJYBUWMBYRSZUVJYBUFZUWMBYMYRUWMABY
+      MSAYJUQZABUVPYMKAUVHUWBUVQUVIUWDCDUWAUVOYMJUWEUWCXJXDXBTUWMYSYJAYJUOUWMAU
+      UPUWPUUQTVAZXLUWMHYCXKZUWNUWOUPUWMAUWRUWPAYCYFHXMZUWRAUUMUWSQYCYFCFHUUGUU
+      NXNTYCYFHXOTTYCYABHXPTVDVBUWMYEYGUWMYEUFZYGUUAUWTYMYRYOUWTUWMYSUWMYEUQZUW
+      QTUWTYEYPUWMYEUOUWTAUUBUWTUWMAUXAUWPTZUUJTVDXQUWTAUULUXBUUOTVAXRXSXT $.
+  $}
+
+  ${
+    dvrsubcom.m $e |- .x. = ( .r ` R ) $.
+    dvrsubcom.d $e |- ./ = ( /r ` R ) $.
+    dvrsubcom.h $e |- .- = ( -g ` R ) $.
+    dvrsubcom.r $e |- ( ph -> R e. Ring ) $.
+    dvrsubcom.a $e |- ( ph -> A e. ( Base ` R ) ) $.
+    dvrsubcom.b $e |- ( ph -> B e. ( Unit ` R ) ) $.
+    dvrsubcom.c $e |- ( ph -> C e. ( Base ` R ) ) $.
+    dvrsubcom.e $e |- ( ph -> D e. ( Unit ` R ) ) $.
+    dvrsubcom.w $e |- ( ph -> ( B .x. D ) = ( D .x. B ) ) $.
+    $( Subtract two right fractions over commuting unit denominators by
+       bringing them to a common denominator.  Both numerators are arbitrary
+       ring elements and need not commute with the denominators.  (Contributed
+       by Zhi Wang, 1-Dec-2026.) $)
+    dvrsubcom $p |- ( ph -> ( ( A ./ B ) .- ( C ./ D ) ) = ( ( ( A .x. D ) .- (
+      C .x. B ) ) ./ ( B .x. D ) ) ) $=
+      ( co wcel crg cbs cfv cui wceq cgrp ringgrp eqid dvrcl grpsubcl unitmulcl
+      syl syl3anc dvrcan3 unitcl ringsubdir ringassd oveq1d eqtr3d oveq2d eqtrd
+      dvrcan1 oveq12d ) ABCFSZDEFSZISZCEHSZHSZVGFSZVFBEHSZDCHSZISZVGFSAGUATZVFG
+      UBUCZTZVGGUDUCZTZVIVFUEMAGUFTZVDVNTZVEVNTZVOAVMVRMGUGULAVMBVNTZCVPTZVSMNO
+      VNFGVPBCVNUHZVPUHZKUIUMZAVMDVNTZEVPTZVTMPQVNFGVPDEWCWDKUIUMZVNGIVDVEWCLUJ
+      UMAVMWBWGVQMOQGHVPCEWDJUKUMZVNFGHVPVFVGWCWDKJUNUMAVHVLVGFAVHVDVGHSZVEVGHS
+      ZISVLAVNGHIVDVEVGWCJLMWEWHAVQVGVNTWIVNGVPVGWCWDUOULUPAWJVJWKVKIAVDCHSZEHS
+      WJVJAVNGHVDCEWCJMWEAWBCVNTOVNGVPCWCWDUOULZAWGEVNTQVNGVPEWCWDUOULZUQAWLBEH
+      AVMWAWBWLBUEMNOVNFGHVPBCWCWDKJVBUMURUSAWKVEECHSZHSZVKAVGWOVEHRUTAVEEHSZCH
+      SWPVKAVNGHVEECWCJMWHWNWMUQAWQDCHAVMWFWGWQDUEMPQVNFGHVPDEWCWDKJVBUMURUSVAV
+      CVAURUS $.
+  $}
+
+  ${
+    $d D a b c d y $.  $d D a b x y $.  $d R a b c d y $.  $d R a b x y $.
+    $d S a b c d y $.  $d S a b x y $.  $d a b c d ph $.
+    dvrsubrg.r $e |- ( ph -> R e. CRing ) $.
+    dvrsubrg.s $e |- ( ph -> S e. ( SubRing ` R ) ) $.
+    dvrsubrg.d $e |- ( ph -> D e. ( SubMnd ` ( mulGrp ` R ) ) ) $.
+    dvrsubrg.u $e |- ( ph -> D C_ ( S i^i ( Unit ` R ) ) ) $.
+    $( Fractions with numerators in a subring and denominators in a
+       multiplicative submonoid of that subring form a subring of any
+       commutative ambient ring in which the denominators are units.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    dvrsubrg $p |- ( ph -> ( ( /r ` R ) " ( S X. D ) ) e. ( SubRing ` R ) ) $=
+      ( vx vy va vb cfv wcel co wral syl eqid sseldd ralrimiva vc cdvr cxp cima
+      vd csubrg csubg cur cv cmulr w3a cbs wss c0 wne csg wa crg cui simpl ccrg
+      crngring subrgss simpr cin ssin sylibr simprd dvrcl syl3anc wfun wb cinvr
+      cdm wfn dvrfval ovex fnmpoi a1i fnfun xpss12 syl2anc sseqtrrdi funimassov
+      fndmi wceq subrg1cl dvr1 cmgp csubmnd ringidval subm0cl elovimad eqeltrrd
+      mpbird ne0i simpld crngcomd dvrsubcom subrgsubg subrgmcl subgsubcl submcl
+      mgpplusg eqeltrd oveq2 eleq1d imaeqalov ralbidv 3jca cgrp ringgrp issubg4
+      oveq1 cplusg rdivmuldivd issubrg2 ) ACUBMZDBUCZUDZCUFMZNZXTCUGMZNZCUHMZXT
+      NZIUIZJUIZCUJMZOZXTNZJXTPZIXTPZUKZAYDYFYMAYDXTCULMZUMZXTUNUOZYGYHCUPMZOZX
+      TNZJXTPZIXTPZUKZAYPYQUUBAYPKUIZLUIZXROZYONZLBPZKDPZAUUHKDAUUDDNZUQZUUGLBU
+      UKUUEBNZUQZCURNZUUDYONUUECUSMZNUUGUUMAUUNUUMUUKAUUKUULUTZAUUJUTQZACVANZUU
+      NECVBQZQUUMDYOUUDUUMADYOUMZUUQADYANZUUTFDYOCYORZVCQZQUUMUUKUUJUUPAUUJVDQZ
+      SUUMBUUOUUEUUMABUUOUMZUUQABDUMZUVEABDUUOVEUMUVFUVEUQHBDUUOVFVGZVHZQUUKUUL
+      VDZSYOXRCUUOUUDUUEUVBUUORZXRRZVIVJTTAXRVKZXSXRVNZUMZYPUUIVLAXRYOUUOUCZVOZ
+      UVLUVPAKLYOUUOUUDUUECVMMZMZYIOXRKLYOXRCYIUUOUVQUVBYIRZUVJUVQRUVKVPUUDUVRY
+      IVQVRZVSZUVOXRVTQZAXSUVOUVMAUUTUVEXSUVOUMZUVCUVHDYOBUUOWAWBZUVOXRUVTWEWCZ
+      KLDBYOXRWDWBWOAYFYQAYEYEXROZYEXTAUUNYEYONUWFYEWFUUSADYOYEUVCAUVAYEDNFDCYE
+      YERZWGQZSYOXRCYEYEUVBUVKUWGWHWBAYEYEDBXRUWHABCWIMZWJMNZYEBNGBUWIYECYEUWIU
+      WIRZUWGWKWLQUWBUWEWMWNZXTYEWPQAUUBUUFYHYROZXTNZJXTPZLBPZKDPZAUWPKDUUKUWOL
+      BUUMUWOUUFUAUIZUEUIZXROZYROZXTNZUEBPZUADPZUUMUXCUADUUMUWRDNZUQZUXBUEBUXFU
+      WSBNZUQZUXAUUDUWSYIOZUWRUUEYIOZYROZUUEUWSYIOZXROXTUXHUUDUUEUWRUWSXRCYIYRU
+      VSUVKYRRZUXHAUUNUXHUXFAUXFUXGUTZUXFUUMAUUMUXEUTZUUQQQZUUSQUXHDYOUUDUXHAUU
+      TUXPUVCQZUXHUXFUUJUXNUXFUUMUUJUXOUVDQQZSZUXHBUUOUUEUXHAUVEUXPUVHQZUXHUXFU
+      ULUXNUXFUUMUULUXOUVIQQZSZUXHDYOUWRUXQUXHUXFUXEUXNUUMUXEVDQZSZUXHBUUOUWSUX
+      TUXFUXGVDZSZUXHYOCYIUUEUWSUVBUVSUXHAUURUXPEQZUXHDYOUUEUXQUXHBDUUEUXHAUVFU
+      XPAUVFUVEUVGWQQZUYASZSUXHDYOUWSUXQUXHBDUWSUYHUYESZSWRWSUXHUXKUXLDBXRUXHDY
+      CNZUXIDNZUXJDNZUXKDNUXHAUYKUXPAUVAUYKFDCWTQQUXHUVAUUJUWSDNUYLUXHAUVAUXPFQ
+      ZUXRUYJDCYIUUDUWSUVSXAVJUXHUVAUXEUUEDNUYMUYNUYCUYIDCYIUWRUUEUVSXAVJDCYRUX
+      IUXJUXMXBVJUXHUWJUULUXGUXLBNUXHAUWJUXPGQUYAUYEYIBUWIUUEUWSCYIUWIUWKUVSXDX
+      CVJZUXHAUVLUXPUWBQZUXHAUVNUXPUWEQZWMXETTUUMUVPUWCUWOUXDVLUUMAUVPUUQUWAQZU
+      UMAUWCUUQUWDQZUWNUXBJUAUEUVODBXRYHUWTWFZUWMUXAXTYHUWTUUFYRXFXGXHWBWOTTAUV
+      PUWCUUBUWQVLUWAUWDUUAUWOIKLUVODBXRYGUUFWFZYTUWNJXTVUAYSUWMXTYGUUFYHYRXNXG
+      XIXHWBWOXJACXKNZYDUUCVLAUUNVUBUUSCXLQIJYOXTCYRUVBUXMXMQWOUWLAYMUUFYHYIOZX
+      TNZJXTPZLBPZKDPZAVUFKDUUKVUELBUUMVUEUUFUWTYIOZXTNZUEBPZUADPZUUMVUJUADUXFV
+      UIUEBUXHVUHUUDUWRYIOZUXLXROXTUXHYOXRCXOMZCYIUUOUWSUUDUUEUWRUVBUVJVUMRUVKU
+      VSUYGUXSUYBUYDUYFXPUXHVULUXLDBXRUXHUVAUUJUXEVULDNUYNUXRUYCDCYIUUDUWRUVSXA
+      VJUYOUYPUYQWMXETTUUMUVPUWCVUEVUKVLUYRUYSVUDVUIJUAUEUVODBXRUYTVUCVUHXTYHUW
+      TUUFYIXFXGXHWBWOTTAUVPUWCYMVUGVLUWAUWDYLVUEIKLUVODBXRVUAYKVUDJXTVUAYJVUCX
+      TYGUUFYHYIXNXGXIXHWBWOXJAUUNYBYNVLUUSIJXTYOCYIYEUVBUWGUVSXQQWO $.
+  $}
+
+  ${
+    $d D a b $.  $d R a b $.  $d S a b $.  $d T a b $.  $d a b ph $.
+    dvrimass.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
+    dvrimass.s $e |- ( ph -> S C_ ( Base ` R ) ) $.
+    dvrimass.d $e |- ( ph -> D C_ ( Unit ` R ) ) $.
+    dvrimass.a $e |- ( ph -> ( 1r ` R ) e. S ) $.
+    dvrimass.b $e |- ( ph -> ( 1r ` R ) e. D ) $.
+    $( A subring contains all right fractions with prescribed numerators and
+       unit denominators exactly when it contains the numerators and the
+       inverses of the denominators, provided both lists include the identity.
+       No closure or commutativity assumption on the lists is needed.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    dvrimass $p |- ( ph -> ( ( ( /r ` R ) " ( S X. D ) ) C_ T <-> ( S C_ T /\ (
+      ( invr ` R ) " D ) C_ T ) ) ) $=
+      ( va vb cfv wss wa wcel simpl syl sseldd eqid cdvr cxp cima cinvr cur crg
+      cv cbs wceq csubrg subrgrcl simpr dvr1 syl2anc wfun cui wfn cmulr dvrfval
+      co fnmpoi a1i fnfun cdm xpss12 fndmi sseqtrrdi elovimad eqeltrrd ex ssrdv
+      ovex wral ringinvdv eqeltrd ralrimiva cress unitgrpbas invrfval funimass4
+      wb cmgp grpinvfn mpbird dvrval simpld simprd fnfvimad subrgmcl funimassov
+      jca syl3anc impbida ) ACUAMZDBUBZUCZENZDENZCUDMZBUCZENZOZAWQOZWRXAXCKDEXC
+      KUGZDPZXDEPZXCXEOZXDCUEMZWNUTZXDEXGCUFPZXDCUHMZPZXIXDUIXGAXJXGXCAXCXEQZAW
+      QQZRZAECUJMPZXJFECUKRZRXGDXKXDXGADXKNZXOGRXCXEULZSXKWNCXHXDXKTZWNTZXHTZUM
+      UNXGWPEXIXGXCWQXMAWQULZRXGXDXHDBWNXSXGAXHBPXOJRXGAWNUOZXOAWNXKCUPMZUBZUQZ
+      YDYGAKLXKYEXDLUGZWSMZCURMZUTZWNKLXKWNCYJYEWSXTYJTZYETZWSTZYAUSXDYIYJVLVAZ
+      VBYFWNVCRZRXGAWOWNVDZNZXOAWOYFYQAXRBYENZWOYFNGHDXKBYEVEUNYFWNYOVFVGZRVHSV
+      IVJVKXCXAYIEPZLBVMZXCUUALBXCYHBPZOZYIXHYHWNUTZEUUDXJYHYEPZYIUUEUIUUDAXJUU
+      DXCAXCUUCQZXNRZXQRUUDBYEYHUUDAYSUUHHRXCUUCULZSXKWNCYEXHWSYHXTYMYAYBYNVNUN
+      UUDWPEUUEUUDXCWQUUGYCRUUDXHYHDBWNUUDAXHDPUUHIRUUIUUDAYDUUHYPRUUDAYRUUHYTR
+      VHSVOVPXCAXAUUBWAZXNAWSUOZBWSVDZNUUJAWSYEUQZUUKUUMAYECWBMYEVQUTZWSCYEUUNY
+      MUUNTZVRCYEUUNWSYMUUOYNVSWCZVBZYEWSVCRABYEUULHYEWSUUPVFVGLBEWSVTUNRWDWKAX
+      BOZWQXDYHWNUTZEPZLBVMZKDVMZUURUVAKDUURXEOZUUTLBUVCUUCOZUUSYKEUVDXLUUFUUSY
+      KUIUVDDXKXDUVDAXRUVDUVCAUVCUUCQZUVCUURAUURXEQZAXBQZRRZGRUVDUVCXEUVEUURXEU
+      LRZSUVDBYEYHUVDAYSUVHHRUVCUUCULZSZXKWNCYJYEWSXDYHXTYLYMYNYAWEUNUVDXPXFUUA
+      YKEPUVDAXPUVHFRUVDDEXDUVDWRXAUVDUVCXBUVEUVCUURXBUVFAXBULRRZWFUVISUVDWTEYI
+      UVDWRXAUVLWGUVDYEYHBWSUVDAUUMUVHUUQRUVKUVJWHSECYJXDYIYLWIWLVOVPVPUURYDYRW
+      QUVBWAUURAYDUVGYPRUURAYRUVGYTRKLDBEWNWJUNWDWM $.
+  $}
+
+  ${
+    dvrrcp.r $e |- ( ph -> R e. Ring ) $.
+    dvrrcp.a $e |- ( ph -> A e. ( Base ` R ) ) $.
+    dvrrcp.b $e |- ( ph -> B e. ( Unit ` R ) ) $.
+    dvrrcp.q $e |- ( ph -> ( A ( /r ` R ) B ) e. ( Unit ` R ) ) $.
+    $( If a right fraction with a unit denominator is invertible, its numerator
+       is a unit and the inverse fraction is obtained by exchanging the
+       numerator and denominator.  The ring can be noncommutative.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    dvrrcp $p |- ( ph -> ( A e. ( Unit ` R ) /\ ( ( invr ` R ) ` ( A ( /r ` R )
+      B ) ) = ( B ( /r ` R ) A ) ) ) $=
+      ( cui cfv wcel cdvr co wceq eqid syl3anc dvrval syl2anc syl cvv cinvr crg
+      cmulr dvrcan1 unitmulcl eqeltrrd fveq2d cmgp cress cgrp unitgrp unitinvcl
+      cbs unitgrpbas cplusg fvexi mgpplusg ressplusg ax-mp grpinvadd unitinvinv
+      invrfval oveq1d 3eqtrd unitcl eqtr4d jca ) ABDIJZKZBCDLJZMZDUAJZJZCBVJMZN
+      AVKCDUCJZMZBVHADUBKZBDUMJZKZCVHKZVPBNEFGVRVJDVOVHBCVROZVHOZVJOZVOOZUDPAVQ
+      VKVHKVTVPVHKEHGDVOVHVKCWBWDUEPUFZAVMCBVLJZVOMZVNAVMBCVLJZVOMZVLJZWHVLJZWF
+      VOMZWGAVKWIVLAVSVTVKWINFGVRVJDVOVHVLBCWAWDWBVLOZWCQRUGADUHJZVHUIMZUJKZVIW
+      HVHKZWJWLNAVQWPEDVHWOWBWOOZUKSWEAVQVTWQEGDVHVLCWBWMULRVHVOWOVLBWHDVHWOWBW
+      RUNVHTKVOWOUOJNVHDIWBUPVHVOWNWOTWRDVOWNWNOWDUQURUSDVHWOVLWBWRWMVBUTPAWKCW
+      FVOAVQVTWKCNEGDVHVLCWBWMVARVCVDACVRKZVIVNWGNAVTWSGVRDVHCWAWBVESWEVRVJDVOV
+      HVLCBWAWDWBWMWCQRVFVG $.
+  $}
+
+  ${
+    $d H a b x $.  $d R a b x $.  $d S a b $.  $d a b ph x $.
+    dvrimunit.h $e |- H = ( ( /r ` R ) " ( S X. ( S i^i ( Unit ` R ) ) ) ) $.
+    dvrimunit.r $e |- ( ph -> R e. CRing ) $.
+    dvrimunit.s $e |- ( ph -> S e. ( SubRing ` R ) ) $.
+    $( Adjoin the inverses of all elements of a subring which are units in the
+       ambient commutative ring by taking their fractions.  The result is a
+       subring, and its units are exactly the ambient units which it contains.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    dvrimunit $p |- ( ph -> ( H e. ( SubRing ` R ) /\ ( Unit ` ( R |`s H ) ) =
+      ( H i^i ( Unit ` R ) ) ) ) $=
+      ( va vb cfv wcel co wceq syl eqid wss a1i wa simpr simpl csubrg cress cui
+      vx cin cdvr cxp cima cmgp csubmnd cbs cmre cacs cmnd crg crngring ringmgp
+      ccrg mgpbas submacs acsmre subrgsubm unitsubm mreincl syl3anc dvrsubrg cv
+      ssid eqeltrid cinvr w3a subrgunit mpbid simp2d simp1d elind elin2d elin1d
+      wrex eleqtrdi wfn cmulr dvrfval ovex fnmpoi subrgss inss2 xpss12 ovelimab
+      syl2anc fveq2d sseldd eqeltrrd dvrrcp simprd eqtrd simpld fnfun cdm fndmi
+      wb wfun sseqtrrdi elovimad eleqtrrdi eqeltrd ex rexlimdva mpd 3jca mpbird
+      impbida eqrdv jca ) ADBUAJZKZBDUBLZUCJZDBUCJZUEZMADBUFJZCCXSUEZUGZUHZXOEA
+      YBBCFGABUIJZUJJZBUKJZULJKZCYFKZXSYFKZYBYFKAYFYGUMJKZYHAYEUNKZYKABUOKZYLAB
+      URKYMFBUPNZBYEYEOZUQNYGYEYGBYEYOYGOZUSUTNYFYGVANACXOKZYIGCBYEYOVBNAYMYJYN
+      BXSYEXSOZYOVCNCXSYFYGVDVEYBYBPAYBVHQVFVIZAUDXRXTAUDVGZXRKZYTXTKZAUUARZDXS
+      YTUUCYTXSKZYTDKZYTBVJJZJZDKZUUCUUAUUDUUEUUHVKZAUUASUUCAUUAUUIXAZAUUATAXPU
+      UJYSDBXQXSUUFXRYTXQOYRXROUUFOZVLNZNVMZVNUUCUUDUUEUUHUUMVOVPAUUBRZUUAUUIUU
+      NUUDUUEUUHUUNDXSYTAUUBSZVQZUUNDXSYTUUOVRZUUNYTHVGZIVGZYALZMZIYBVSZHCVSZUU
+      HUUNYTYDKZUVCUUNYTDYDUUQEVTUUNYAYGXSUGZWAZYCUVEPZUVDUVCXAUUNAUVFAUUBTZUVF
+      AHIYGXSUURUUSUUFJZBWBJZLYAHIYGYABUVJXSUUFYPUVJOYRUUKYAOWCUURUVIUVJWDWEZQZ
+      NUUNAUVGUVHACYGPZYBXSPZUVGAYQUVMGCYGBYPWFNZUVNACXSWGQCYGYBXSWHWJZNHIUVECY
+      BYTYAWIWJVMUUNUVBUUHHCUUNUURCKZRZUVAUUHIYBUVRUUSYBKZRZUVAUUHUVTUVARZUUGUU
+      SUURYALZDUWAUUGUUTUUFJZUWBUWAYTUUTUUFUVTUVASZWKUWAUURXSKZUWCUWBMZUWAUURUU
+      SBUWAAYMUWAUVTAUVTUVATZUVTUVRAUVRUVSTZUVRUUNAUUNUVQTZUVHNNNZYNNUWACYGUURU
+      WAAUVMUWJUVONUWAUVTUVQUWGUVTUVRUVQUWHUUNUVQSNNZWLUWACXSUUSUWAUVTUVSUWGUVR
+      UVSSNZVQUWAYTUUTXSUWDUWAUUNUUDUWAUVTUUNUWGUVTUVRUUNUWHUWINNUUPNWMWNZWOWPU
+      WAUWBYDDUWAUUSUURCYBYAUWACXSUUSUWLVRUWACXSUURUWKUWAUWEUWFUWMWQVPUWAAYAXBZ
+      UWJAUVFUWNUVLUVEYAWRNNUWAAYCYAWSZPUWJAYCUVEUWOUVPUVEYAUVKWTXCNXDEXEXFXGXH
+      XHXIXJUUNAUUJUVHUULNXKXLXMXN $.
+  $}
+
+  ${
+    $d A x $.  $d R x $.  $d S x $.  $d ph x $.
+    fldgendvr.s $e |- S = ( ( mrCls ` ( SubRing ` R ) ) ` A ) $.
+    fldgendvr.r $e |- ( ph -> R e. Field ) $.
+    fldgendvr.a $e |- ( ph -> A C_ ( Base ` R ) ) $.
+    $( The subfield generated by any subset of a field consists exactly of the
+       fractions of elements of the subring it generates, with every nonzero
+       denominator admitted.  This applies to an empty set of generators and to
+       arbitrary simple or multiple adjunctions.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    fldgendvr $p |- ( ph -> ( ( mrCls ` ( SubDRing ` R ) ) ` A ) = ( ( /r ` R )
+      " ( S X. ( S \ { ( 0g ` R ) } ) ) ) ) $=
+      ( vx cfv cima cdif wcel wss eqid syl wa simpld simprd jca mpbird cmrc cui
+      cdvr cin cxp c0g csn cbs cmre cacs cdr flddrngd sdrgacs acsmre csubrg crg
+      csdrg ccrg fldcrngd crngring subrgmre mrcssidd sseqtrrdi cinvr ssid cress
+      a1i co wceq mrccl syl2anc eqeltrid dvrimunit subrgss inss2 subrg1cl 1unit
+      cur elind dvrimass mpbid sstrd cv wral w3a wne simpr eldifsn sylib sseldd
+      simpl wb drngunit eleqtrrd subrgunit simp3d ralrimiva 3jca issdrg2 sylibr
+      mrcsscl syl3anc sdrgsubrg eqsstrid elin1d elin2d wi rsp mpd wfun cdm cmgp
+      wfn unitgrpbas invrfval grpinvfn fnfun ax-mp fndmi funimass4 eqssd xpeq2d
+      impbida eqrdv imaeq2d eqtrd ) ABCUQIZUAIZIZCUCIZDDCUBIZUDZUEZJZYJDDCUFIZU
+      GZKZUEZJAYIYNAYGCUHIZUIIZLZBYNMYNYGLZYIYNMAYGYSUJILZUUAACUKLZUUCACFULZYSC
+      YSNZUMOYGYSUNOZABDYNABBCUOIZUAIZIZDAUUHBUUIYSACUPLZUUHYTLZACURLUUKACFUSZC
+      UTOZYSCUUFVAOZUUINZGVBEVCADYNMZCVDIZYLJZYNMZAYNYNMZUUQUUTPUVAAYNVEVGAYLCD
+      YNAYNUUHLZCYNVFVHZUBIZYNYKUDZVIZACDYNYNNUUMADUUJUUHEAUULBYSMZUUJUUHLUUOGU
+      UHBUUIYSUUPVJVKVLZVMZQZADUUHLZDYSMZUVHDYSCUUFVNOZYLYKMADYKVOVGZAUVKCVRIZD
+      LUVHDCUVOUVONZVPOZADYKUVOUVQAUUKUVOYKLUUNCYKUVOYKNZUVPVQOVSZVTWAQWBAUUDUV
+      BHWCZUURIZYNLZHYNYPKZWDZWEUUBAUUDUVBUWDUUEUVJAUWBHUWCAUVTUWCLZPZUVTYKLZUV
+      TYNLZUWBUWFUVTUVDLZUWGUWHUWBWEZUWFUVTUVEUVDUWFYNYKUVTUWFUWHUVTYOWFZUWFUWE
+      UWHUWKPAUWEWGUVTYNYOWHWIZQZUWFUWGUVTYSLZUWKPZUWFUWNUWKUWFYNYSUVTUWFAYNYSM
+      ZAUWEWKZAUVBUWPUVJYNYSCUUFVNOOUWMWJUWFUWHUWKUWLRSUWFUUDUWGUWOWLZUWFAUUDUW
+      QUUEOYSCYKUVTYOUUFUVRYONZWMZOTVSUWFAUVFUWQAUVBUVFUVIROWNUWFUVBUWIUWJWLUWF
+      AUVBUWQUVJOYNCUVCYKUURUVDUVTUVCNUVRUVDNUURNZWOOWAWPWQWRHCYNUURYOUXAUWSWSW
+      TYGBYHYNYSYHNZXAXBAYNYIMDYIMZUUSYIMZPAUXCUXDADUUJYIEAUULBYIMYIUUHLZUUJYIM
+      UUOAYGBYHYSUUGUXBGVBAYIYGLZUXEAUUAUVGUXFUUGGYGBYHYSUXBVJVKZYICXCOZUUHBUUI
+      YIYSUUPXAXBXDZAUXDUWAYILZHYLWDZAUXJHYLAUVTYLLZPZUVTYIYPKZLZUXJUXMUVTYILZU
+      WKPUXOUXMUXPUWKUXMDYIUVTUXMAUXCAUXLWKZUXIOUXMDYKUVTAUXLWGZXEZWJUXMUWNUWKU
+      XMUWGUWOUXMDYKUVTUXRXFUXMUUDUWRUXMAUUDUXQUUEOUWTOWARZSUVTYIYOWHWTUXMUXJHU
+      XNWDZUXOUXJXGUXMAUYAUXQAUUDUXEUYAAUXFUUDUXEUYAWEUXGHCYIUURYOUXAUWSWSWIWPO
+      UXJHUXNXHOXIWQAUURXJZYLUURXKZMUXDUXKWLUYBAUURYKXMUYBYKCXLIYKVFVHZUURCYKUY
+      DUVRUYDNZXNCYKUYDUURUVRUYEUXAXOXPZYKUURXQXRVGAYLYKUYCUVNYKUURUYFXSVCHYLYI
+      UURXTVKTSAYLCDYIUXHUVMUVNUVQUVSVTTYAAYMYRYJAYLYQDAHYLYQAUXLUVTYQLZUXMUVTD
+      LZUWKPZUYGUXMUYHUWKUXSUXTSUVTDYOWHZWTAUYGPZDYKUVTUYKUYHUWKUYKUYGUYIAUYGWG
+      UYJWIZQZUYKUWGUWOUYKUWNUWKUYKDYSUVTUYKAUVLAUYGWKZUVMOUYMWJUYKUYHUWKUYLRSU
+      YKUUDUWRUYKAUUDUYNUUEOUWTOTVSYCYDYBYEYF $.
+  $}
+
+  ${
+    rhmdvreq.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    rhmdvreq.g $e |- ( ph -> G e. ( R RingHom T ) ) $.
+    rhmdvreq.k $e |- ( ph -> ( `' F " { ( 0g ` S ) } ) = ( `' G " { ( 0g ` T )
+      } ) ) $.
+    rhmdvreq.a $e |- ( ph -> A e. ( Base ` R ) ) $.
+    rhmdvreq.b $e |- ( ph -> B e. ( Base ` R ) ) $.
+    rhmdvreq.c $e |- ( ph -> C e. ( Base ` R ) ) $.
+    rhmdvreq.d $e |- ( ph -> D e. ( Base ` R ) ) $.
+    rhmdvreq.w $e |- ( ph -> ( B ( .r ` R ) D ) = ( D ( .r ` R ) B ) ) $.
+    rhmdvreq.u $e |- ( ph -> ( F ` B ) e. ( Unit ` S ) ) $.
+    rhmdvreq.v $e |- ( ph -> ( F ` D ) e. ( Unit ` S ) ) $.
+    rhmdvreq.m $e |- ( ph -> ( G ` B ) e. ( Unit ` T ) ) $.
+    rhmdvreq.n $e |- ( ph -> ( G ` D ) e. ( Unit ` T ) ) $.
+    $( Two ring maps with the same kernel give the same equality test for
+       fractions whose denominators become units under both maps.  The source
+       denominators need only commute with one another; the rings and
+       numerators may be noncommutative.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    rhmdvreq $p |- ( ph -> ( ( ( F ` A ) ( /r ` S ) ( F ` B ) ) = ( ( F ` C ) (
+      /r ` S ) ( F ` D ) ) <-> ( ( G ` A ) ( /r ` T ) ( G ` B ) ) = ( ( G ` C )
+      ( /r ` T ) ( G ` D ) ) ) ) $=
+      ( cfv cdvr co wceq cmulr ccnv ccom wbr eqid crh wcel crg rhmrcl2 syl rhmf
+      cbs ffvelcdmd cui unitmulcl syl3anc fveq2d rhmmul eqcomd 3eqtr4d dvrcomeq
+      wf eqeq12d bitr4d wa w3a simpl rhmrcl1 ringcld simpr 3jca wfn ffn fnfibbr
+      wb mpbird mpbid simp3d impbida bitrd c0g csn cima rhmghm ghmfibker oveq2d
+      cqg cghm eqtrd eqtr3d breqd ) ABIUCZCIUCZGUDUCZUEDIUCZEIUCZWTUEUFZBEFUGUC
+      ZUEZDCXDUEZJUHZJUIZUJZBJUCZCJUCZHUDUCZUEDJUCZEJUCZXLUEUFZAXCXEXFIUHZIUIZU
+      JZXIAXCXEIUCZXFIUCZUFZXRAXCWRXBGUGUCZUEZXAWSYBUEZUFYAAWRWSXAXBWTXBWSGYBYB
+      UKZWTUKAIFGULUEUMZGUNUMZKFGIUOUPZAFURUCZGURUCZBIAYFYIYJIVHZKYIYJFGIYIUKZY
+      JUKUQUPZNUSSAYIYJDIYMPUSTAYIYJEIYMQUSAYIYJCIYMOUSAYGWSGUTUCZUMXBYNUMWSXBY
+      BUEZYNUMYHSTGYBYNWSXBYNUKYEVAVBACEXDUEZIUCZECXDUEZIUCZYOXBWSYBUEZAYPYRIRV
+      CAYQYOAYFCYIUMZEYIUMZYQYOUFKOQCEFGXDYBIYIYLXDUKZYEVDVBVEAYSYTAYFUUBUUAYSY
+      TUFKQOECFGXDYBIYIYLUUCYEVDVBVEVFVGAXSYCXTYDAYFBYIUMZUUBXSYCUFKNQBEFGXDYBI
+      YIYLUUCYEVDVBAYFDYIUMZUUAXTYDUFKPODCFGXDYBIYIYLUUCYEVDVBVIVJAYAXRAYAVKZXR
+      XEYIUMZXFYIUMZYAVLZUUFUUGUUHYAUUFAUUGAYAVMZAYIFXDBEYLUUCAYFFUNUMKFGIVNUPZ
+      NQVOZUPUUFAUUHUUJAYIFXDDCYLUUCUUKPOVOZUPAYAVPVQUUFAXRUUIWAZUUJAYIIXEXFAYK
+      IYIVRYMYIYJIVSUPVTZUPWBAXRVKZUUGUUHYAUUPXRUUIAXRVPUUPAUUNAXRVMUUOUPWCWDWE
+      WFAXQXHXEXFAFXPGWGUCWHWIZWMUEZXQXHAIFGUUQUUQUKAYFIFGWNUEUMKFGIWJUPWKAUURF
+      XGHWGUCWHWIZWMUEXHAUUQUUSFWMMWLAJFHUUSUUSUKAJFHULUEUMZJFHWNUEUMLFHJWJUPWK
+      WOWPWQWFAXOXEJUCZXFJUCZUFZXIAXOXJXNHUGUCZUEZXMXKUVDUEZUFUVCAXJXKXMXNXLXNX
+      KHUVDUVDUKZXLUKAUUTHUNUMZLFHJUOUPZAYIHURUCZBJAUUTYIUVJJVHZLYIUVJFHJYLUVJU
+      KUQUPZNUSUAAYIUVJDJUVLPUSUBAYIUVJEJUVLQUSAYIUVJCJUVLOUSAUVHXKHUTUCZUMXNUV
+      MUMXKXNUVDUEZUVMUMUVIUAUBHUVDUVMXKXNUVMUKUVGVAVBAYPJUCZYRJUCZUVNXNXKUVDUE
+      ZAYPYRJRVCAUVOUVNAUUTUUAUUBUVOUVNUFLOQCEFHXDUVDJYIYLUUCUVGVDVBVEAUVPUVQAU
+      UTUUBUUAUVPUVQUFLQOECFHXDUVDJYIYLUUCUVGVDVBVEVFVGAUVAUVEUVBUVFAUUTUUDUUBU
+      VAUVEUFLNQBEFHXDUVDJYIYLUUCUVGVDVBAUUTUUEUUAUVBUVFUFLPODCFHXDUVDJYIYLUUCU
+      VGVDVBVIVJAUVCXIAUVCVKZXIUUGUUHUVCVLZUVRUUGUUHUVCUVRAUUGAUVCVMZUULUPUVRAU
+      UHUVTUUMUPAUVCVPVQUVRAXIUVSWAZUVTAYIJXEXFAUVKJYIVRUVLYIUVJJVSUPVTZUPWBAXI
+      VKZUUGUUHUVCUWCXIUVSAXIVPUWCAUWAAXIVMUWBUPWCWDWEWFVJ $.
+  $}
+
+  ${
+    $d R x y $.  $d S x y $.  $d ph x y $.
+    xpsprrhm.r $e |- ( ph -> R e. Ring ) $.
+    xpsprrhm.s $e |- ( ph -> S e. Ring ) $.
+    $( Both coordinate projections from a product of two rings are ring
+       homomorphisms.  Restricting the projections to a subring describes its
+       coordinate images, including the domain and range of a graph.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    xpsprrhm $p |- ( ph -> ( ( 1st |` ( ( Base ` R ) X. ( Base ` S ) ) ) e. ( (
+      R Xs. S ) RingHom R ) /\ ( 2nd |` ( ( Base ` R ) X. ( Base ` S ) ) ) e. (
+      ( R Xs. S ) RingHom S ) ) ) $=
+      ( c1st cfv wcel c2nd eqid syl cvv elexd fvresd fveq2d wceq syl2anc 3eqtrd
+      co oveq12d vx vy cbs cxp cres cxps crh cplusg cmulr cur xpsringd ringidcl
+      cop xpsbas eleqtrrd xpsring1d op1stg cv simpl simpr ringcld 1st2nd2 xp1st
+      crg wa xp2nd xpsmul eqtrd eqtr4d wf f1stres a1i feq2dd cgrp grpcld xpsadd
+      ringgrp isrhmd op2ndg f2ndres jca ) AFBUCGZCUCGZUDZUEZBCUFSZBUGSHIWDUEZWF
+      CUGSHAUAUBWFUCGZWBWFUHGZBUHGZWFBWFUIGZBUIGZWFUJGZWEBUJGZWHJZWMJZWNJZWKJZW
+      LJZACBWFWFJZDEUKZDAWMWEGWMFGWNCUJGZUMZFGZWNAWMWDFAWMWHWDAWFVDHZWMWHHXAWHW
+      FWMWOWPULKABCWFLLWBWCWTWBJZWCJZABVDDMZACVDEMZUNZUOZNAWMXCFACBWFWTDEUPZOAW
+      NLHZXBLHZXDWNPAWNWBABVDHZWNWBHDWBBWNXFWQULKMZAXBWCACVDHZXBWCHEWCCXBXGXBJZ
+      ULKMZWNXBLLUQQRAUAURZWHHZUBURZWHHZVEZVEZXTYBWKSZWEGZXTFGZYBFGZWLSZXTWEGZY
+      BWEGZWLSYEYGYFFGYJXTIGZYBIGZCUIGZSZUMZFGZYJYEYFWDFYEYFWHWDYEWHWFWKXTYBWOW
+      RYEAXEAYDUSZXAKZYEYDYAAYDUTZYAYCUSKZYEYDYCUUAYAYCUTKZVAYEAWDWHPYSXJKZUOZN
+      YEYFYQFYEYFYHYMUMZYIYNUMZWKSYQYEXTUUFYBUUGWKYEXTWDHZXTUUFPYEXTWHWDUUBUUDU
+      OZXTWBWCVBKZYEYBWDHZYBUUGPYEYBWHWDUUCUUDUOZYBWBWCVBKZTYEYHYMYIYNBCWKWFWLY
+      OLLWBWCWTXFXGYEABLHYSXHKZYEACLHYSXIKZYEUUHYHWBHUUIXTWBWCVCKZYEUUHYMWCHUUI
+      XTWBWCVFKZYEUUKYIWBHUULYBWBWCVCKZYEUUKYNWCHUULYBWBWCVFKZYEWBBWLYHYIXFWSYE
+      AXOYSDKZUUPUURVAZYEWCCYOYMYNXGYOJZYEAXQYSEKZUUQUUSVAZWSUVBWRVGVHZOYEYJLHZ
+      YPLHZYRYJPYEYJWBUVAMZYEYPWCUVDMZYJYPLLUQQRYEYKYHYLYIWLYEXTWDFUUINZYEYBWDF
+      UULNZTVIXFWIJZWJJZAWDWHWBWEXJWDWBWEVJAWBWCVKVLVMYEXTYBWISZWEGZYHYIWJSZYKY
+      LWJSYEUVOUVNFGUVPYMYNCUHGZSZUMZFGZUVPYEUVNWDFYEUVNWHWDYEWHWIWFXTYBWOUVLYE
+      XEWFVNHYTWFVQKUUBUUCVOUUDUOZNYEUVNUVSFYEUVNUUFUUGWISUVSYEXTUUFYBUUGWIUUJU
+      UMTYEYHYMYIYNBCWIWFWJUVQLLWBWCWTXFXGUUNUUOUUPUUQUURUUSYEWBWJBYHYIXFUVMYEX
+      OBVNHUUTBVQKUUPUURVOZYEWCUVQCYMYNXGUVQJZYEXQCVNHUVCCVQKUUQUUSVOZUVMUWCUVL
+      VPVHZOYEUVPLHZUVRLHZUVTUVPPYEUVPWBUWBMZYEUVRWCUWDMZUVPUVRLLUQQRYEYKYHYLYI
+      WJUVJUVKTVIVRAUAUBWHWCWIUVQWFCWKYOWMWGXBWOWPXRWRUVBXAEAWMWGGWMIGXCIGZXBAW
+      MWDIXKNAWMXCIXLOAXMXNUWJXBPXPXSWNXBLLVSQRYEYFWGGZYPXTWGGZYBWGGZYOSYEUWKYF
+      IGYQIGZYPYEYFWDIUUENYEYFYQIUVEOYEUVFUVGUWNYPPUVHUVIYJYPLLVSQRYEUWLYMUWMYN
+      YOYEXTWDIUUINZYEYBWDIUULNZTVIXGUVLUWCAWDWHWCWGXJWDWCWGVJAWBWCVTVLVMYEUVNW
+      GGZUVRUWLUWMUVQSYEUWQUVNIGUVSIGZUVRYEUVNWDIUWANYEUVNUVSIUWEOYEUWFUWGUWRUV
+      RPUWHUWIUVPUVRLLVSQRYEUWLYMUWMYNUVQUWOUWPTVIVRWA $.
+  $}
+
+  ${
+    $d G x y z $.
+    $( Every relation is recovered by composing its second coordinate
+       projection with the converse of its first.  This factorization also
+       applies to relations that are not functions.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    relprco $p |- ( Rel G -> ( ( 2nd |` G ) o. `' ( 1st |` G ) ) = G ) $=
+      ( vx vy vz c2nd c1st wa wceq a1i jca wbr wcel cfv brresi sylib wb fnbrfvb
+      cvv mp2an sylibr wrel cres ccnv ccom relco id cv cop wex vex biimpi simpl
+      brco simpr syl simpld 1st2ndbr syl2anc brcnv simprd wfn fo1st ax-mp fo2nd
+      wfo fofn breq12d mpbid ex exlimdv syl5 w3a opex 3pm3.2i df-br op1st op2nd
+      mpbi brcogw impbid 3bitr3g eqrelrdv2 ) AUAZEAUBZFAUBZUCZUDZUAZWCGWCWGAHWC
+      WHWCWHWCWDWFUEIWCUFZJWIWCBCWGAWCBUGZCUGZWGKZWJWKAKZWJWKUHZWGLWNALZWCWLWMW
+      LWJDUGZWFKZWPWKWDKZGZDUIZWCWMWLWTDWJWKWDWFBUJZCUJZUMUKWCWSWMDWCWSWMWCWSGZ
+      WPFMZWPEMZAKZWMXCWCWPALZXFWCWSULXCXGWPWKEKZXCWRXGXHGXCWSWRWCWSUNZWQWRUNUO
+      AWPWKEXBNOZUPWPAUQURXCXDWJXEWKAXCWPWJFKZXDWJHZXCXGXKXCWPWJWEKZXGXKGXCWQXM
+      XCWSWQXIWQWRULUOWJWPWEXADUJZUSOAWPWJFXANOUTFRVAZWPRLZXLXKPRRFVEXOVBRRFVFV
+      CZXNRWPWJFQSTXCXHXEWKHZXCXGXHXJUTERVAZXPXRXHPRREVEXSVDRREVFVCZXNRWPWKEQST
+      VGVHVIVJVKWCWMWLWCWMGZWJRLZWKRLZWNRLZVLZWJWNWFKZWNWKWDKZGWLYEYAYBYCYDXAXB
+      WJWKVMZVNIYAYFYGYAWNWJWEKZYFYAWOWNWJFKZGYIYAWOYJYAWMWOWCWMUNWJWKAVOZOZYJY
+      AWNFMWJHZYJWJWKXAXBVPXOYDYMYJPXQYHRWNWJFQSVRIJAWNWJFXANTWJWNWEXAYHUSTYAWO
+      WNWKEKZGYGYAWOYNYLYNYAWNEMWKHZYNWJWKXAXBVQXSYDYOYNPXTYHRWNWKEQSVRIJAWNWKE
+      XBNTJWJWKWDWFRRWNRVSURVIVTWJWKWGVOYKWAWBUR $.
+  $}
+
+  ${
+    $d G x $.  $d ph x $.
+    subrggrphm.r $e |- ( ph -> R e. Ring ) $.
+    subrggrphm.s $e |- ( ph -> S e. Ring ) $.
+    subrggrphm.g $e |- ( ph -> G e. ( SubRing ` ( R Xs. S ) ) ) $.
+    $( A subring of a product is the graph of a ring homomorphism between its
+       domain and range precisely when it is a function.  No injectivity,
+       commutativity or field assumptions are required.  (Contributed by Zhi
+       Wang, 1-Dec-2026.) $)
+    subrggrphm $p |- ( ph -> ( Fun G <-> G e. ( ( R |`s dom G ) RingHom ( S |`s
+      ran G ) ) ) ) $=
+      ( cdm co crn crh wcel c1st cres c2nd cbs cfv wceq eqid syl wfun ccom cxps
+      vx cress wa wfn simpr funfn sylib simpl csubrg subrgss ressbas2 eqcomd wf
+      wss cxp cvv elexd xpsbas sseqtrrd resabs1d xpsprrhm simpld resrhm syl2anc
+      crg eqeltrrd rhmf feq2dd ffnd ccnv df-rn a1i simprd fndmd eqtr4d dmcnvcnv
+      eqtri eqtr4di dmcoeq wrel xpss sstrdi df-rel sylibr dmeqd 3eqtrd eqsstrdi
+      relprco ssid fnco syl3anc fvco3d fvresd fveq2d funfv1st2nd eqfnfvd rncoeq
+      cv wb rneqd eqtr3d rnrhmsubrg resrhm2b mpbid eqtrd fneq2d rhmfocan mpbird
+      eqeltrd fnfund impbida ) ADUAZDBDHZUEIZCDJZUEIZKILZAXOUFZXTDMDNZUBZBCUCIZ
+      DUEIZXSKIZLYAYCODNZYFYAUDDYCYGYADXPUGZYBDUGZYBJZXPUQZYCDUGYAXOYHAXOUHZDUI
+      UJZYAAYIAXOUKZADBPQZYBAYEPQZDYOYBADYPADYDPQZUQZDYPRADYDULQLZYRGDYQYDYQSZU
+      MTZDYQYEYDYESZYTUNTUOZAYBYEBKIZLZYPYOYBUPAMYOCPQZURZNZDNZYBUUDAMDUUGADYQU
+      UGUUAABCYDUSUSYOUUFYDSYOSZUUFSZABVHEUTACVHFUTVAVBZVCAUUHYDBKILZYSUUIUUDLA
+      UUMOUUGNZYDCKILZABCEFVDZVEGYDBYEUUHDUUBVFVGVIZYPYOYEBYBYPSZUUJVJTVKZVLZTY
+      AAYKYNAYJXPXPAYJYBVMZHZYGUVAUBZHZXPYJUVBRAYBVNVOAUVDUVBAYGHZUVAJZRZUVDUVB
+      RAUVEYBHZUVFAUVEDUVHADYGADUUFYGAYPDUUFYGUUCAYGYECKIZLZYPUUFYGUPAUUNDNZYGU
+      VIAODUUGUULVCAUUOYSUVKUVILAUUMUUOUUPVPGYDCYEUUNDUUBVFVGVIZYPUUFYECYGUURUU
+      KVJTVKVLZVQADYBUUTVQVRUVFUVAVMHUVHUVAVNYBVSVTWAZYGUVAWBTUOAUVCDADWCZUVCDR
+      ADUSUSURZUQUVOADUUGUVPUULYOUUFWDWEDWFWGDWKTZWHWIZXPWLWJZTXPDDYBWMWNYAAYGD
+      UGYNUVMTYAUDXAZDLZUFZUVTYCQZUVTOQZUVTYGQUWBUWCUVTYBQZDQUVTMQZDQZUWDUWBDYO
+      UVTDYBUWBADYOYBUPUWBYAAYAUWAUKZYNTUUSTYAUWAUHZWOUWBUWEUWFDUWBUVTDMUWIWPWQ
+      UWBXOUWAUWGUWDRUWBYAXOUWHYLTUWIDUVTWRVGWIUWBUVTDOUWIWPVRWSYAAYGYFLZYNAUVJ
+      UWJUVLAXRCULQZLYGJZXRUQUVJUWJXBAUWLXRUWKAUVCJZUWLXRAUVGUWMUWLRUVNYGUVAWTT
+      AUVCDUVQXCXDZAUVJUWLUWKLUVLYGYECXETVIAUWLXRXRUWNXRWLWJYECXSYGXRXSSXFVGXGT
+      XLYAYBXSYEDXQYAAYBYEXQKILZYNAUUEUWOUUQAXPBULQZLZYKUUEUWOXBAYJXPUWPUVRAUUE
+      YJUWPLUUQYBYEBXETVIZUVSYEBXQYBXPXQSZXFVGXGTYAAYJXQPQZRYNAYJXPUWTUVRAXPYOU
+      QZXPUWTRZAUWQUXAUWRXPYOBUUJUMTXPYOXQBUWSUUJUNTZXHTYAYHDUWTUGYMYAXPUWTDYAA
+      UXBYNUXCTXIXGXJXKAXTUFZUWTDUXDUWTXSPQZDUXDXTUWTUXEDUPAXTUHUWTUXEXQXSDUWTS
+      UXESVJTVLXMXN $.
+  $}
+
+  ${
+    $d F t $.  $d G t $.  $d H x y $.  $d R t x y $.  $d S t x y $.
+    $d T t x y $.  $d ph t x y $.
+    rhmpair.h $e |- H = ( t e. ( Base ` R ) |-> <. ( F ` t ) , ( G ` t ) >. )
+      $.
+    rhmpair.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    rhmpair.g $e |- ( ph -> G e. ( R RingHom T ) ) $.
+    $( Pairing two ring homomorphisms from a common source gives a ring
+       homomorphism into the product ring.  Its image records both maps
+       simultaneously, including the graph of one map when the other is an
+       inclusion.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    rhmpair $p |- ( ph -> H e. ( R RingHom ( S Xs. T ) ) ) $=
+      ( cfv co eqid wcel syl cvv wceq fveq2 ffvelcdmd vx vy cbs cxps cplusg cur
+      crh crg rhmrcl1 rhmrcl2 xpsringd cop cv opeq12d ringidcl opex a1i fvmptd3
+      cmulr rhm1 eqtrd xpsring1d eqtr4d wa simpl ringcld rhmmul syl3anc oveq12d
+      simpr elexd wf eqeltrrd xpsmul cxp jca opelxp sylibr xpsbas eleqtrd fmptd
+      rhmf cgrp ringgrp grpcld rhmadd xpsadd isrhmd ) AUAUBCUCLZDEUDMZUCLZCUELZ
+      WJUELZCWJCUSLZWJUSLZCUFLZHWJUFLZWINZWPNZWQNWNNZWONZAFCDUGMOZCUHOZJCDFUIPZ
+      AEDWJWJNZAXBDUHOJCDFUJPZAGCEUGMOZEUHOKCEGUJPZUKAWPHLZDUFLZEUFLZULZWQAXIWP
+      FLZWPGLZULZXLABWPBUMZFLZXPGLZULZXOWIHQIXPWPRXQXMXRXNXPWPFSXPWPGSUNAXCWPWI
+      OXDWICWPWRWSUOPXOQOAXMXNUPUQURAXMXJXNXKAXBXMXJRJCDWPFXJWSXJNUTPAXGXNXKRKC
+      EWPGXKWSXKNUTPUNVAAEDWJXEXFXHVBVCAUAUMZWIOZUBUMZWIOZVDZVDZXTYBWNMZHLZXTFL
+      ZYBFLZDUSLZMZXTGLZYBGLZEUSLZMZULZXTHLZYBHLZWOMZYEYGYFFLZYFGLZULZYPYEBYFXS
+      UUBWIHQIXPYFRXQYTXRUUAXPYFFSXPYFGSUNYEWICWNXTYBWRWTYEAXCAYDVEZXDPZYEYDYAA
+      YDVJZYAYCVEPZYEYDYCUUEYAYCVJPZVFZUUBQOYEYTUUAUPUQURYEYTYKUUAYOYEXBYAYCYTY
+      KRYEAXBUUCJPZUUFUUGXTYBCDWNYJFWIWRWTYJNZVGVHZYEXGYAYCUUAYORYEAXGUUCKPZUUF
+      UUGXTYBCEWNYNGWIWRWTYNNZVGVHZUNVAYEYSYHYLULZYIYMULZWOMYPYEYQUUOYRUUPWOYEB
+      XTXSUUOWIHQIXPXTRXQYHXRYLXPXTFSXPXTGSUNUUFUUOQOYEYHYLUPUQURZYEBYBXSUUPWIH
+      QIXPYBRXQYIXRYMXPYBFSXPYBGSUNUUGUUPQOYEYIYMUPUQURZVIYEYHYLYIYMDEWOWJYJYNQ
+      QDUCLZEUCLZXEUUSNZUUTNZYEADQOUUCADUHXFVKZPZYEAEQOUUCAEUHXHVKZPZYEWIUUSXTF
+      YEAWIUUSFVLZUUCAXBUVGJWIUUSCDFWRUVAWBPZPZUUFTZYEWIUUTXTGYEAWIUUTGVLZUUCAX
+      GUVKKWIUUTCEGWRUVBWBPZPZUUFTZYEWIUUSYBFUVIUUGTZYEWIUUTYBGUVMUUGTZYEYTYKUU
+      SUUKYEWIUUSYFFUVIUUHTVMYEUUAYOUUTUUNYEWIUUTYFGUVMUUHTVMUUJUUMXAVNVAVCWKNW
+      LNZWMNZABWIXSWKHAXPWIOZVDZXSUUSUUTVOZWKUVTXQUUSOZXRUUTOZVDXSUWAOUVTUWBUWC
+      UVTWIUUSXPFUVTAUVGAUVSVEZUVHPAUVSVJZTUVTWIUUTXPGUVTAUVKUWDUVLPUWETVPXQXRU
+      USUUTVQVRUVTAUWAWKRUWDADEWJQQUUSUUTXEUVAUVBUVCUVEVSPVTIWAYEXTYBWLMZHLZYHY
+      IDUELZMZYLYMEUELZMZULZYQYRWMMZYEUWGUWFFLZUWFGLZULZUWLYEBUWFXSUWPWIHQIXPUW
+      FRXQUWNXRUWOXPUWFFSXPUWFGSUNYEWIWLCXTYBWRUVQYEXCCWCOUUDCWDPUUFUUGWEZUWPQO
+      YEUWNUWOUPUQURYEUWNUWIUWOUWKYEXBYAYCUWNUWIRUUIUUFUUGXTYBWLUWHCDFWIWRUVQUW
+      HNZWFVHZYEXGYAYCUWOUWKRUULUUFUUGXTYBWLUWJCEGWIWRUVQUWJNZWFVHZUNVAYEUWMUUO
+      UUPWMMUWLYEYQUUOYRUUPWMUUQUURVIYEYHYLYIYMDEWMWJUWHUWJQQUUSUUTXEUVAUVBUVDU
+      VFUVJUVNUVOUVPYEUWNUWIUUSUWSYEWIUUSUWFFUVIUWQTVMYEUWOUWKUUTUXAYEWIUUTUWFG
+      UVMUWQTVMUWRUWTUVRWGVAVCWH $.
+  $}
+
+  ${
+    $d F t w x y $.  $d G t w x y $.  $d R t w x y $.  $d S t w $.  $d T t w $.
+    $d ph t w x y $.
+    rhmpairsubrg.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    rhmpairsubrg.g $e |- ( ph -> G e. ( R RingHom T ) ) $.
+    $( The relation pairing the values of two ring homomorphisms on a common
+       source is a subring of the product of their target rings.  This includes
+       graphs of ring homomorphisms and relations between two polynomial
+       evaluations with different kernels.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    rhmpairsubrg $p |- ( ph -> ( G o. `' F ) e. ( SubRing ` ( S Xs. T ) ) ) $=
+      ( vw vt cfv wa wceq wcel simpl syl simpr wbr syl2anc cvv vx ccnv ccom cbs
+      vy cv cop cmpt crn cxps co csubrg wrel relco a1i cxp relxp wss wi opeq12d
+      fveq2 cbvmptv rneqi wf crh eqid rhmf ffvelcdmd fliftrel relss mpd jca wex
+      vex brco biimpi wfn ffnd brcnv sylib fnbr fliftel1 fnbrfvb mpbird breq12d
+      id ex wb mpbid exlimdv syl5 wrex fliftel w3a 3pm3.2i simpld eqcomd sylibr
+      simprd brcogw rexlimdvaa sylbid impbid df-br 3bitr3g eqrelrdv2 rnrhmsubrg
+      rhmpair eqeltrd ) AFEUBZUCZIBUDKZIUFZEKZXMFKZUGZUHZUIZCDUJUKZULKZAXKUMZXR
+      UMZLAXKXRMAYAYBYAAFXJUNUOACUDKZDUDKZUPZUMZYBYFAYCYDUQUOAXRYEURYFYBUSAJJUF
+      ZEKZYGFKZYCYDXRXLXQJXLYHYIUGZUHIJXLXPYJXMYGMXNYHXOYIXMYGEVAXMYGFVAUTVBVCZ
+      AYGXLNZLZXLYCYGEYMAXLYCEVDZAYLOZAEBCVEUKNYNGXLYCBCEXLVFZYCVFVGPZPAYLQZVHZ
+      YMXLYDYGFYMAXLYDFVDZYOAFBDVEUKNYTHXLYDBDFYPYDVFVGPZPYRVHZVIXRYEVJPVKVLAWF
+      AUAUEXKXRAUAUFZUEUFZXKRZUUCUUDXRRZUUCUUDUGZXKNUUGXRNAUUEUUFUUEUUCYGXJRZYG
+      UUDFRZLZJVMZAUUFUUEUUKJUUCUUDFXJUAVNZUEVNZVOVPAUUJUUFJAUUJUUFAUUJLZYHYIXR
+      RZUUFUUNYLUUOUUNEXLVQZYGUUCERZYLUUNAUUPAUUJOZAXLYCEYQVRZPZUUNUUHUUQUUNUUJ
+      UUHAUUJQZUUHUUIOPUUCYGEUULJVNZVSZVTZXLYGUUCEWASZUUNAYLUUOUSUURAYLUUOAJYHY
+      IYCYDXRXLYKYSUUBWBWGPVKUUNYHUUCYIUUDXRUUNYHUUCMZUUQUVDUUNUUPYLUVFUUQWHZUU
+      TUVEXLYGUUCEWCZSWDUUNYIUUDMZUUIUUNUUJUUIUVAUUHUUIQPUUNFXLVQZYLUVIUUIWHZUU
+      NAUVJUURAXLYDFUUAVRZPUVEXLYGUUDFWCZSWDWEWIWGWJWKAUUFUUCYHMZUUDYIMZLZJXLWL
+      UUEAJYHYIUUCUUDYCYDXRXLYKYSUUBWMAUVPUUEJXLAYLUVPLZLZUUCTNZUUDTNZYGTNZWNZU
+      UJUUEUWBUVRUVSUVTUWAUULUUMUVBWOUOUVRUUHUUIUVRUUQUUHUVRUVFUUQUVRUUCYHUVRUV
+      NUVOUVRUVQUVPAUVQQZYLUVPQPZWPWQUVRUUPYLUVGUVRAUUPAUVQOZUUSPUVRUVQYLUWCYLU
+      VPOPZUVHSWIUVCWRUVRUVIUUIUVRUUDYIUVRUVNUVOUWDWSWQUVRUVJYLUVKUVRAUVJUWEUVL
+      PUWFUVMSWIVLUUCUUDFXJTTYGTWTSXAXBXCUUCUUDXKXDUUCUUDXRXDXEXFSAXQBXSVEUKNXR
+      XTNAIBCDEFXQXQVFGHXHXQBXSXGPXI $.
+  $}
+
 $( (End of Zhi Wang's mathbox.) $)
 $( End $[ set-mbox-zw.mm $] $)
 
