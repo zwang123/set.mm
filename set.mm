@@ -969898,6 +969898,3466 @@ $)
       UYHVWIVWCVVRUWPXHUWRYSUWSYT $.
   $}
 
+  ${
+    $d A k $.  $d I k $.  $d X k $.  $d k ph $.
+    fsumcxpramp.i $e |- ( ph -> I e. Fin ) $.
+    fsumcxpramp.x $e |- ( ph -> X e. RR+ ) $.
+    fsumcxpramp.a $e |- ( ph -> A e. CC ) $.
+    fsumcxpramp.f $e |- ( ( ph /\ k e. I ) -> F e. CC ) $.
+    fsumcxpramp.w $e |- ( ( ph /\ k e. I ) -> W e. RR ) $.
+    fsumcxpramp.w0 $e |- ( ( ph /\ k e. I ) -> 0 <_ W ) $.
+    $( Multiplying a finite smoothed sum by the endpoint power expresses it as
+       a sum of differences of powers.  The masses and exponent may be complex,
+       and the locations may be zero.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    fsumcxpramp $p |- ( ph -> ( ( X ^c A ) x. sum_ k e. I ( F x. ( 1 - ( ( W /
+      X ) ^c A ) ) ) ) = sum_ k e. I ( F x. ( ( X ^c A ) - ( W ^c A ) ) ) ) $=
+      ( co c1 cmin cmul wcel cc syl ccxp cdiv csu rpcnd cxpcld cv wa ax-1cn a1i
+      recnd simpl crp rpne0d divcld subcld mulcld mul12d subdid mulridd divcxpd
+      fsummulc2 oveq2d cc0 wne cxpne0d divcan2d eqtrd oveq12d sumeq2dv ) AGBUAN
+      ZEDOFGUBNZBUANZPNZQNZCUCQNEVJVNQNZCUCEDVJFBUANZPNZQNZCUCAEVNVJCHAGBAGIUDZ
+      JUEZACUFERZUGZDVMKWBOVLOSRWBUHUIZWBVKBWBFGWBFLUJZWBAGSRAWAUKZVSTWBGWBAGUL
+      RWEITZUMUNWBABSRWEJTZUEZUOZUPVAAEVOVRCWBVODVJVMQNZQNVRWBVJDVMWBAVJSRWEVTT
+      ZKWIUQWBWJVQDQWBWJVJOQNZVJVLQNZPNVQWBVJOVLWKWCWHURWBWLVJWMVPPWBVJWKUSWBWM
+      VJVPVJUBNZQNVPWBVLWNVJQWBFGBLMWFWGUTVBWBVPVJWBFBWDWGUEWKWBAVJVCVDWEAGBVSA
+      GIUMJVETVFVGVHVGVBVGVIVG $.
+  $}
+
+  ${
+    $d A k $.  $d B k $.  $d H k $.  $d X k $.  $d Y k $.  $d k ph $.
+    fsumcxpsec.b $e |- ( ph -> B e. Fin ) $.
+    fsumcxpsec.s $e |- ( ph -> A C_ B ) $.
+    fsumcxpsec.x $e |- ( ph -> X e. RR+ ) $.
+    fsumcxpsec.y $e |- ( ph -> Y e. RR+ ) $.
+    fsumcxpsec.h $e |- ( ph -> H e. RR+ ) $.
+    fsumcxpsec.f $e |- ( ( ph /\ k e. B ) -> F e. RR ) $.
+    fsumcxpsec.w $e |- ( ( ph /\ k e. B ) -> W e. RR ) $.
+    fsumcxpsec.w0 $e |- ( ( ph /\ k e. B ) -> 0 <_ W ) $.
+    fsumcxpsec.pos $e |- ( ( ph /\ k e. ( B \ A ) ) -> 0 <_ F ) $.
+    fsumcxpsec.band $e |- ( ( ph /\ k e. ( B \ A ) ) -> W e. ( X [,] Y ) ) $.
+    $( The increment of a power-smoothed finite sum in the endpoint power
+       coordinate lies between the old and new total masses times the
+       coordinate increment.  Only newly admitted masses need be nonnegative.
+       The smoothing exponent may be any positive real.  (Contributed by Zhi
+       Wang, 4-Dec-2026.) $)
+    fsumcxpsec $p |- ( ph -> ( ( sum_ k e. A F x. ( ( Y ^c H ) - ( X ^c H ) ) )
+      <_ ( ( ( Y ^c H ) x. sum_ k e. B ( F x. ( 1 - ( ( W / Y ) ^c H ) ) ) ) -
+      ( ( X ^c H ) x. sum_ k e. A ( F x. ( 1 - ( ( W / X ) ^c H ) ) ) ) ) /\ (
+      ( ( Y ^c H ) x. sum_ k e. B ( F x. ( 1 - ( ( W / Y ) ^c H ) ) ) ) - ( ( X
+      ^c H ) x. sum_ k e. A ( F x. ( 1 - ( ( W / X ) ^c H ) ) ) ) ) <_ ( sum_ k
+      e. B F x. ( ( Y ^c H ) - ( X ^c H ) ) ) ) ) $=
+      ( co csu ccxp cmin cmul c1 cdiv cle wa rpred rpcxpcld cv wcel recnd simpl
+      wbr cc rpcnd syl cxpcld cdif cicc cr wb elicc2 syl2anc mpbid simp1d simpr
+      w3a cc0 eldifi jca recxpcld simp2d rpge0d cxple2d simp3d 3jca fsumcxpramp
+      crp mpbird fsumaffsec ssfid sselda oveq12d breq2d breq1d anbi12d ) ABEDUA
+      IFUBTZHFUBTZUCTZUDTZWICEUEGIUFTFUBTUCTUDTDUAUDTZWJBEUEGHUFTFUBTUCTUDTDUAU
+      DTZUCTZUGUOZWOCEDUAWKUDTZUGUOZUHWLCEWIGFUBTZUCTUDTDUAZBEWJWSUCTUDTDUAZUCT
+      ZUGUOZXBWQUGUOZUHABCDEWSWJWIJKAWJAHFLAFNUIZUJUIZAWIAIFMXEUJUIZOADUKZCULZU
+      HZGFXJGPUMXJAFUPULAXIUNAFNUQZURUSRAXHCBUTULZUHZWSWJWIVATULZWSVBULZWJWSUGU
+      OZWSWIUGUOZVIZXMXOXPXQXMGFXMGVBULZHGUGUOZGIUGUOZXMGHIVATULZXSXTYAVIZSXMHV
+      BULZIVBULZYBYCVCXMAYDAXLUNZAHLUIURZXMAYEYFAIMUIURZHIGVDVEVFZVGZXMXJVJGUGU
+      OZXMAXIYFXMXLXIAXLVHXHCBVKURVLQURZXMAFVBULYFXEURVMXMXTXPXMXSXTYAYIVNXMHGF
+      YGXMHXMAHVTULYFLURVOYJYLXMAFVTULYFNURZVPVFXMYAXQXMXSXTYAYIVQXMGIFYJYLYHXM
+      IXMAIVTULYFMURVOYMVPVFVRXMWJVBULZWIVBULZXNXRVCXMAYNYFXFURXMAYOYFXGURWJWIW
+      SVDVEWAWBAWPXCWRXDAWOXBWLUGAWMWTWNXAUCAFDECGIJMXKXJEOUMZPQVSAFDEBGHACBJKW
+      CLXKAXHBULZUHZXJEUPULYRAXIAYQUNABCXHKWDVLZYPURYRXJXSYSPURYRXJYKYSQURVSWEZ
+      WFAWOXBWQUGYTWGWHWA $.
+  $}
+
+  ${
+    $d A k $.  $d B k $.  $d H k $.  $d I i $.  $d I j $.  $d W i $.  $d W j $.
+    $d X i k $.  $d Y j k $.  $d k ph $.
+    fsumcutsec.a $e |- A = { i e. I | ( W ` i ) <_ X } $.
+    fsumcutsec.b $e |- B = { j e. I | ( W ` j ) <_ Y } $.
+    fsumcutsec.x $e |- ( ph -> X e. RR+ ) $.
+    fsumcutsec.y $e |- ( ph -> Y e. RR+ ) $.
+    fsumcutsec.h $e |- ( ph -> H e. RR+ ) $.
+    fsumcutsec.xy $e |- ( ph -> X <_ Y ) $.
+    fsumcutsec.fi $e |- ( ph -> B e. Fin ) $.
+    fsumcutsec.w $e |- ( ph -> W : I --> ( 0 [,) +oo ) ) $.
+    fsumcutsec.f $e |- ( ph -> F : I --> ( 0 [,) +oo ) ) $.
+    $( For nonnegative masses at nonnegative locations, the change of their
+       power-smoothed sum between two sublevel sets brackets the endpoint
+       counts after rescaling.  Only the upper sublevel set must be finite.
+       Locations need not be distinct, and an atom at either endpoint is
+       allowed.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    fsumcutsec $p |- ( ph -> ( ( sum_ k e. A ( F ` k ) x. ( ( Y ^c H ) - ( X ^c
+      H ) ) ) <_ ( ( ( Y ^c H ) x. sum_ k e. B ( ( F ` k ) x. ( 1 - ( ( ( W ` k
+      ) / Y ) ^c H ) ) ) ) - ( ( X ^c H ) x. sum_ k e. A ( ( F ` k ) x. ( 1 - (
+      ( ( W ` k ) / X ) ^c H ) ) ) ) ) /\ ( ( ( Y ^c H ) x. sum_ k e. B ( ( F `
+      k ) x. ( 1 - ( ( ( W ` k ) / Y ) ^c H ) ) ) ) - ( ( X ^c H ) x. sum_ k e.
+      A ( ( F ` k ) x. ( 1 - ( ( ( W ` k ) / X ) ^c H ) ) ) ) ) <_ ( sum_ k e.
+      B ( F ` k ) x. ( ( Y ^c H ) - ( X ^c H ) ) ) ) ) $=
+      ( cv cfv wcel cle wbr simpr fveq2 breq1d elrab2 sylib simpld simprd simpl
+      wa wceq syl xrletr2d jca sylibr ex ssrdv cr cc0 cpnf cico co wf ffvelcdmd
+      elrege0 cdif eldifi w3a rpred clt eldifn adantr mtand ltnled mpbird ltled
+      cicc wn 3jca wb elicc2 syl2anc fsumcxpsec ) ABCFFUBZGUCZHWIJUCZKLSAFBCAWI
+      BUDZWICUDZAWLUOZWIIUDZWKLUEUFZUOZWMWNWOWPWNWOWKKUEUFZWNWLWOWRUOZAWLUGDUBZ
+      JUCZKUEUFWRDWIIBWTWIUPXAWKKUEWTWIJUHUIMUJZUKZULWNWKKLWNWOWRXCUMWNAKLUEUFA
+      WLUNRUQURUSEUBZJUCZLUEUFWPEWIICXDWIUPXEWKLUEXDWIJUHUINUJZUTVAVBOPQAWMUOZW
+      JVCUDZVDWJUEUFZXGWJVDVEVFVGZUDXHXIUOXGIXJWIGXGAIXJGVHAWMUNZUAUQXGWOWPXGWM
+      WQAWMUGXFUKULZVIWJVJUKZULXGWKVCUDZVDWKUEUFZXGWKXJUDXNXOUOXGIXJWIJXGAIXJJV
+      HXKTUQXLVIWKVJUKZULZXGXNXOXPUMAWICBVKUDZUOZXGXIXSAWMAXRUNZXSXRWMAXRUGZWIC
+      BVLUQZUSZXGXHXIXMUMUQXSWKKLWBVGUDZXNKWKUEUFZWPVMZXSXNYEWPXSXGXNYCXQUQZXSK
+      WKXSAKVCUDZXTAKOVNUQZYGXSKWKVOUFWRWCXSWRWLXSXRWLWCYAWICBVPUQXSWRUOZWSWLYJ
+      WOWRXSWOWRXSWOWPXSWMWQYBXFUKZULVQXSWRUGUSXBUTVRXSKWKYIYGVSVTWAXSWOWPYKUMW
+      DXSYHLVCUDZYDYFWEYIXSAYLXTALPVNUQKLWKWFWGVTWH $.
+  $}
+
+  ${
+    secslppert.x $e |- ( ph -> X e. RR ) $.
+    secslppert.y $e |- ( ph -> Y e. RR ) $.
+    secslppert.u $e |- ( ph -> U e. RR ) $.
+    secslppert.v $e |- ( ph -> V e. RR ) $.
+    secslppert.s $e |- ( ph -> S e. RR ) $.
+    secslppert.t $e |- ( ph -> T e. RR ) $.
+    secslppert.e $e |- ( ph -> E e. RR ) $.
+    secslppert.k $e |- ( ph -> K e. RR ) $.
+    secslppert.h $e |- ( ph -> H e. RR+ ) $.
+    secslppert.lo $e |- ( ph -> ( S x. H ) <_ ( Y - X ) ) $.
+    secslppert.hi $e |- ( ph -> ( V - U ) <_ ( T x. H ) ) $.
+    secslppert.e1 $e |- ( ph -> ( Y - V ) <_ E ) $.
+    secslppert.e2 $e |- ( ph -> ( U - X ) <_ K ) $.
+    $( Compare slopes bounded by two secants across a positive displacement.
+       Only the upper difference at the right endpoint and the lower difference
+       at the left endpoint enter the error.  Exchanging the observed and
+       comparison data gives the reverse bound.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    secslppert $p |- ( ph -> ( S - T ) <_ ( ( E + K ) / H ) ) $=
+      ( cmin co cmul caddc cle wbr cdiv recnd subdird remulcld resubcld le2subd
+      rpred eqbrtrd cneg sub4d negsubdi2d eqcomd oveq2d subnegd breqtrd le2addd
+      3eqtrd xrletr2d readdcld lemuldivd mpbid ) ABCUDUEZFUFUEZEGUGUEZUHUIVKVMF
+      UJUEUHUIAVLJHUDUEZDIUDUEZUGUEZVMAVLJIUDUEZHDUDUEZUDUEZVPUHAVLBFUFUEZCFUFU
+      EZUDUEVSUHABCFABOUKACPUKAFAFSUPZUKULAVTVRVQWAABFOWBUMAHDNMUNAJILKUNACFPWB
+      UMTUAUOUQAVSVNIDUDUEZUDUEVNVOURZUDUEVPAJIHDAJLUKAIKUKZAHNUKADMUKZUSAWCWDV
+      NUDAWDWCADIWFWEUTVAVBAVNVOAVNAJHLNUNZUKAVOADIMKUNZUKVCVFVDAVNVOEGWGWHQRUB
+      UCVEVGAVKVMFABCOPUNAEGQRVHSVIVJ $.
+  $}
+
+  ${
+    quadslpbd.x $e |- ( ph -> X e. RR ) $.
+    quadslpbd.y $e |- ( ph -> Y e. RR ) $.
+    quadslpbd.z $e |- ( ph -> Z e. RR ) $.
+    quadslpbd.p $e |- ( ph -> P e. RR ) $.
+    quadslpbd.q $e |- ( ph -> Q e. RR ) $.
+    quadslpbd.r $e |- ( ph -> R e. RR ) $.
+    quadslpbd.s $e |- ( ph -> S e. RR ) $.
+    quadslpbd.a $e |- ( ph -> A e. RR ) $.
+    quadslpbd.b $e |- ( ph -> B e. RR ) $.
+    quadslpbd.c $e |- ( ph -> C e. RR ) $.
+    quadslpbd.e $e |- ( ph -> E e. RR ) $.
+    quadslpbd.m $e |- ( ph -> M e. RR ) $.
+    quadslpbd.n $e |- ( ph -> N e. RR ) $.
+    quadslpbd.h $e |- ( ph -> ( Y - X ) e. RR+ ) $.
+    quadslpbd.k $e |- ( ph -> ( Z - Y ) e. RR+ ) $.
+    quadslpbd.lo $e |- ( ph -> ( Q - P ) <_ ( S x. ( Y - X ) ) ) $.
+    quadslpbd.hi $e |- ( ph -> ( S x. ( Z - Y ) ) <_ ( R - Q ) ) $.
+    quadslpbd.ex $e |- ( ph -> ( P - ( ( ( A x. ( X ^ 2 ) ) + ( B x. X ) ) + C
+      ) ) <_ E ) $.
+    quadslpbd.ey $e |- ( ph -> ( ( ( ( A x. ( Y ^ 2 ) ) + ( B x. Y ) ) + C ) -
+      Q ) <_ M ) $.
+    quadslpbd.ez $e |- ( ph -> ( R - ( ( ( A x. ( Z ^ 2 ) ) + ( B x. Z ) ) + C
+      ) ) <_ N ) $.
+    $( Bound a supporting slope using three observations of a quadratic
+       polynomial with signed errors.  The two outer observations need only
+       upper bounds and the middle observation a lower bound.  The two
+       intervals may have different widths.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    quadslpbd $p |- ( ph -> ( ( ( ( A x. ( Y + X ) ) + B ) - S ) <_ ( ( M + E )
+      / ( Y - X ) ) /\ ( S - ( ( A x. ( Z + Y ) ) + B ) ) <_ ( ( N + M ) / ( Z
+      - Y ) ) ) ) $=
+      ( caddc co cmul cmin cdiv cle wbr cexp resqcld remulcld readdcld resubcld
+      c2 recnd adddird mulassd cc wcel wceq syl2anc eqcomd oveq2d subdid 3eqtrd
+      subsq oveq12d eqtrd pnpcan2d addsub4d eqtr4d eqled secslppert jca ) ABMLU
+      OUPZUQUPZCUOUPZHURUPJIUOUPMLURUPZUSUPUTVAHBNMUOUPZUQUPZCUOUPZURUPKJUOUPNM
+      URUPZUSUPUTVAAWJHEJWKIFBLVGVBUPZUQUPZCLUQUPZUOUPZDUOUPZBMVGVBUPZUQUPZCMUQ
+      UPZUOUPZDUOUPZAWSDAWQWRABWPUBALOVCZVDZACLUCOVDZVEZUDVEAXDDAXBXCABXAUBAMPV
+      CZVDZACMUCPVDZVEZUDVEZRSAWICABWHUBAMLPOVEZVDZUCVEZUAUFUEUHAWJWKUQUPZXEWTU
+      RUPZAWJWKXQAMLPOVFZVDAXRXBWQURUPZXCWRURUPZUOUPZXSAXRWIWKUQUPZCWKUQUPZUOUP
+      YCAWICWKAWIXPVHACUCVHZAWKXTVHZVIAYDYAYEYBUOAYDBWHWKUQUPZUQUPBXAWPURUPZUQU
+      PYAABWHWKABUBVHZAWHXOVHYGVJAYHYIBUQAYIYHAMVKVLZLVKVLYIYHVMAMPVHZALOVHZMLV
+      SVNVOVPABXAWPYJAXAXJVHZAWPXFVHVQVRACMLYFYLYMVQVTWAAXSXDWSURUPYCAXDWSDAXDX
+      MVHZAWSXIVHADUDVHZWBAXBXCWQWRAXBXKVHZAXCXLVHZAWQXGVHAWRXHVHWCWAWDWEUJUMUL
+      WFAHWNXEKWOJBNVGVBUPZUQUPZCNUQUPZUOUPZDUOUPZFGSTXNAUUBDAYTUUAABYSUBANQVCZ
+      VDZACNUCQVDZVEZUDVEZUAAWMCABWLUBANMQPVEZVDZUCVEUGUFUIUKAUUCXEURUPZWNWOUQU
+      PZAUUCXEUUHXNVFAUULUUKAUULYTXBURUPZUUAXCURUPZUOUPZUUKAUULWMWOUQUPZCWOUQUP
+      ZUOUPUUOAWMCWOAWMUUJVHYFAWOANMQPVFVHZVIAUUPUUMUUQUUNUOAUUPBWLWOUQUPZUQUPB
+      YSXAURUPZUQUPUUMABWLWOYJAWLUUIVHUURVJAUUSUUTBUQAUUTUUSANVKVLYKUUTUUSVMANQ
+      VHZYLNMVSVNVOVPABYSXAYJAYSUUDVHYNVQVRACNMYFUVAYLVQVTWAAUUKUUBXDURUPUUOAUU
+      BXDDAUUBUUGVHYOYPWBAYTUUAXBXCAYTUUEVHAUUAUUFVHYQYRWCWAWDVOWEUNUMWFWG $.
+  $}
+
+  ${
+    $d A k $.  $d B k $.  $d C k $.  $d H k $.  $d I i $.  $d I j $.  $d I l $.
+    $d W i $.  $d W j $.  $d W l $.  $d X i k $.  $d Y j k $.  $d Z k l $.
+    $d k ph $.
+    fsumcutslope.a $e |- A = { i e. I | ( W ` i ) <_ X } $.
+    fsumcutslope.b $e |- B = { j e. I | ( W ` j ) <_ Y } $.
+    fsumcutslope.c $e |- C = { l e. I | ( W ` l ) <_ Z } $.
+    fsumcutslope.x $e |- ( ph -> X e. RR+ ) $.
+    fsumcutslope.y $e |- ( ph -> Y e. RR+ ) $.
+    fsumcutslope.z $e |- ( ph -> Z e. RR+ ) $.
+    fsumcutslope.h $e |- ( ph -> H e. RR+ ) $.
+    fsumcutslope.t $e |- ( ph -> T e. RR ) $.
+    fsumcutslope.k $e |- ( ph -> K e. RR ) $.
+    fsumcutslope.d $e |- ( ph -> D e. RR ) $.
+    fsumcutslope.e $e |- ( ph -> E e. RR ) $.
+    fsumcutslope.m $e |- ( ph -> M e. RR ) $.
+    fsumcutslope.n $e |- ( ph -> N e. RR ) $.
+    fsumcutslope.xy $e |- ( ph -> X < Y ) $.
+    fsumcutslope.yz $e |- ( ph -> Y < Z ) $.
+    fsumcutslope.fi $e |- ( ph -> C e. Fin ) $.
+    fsumcutslope.w $e |- ( ph -> W : I --> ( 0 [,) +oo ) ) $.
+    fsumcutslope.f $e |- ( ph -> F : I --> ( 0 [,) +oo ) ) $.
+    fsumcutslope.p $e |- ( ph -> P = ( ( X ^c H ) x. sum_ k e. A ( ( F ` k ) x.
+      ( 1 - ( ( ( W ` k ) / X ) ^c H ) ) ) ) ) $.
+    fsumcutslope.q $e |- ( ph -> Q = ( ( Y ^c H ) x. sum_ k e. B ( ( F ` k ) x.
+      ( 1 - ( ( ( W ` k ) / Y ) ^c H ) ) ) ) ) $.
+    fsumcutslope.r $e |- ( ph -> R = ( ( Z ^c H ) x. sum_ k e. C ( ( F ` k ) x.
+      ( 1 - ( ( ( W ` k ) / Z ) ^c H ) ) ) ) ) $.
+    fsumcutslope.ex $e |- ( ph -> ( P - ( ( ( T x. ( ( X ^c H ) ^ 2 ) ) + ( K
+      x. ( X ^c H ) ) ) + D ) ) <_ E ) $.
+    fsumcutslope.ey $e |- ( ph -> ( ( ( ( T x. ( ( Y ^c H ) ^ 2 ) ) + ( K x. (
+      Y ^c H ) ) ) + D ) - Q ) <_ M ) $.
+    fsumcutslope.ez $e |- ( ph -> ( R - ( ( ( T x. ( ( Z ^c H ) ^ 2 ) ) + ( K
+      x. ( Z ^c H ) ) ) + D ) ) <_ N ) $.
+    $( Recover bounds for the mass at a cutoff from three observations of its
+       power-smoothed sums.  Compare the observations with a quadratic
+       polynomial in the endpoint power.  Upper errors at the two outer samples
+       and a lower error at the middle suffice, even at a jump of the count.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    fsumcutslope $p |- ( ph -> ( ( ( ( T x. ( ( Y ^c H ) + ( X ^c H ) ) ) + K )
+      - sum_ k e. B ( F ` k ) ) <_ ( ( M + E ) / ( ( Y ^c H ) - ( X ^c H ) ) )
+      /\ ( sum_ k e. B ( F ` k ) - ( ( T x. ( ( Z ^c H ) + ( Y ^c H ) ) ) + K )
+      ) <_ ( ( N + M ) / ( ( Z ^c H ) - ( Y ^c H ) ) ) ) ) $=
+      ( cv cfv csu ccxp co rpred rpcxpcld cmin cmul cr c1 cdiv wa cle wbr simpr
+      wcel fveq2 breq1d elrab2 sylib simpld simprd simpl ltled syl xrletr2d jca
+      wceq sylibr ex ssrdv ssfid rpcnd cc0 cpnf cico wf ffvelcdmd elrege0 recnd
+      fsumcxpramp eqtrd recxpcld resubcld remulcld fsumrecl eqeltrd clt cxplt2d
+      rpge0d mpbid posdifd elrpd oveq12d fsumcutsec eqbrtrd breqtrrd quadslpbd
+      ) AIQEFGHCLVIZNVJZLVKZMRSUAOVLVMZUBOVLVMZUCOVLVMZAYKAUAOUHAOUKVNZVOVNZAYL
+      AUBOUIYNVOVNZAYMAUCOUJYNVOVNZAFBYIYKYHTVJZOVLVMZVPVMZVQVMZLVKZVRAFYKBYIVS
+      YRUAVTVMOVLVMVPVMVQVMLVKVQVMZUUBVCAOLYIBYRUAACBADCUTALCDAYHCWEZYHDWEZAUUD
+      WAZYHPWEZYRUCWBWCZWAZUUEUUFUUGUUHUUFUUGYRUBWBWCZUUFUUDUUGUUJWAZAUUDWDKVIZ
+      TVJZUBWBWCUUJKYHPCUULYHWQUUMYRUBWBUULYHTWFWGUFWHZWIZWJZUUFYRUBUCUUFUUGUUJ
+      UUOWKUUFAUBUCWBWCAUUDWLZAUBUCAUBUIVNZAUCUJVNZUSWMZWNWOWPUDVIZTVJZUCWBWCUU
+      HUDYHPDUVAYHWQUVBYRUCWBUVAYHTWFWGUGWHZWRWSWTXAZALBCAYHBWEZUUDAUVEWAZUUKUU
+      DUVFUUGUUJUVFUUGYRUAWBWCZUVFUVEUUGUVGWAAUVEWDJVIZTVJZUAWBWCUVGJYHPBUVHYHW
+      QUVIYRUAWBUVHYHTWFWGUEWHWIZWJZUVFYRUAUBUVFUUGUVGUVJWKUVFAUAUBWBWCAUVEWLZA
+      UAUBAUAUHVNZUURURWMZWNWOWPUUNWRWSWTXAZUHAOUKXBZUVFYIUVFYIVRWEZXCYIWBWCZUV
+      FYIXCXDXEVMZWEZUVQUVRWAZUVFPUVSYHNUVFAPUVSNXFZUVLVBWNUVKXGYIXHZWIWJZXIUVF
+      YRVRWEZXCYRWBWCZUVFYRUVSWEZUWEUWFWAZUVFPUVSYHTUVFAPUVSTXFZUVLVAWNUVKXGYRX
+      HZWIZWJZUVFUWEUWFUWKWKZXJXKABUUALUVOUVFYIYTUWDUVFYKYSUVFAYKVRWEUVLYOWNUVF
+      YROUWLUWMUVFAOVRWEZUVLYNWNXLXMXNXOXPAGCYIYLYSVPVMZVQVMZLVKZVRAGYLCYIVSYRU
+      BVTVMOVLVMVPVMVQVMLVKVQVMZUWQVDAOLYICYRUBUVDUIUVPUUFYIUUFUVQUVRUUFUVTUWAU
+      UFPUVSYHNUUFAUWBUUQVBWNUUPXGUWCWIWJZXIUUFUWEUWFUUFUWGUWHUUFPUVSYHTUUFAUWI
+      UUQVAWNUUPXGUWJWIZWJZUUFUWEUWFUWTWKZXJXKACUWPLUVDUUFYIUWOUWSUUFYLYSUUFAYL
+      VRWEUUQYPWNUUFYROUXAUXBUUFAUWNUUQYNWNXLXMXNXOXPAHDYIYMYSVPVMZVQVMZLVKZVRA
+      HYMDYIVSYRUCVTVMOVLVMVPVMVQVMLVKVQVMZUXEVEAOLYIDYRUCUTUJUVPAUUEWAZYIUXGUV
+      QUVRUXGUVTUWAUXGPUVSYHNUXGAUWBAUUEWLZVBWNUXGUUGUUHUXGUUEUUIAUUEWDUVCWIWJZ
+      XGUWCWIWJZXIUXGUWEUWFUXGUWGUWHUXGPUVSYHTUXGAUWIUXHVAWNUXIXGUWJWIZWJZUXGUW
+      EUWFUXKWKZXJXKADUXDLUTUXGYIUXCUXJUXGYMYSUXGAYMVRWEUXHYQWNUXGYROUXLUXMUXGA
+      UWNUXHYNWNXLXMXNXOXPACYILUVDUWSXOULUMUNUOUPUQAYLYKVPVMZAYLYKYPYOXMAYKYLXQ
+      WCZXCUXNXQWCAUAUBXQWCUXOURAUAUBOUVMAUAUHXSUURAUBUIXSZUKXRXTAYKYLYOYPYAXTY
+      BAYMYLVPVMZAYMYLYQYPXMAYLYMXQWCZXCUXQXQWCAUBUCXQWCUXRUSAUBUCOUURUXPUUSAUC
+      UJXSUKXRXTAYLYMYPYQYAXTYBAGFVPVMUWRUUCVPVMZYJUXNVQVMZWBAGUWRFUUCVPVDVCYCA
+      BYILVKUXNVQVMUXSWBWCUXSUXTWBWCABCJKLNOPTUAUBUEUFUHUIUKUVNUVDVAVBYDWKYEAYJ
+      UXQVQVMZUXFUWRVPVMZHGVPVMWBAUYAUYBWBWCUYBDYILVKUXQVQVMWBWCACDKUDLNOPTUBUC
+      UFUGUIUJUKUUTUTVAVBYDWJAHUXFGUWRVPVEVDYCYFVFVGVHYG $.
+  $}
+
+  ${
+    $d A t u v $.  $d B t u v $.  $d F t u v $.  $d L t u v $.  $d M t u v $.
+    $d O t u v $.  $d T t u v $.  $d X t u v $.  $d ph t u v $.
+    mellcutrect.j $e |- J = ( TopOpen ` CCfld ) $.
+    mellcutrect.o $e |- ( ph -> O e. J ) $.
+    mellcutrect.f $e |- ( ph -> O C_ dom ( CC _D F ) ) $.
+    mellcutrect.l $e |- ( ph -> L e. RR+ ) $.
+    mellcutrect.b $e |- ( ph -> B e. RR ) $.
+    mellcutrect.lb $e |- ( ph -> L < B ) $.
+    mellcutrect.t $e |- ( ph -> T e. RR+ ) $.
+    mellcutrect.a $e |- ( ph -> A e. RR ) $.
+    mellcutrect.sep $e |- ( ph -> ( L + A ) e. RR+ ) $.
+    mellcutrect.z $e |- ( ph -> 0 e/ O ) $.
+    mellcutrect.n $e |- ( ph -> -u A e/ O ) $.
+    mellcutrect.x $e |- ( ph -> X e. ( 1 [,) +oo ) ) $.
+    mellcutrect.m $e |- ( ph -> M e. ( 0 [,) +oo ) ) $.
+    mellcutrect.e $e |- ( ph -> E e. CC ) $.
+    mellcutrect.k $e |- ( ph -> K e. RR ) $.
+    mellcutrect.box $e |- ( ( ph /\ ( u e. ( L [,] B ) /\ v e. ( -u T [,] T ) )
+      ) -> ( ( u + ( _i x. v ) ) e. O /\ ( abs ` ( F ` ( u + ( _i x. v ) ) ) )
+      <_ M ) ) $.
+    mellcutrect.err $e |- ( ph -> ( abs ` ( E - S. ( -u T [,] T ) ( ( ( F ` ( B
+      + ( _i x. t ) ) ) x. ( X ^c ( B + ( _i x. t ) ) ) ) / ( ( B + ( _i x. t )
+      ) x. ( ( B + ( _i x. t ) ) + A ) ) ) _d t ) ) <_ K ) $.
+    $( Bound a finite-height Mellin inversion error on a rectangle for the
+       kernel with denominator s times s plus a real shift.  The left edge lies
+       to the right of both poles.  The shift may have either sign or vanish,
+       and any additive error in the right-edge integral is retained.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    mellcutrect $p |- ( ph -> ( abs ` E ) <_ ( K + ( ( ( ( ( M x. ( X ^c B ) )
+      + ( M x. ( X ^c B ) ) ) / ( T x. T ) ) x. ( B - L ) ) + ( ( ( M x. ( X ^c
+      L ) ) / ( sqrt ` ( L x. ( L + A ) ) ) ) x. _pi ) ) ) ) $=
+      ( cabs cfv ccxp co cmul caddc cdiv cmin cc0 cre cneg csqrt cpi eqid rpred
+      cle 0cnd renegcld recnd cim reim0d wceq im0 a1i eqtr4d crp oveq2d subid1d
+      re0 rpcnd eqtrd rered subnegd oveq12d fveq2d rpmulcld rpge0d eqeltrd wcel
+      absidd cr c1 wbr cpnf cico wa wb 1red elicopnf syl mpbid simpld rexrd clt
+      0red 0lt1 simprd xrltletrd elrpd rpcxpcld ltled cxplead leidd cv ci simpl
+      cicc simpr oveq1d df-neg addlidd eleqtrd jca itgeq1 cc ax-icn wss iccssre
+      citg syl2anc sselda mulcld addcld itgeq2dv eqbrtrd rectmellbd breqtrd ) A
+      HUMUNKMOFUOUPZUQUPZUUAURUPGGUQUPUSUPFLUTUPUQUPZMOLUOUPUQUPZLVAVBUNZUTUPZL
+      EVCZVBUNZUTUPZUQUPZUMUNZVDUNZUSUPZVEUQUPZURUPZURUPKUUBUUCLLEURUPZUQUPZVDU
+      NZUSUPZVEUQUPZURUPZURUPVHABCDLFUUJGHIJKMNUUFVAOYTPUUJVFQRALSVGZTUAUBAVIAU
+      UFAEUCVJZVKAUUFVLUNVAVAVLUNZAUUFUVBVMUVCVAVNAVOVPZVQUEUFAUUJUUPVRAUUJUUPU
+      MUNUUPAUUIUUPUMAUUELUUHUUOUQAUUELVAUTUPLAUUDVALUTUUDVAVNAWAVPVSALALSWBZVT
+      WCAUUHLUUFUTUPUUOAUUGUUFLUTAUUFUVBWDVSALEUVEAEUCVKZWEWCWFWGAUUPAUUPALUUOS
+      UDWHZVGAUUPUVGWIWLWCZUVGWJAOAOWMWKZWNOVHWOZAOWNWPWQUPWKZUVIUVJWRZUGAWNWMW
+      KUVKUVLWSAWTZWNOXAXBXCZXDZAVAWNOAVAAXGXEAWNUVMXEAOUVOXEVAWNXFWOAXHVPAUVIU
+      VJUVNXIZXJXKZAYTAOFUVQTXLVGZAOLFUVOUVPUVATALFUVATUAXMXNAYTUVRXOUHUIUJACXP
+      ZLFXSUPWKZBXPZUVCGUTUPZUVCGURUPZXSUPZWKZWRZWRZAUVTUWAGVCZGXSUPZWKZWRZWRUV
+      SXQUWAUQUPURUPZNWKUWLIUNUMUNMVHWOWRUWGAUWKAUWFXRZUWGUVTUWJUWGUWFUVTAUWFXT
+      ZUVTUWEXRXBUWGUWAUWDUWIUWGUWFUWEUWNUVTUWEXTXBUWGAUWDUWIVNZUWMAUWBUWHUWCGX
+      SAUWBVAGUTUPZUWHAUVCVAGUTUVDYAUWHUWPVNAGYBVPVQAUWCVAGURUPGAUVCVAGURUVDYAA
+      GAGUBWBYCWCWFZXBYDYEYEUKXBAHDUWDFXQDXPZUQUPZURUPZIUNOUWTUOUPUQUPZUWTVAUTU
+      PZUWTUUFUTUPZUQUPZUSUPZYKZUTUPZUMUNHDUWIUXAUWTUWTEURUPZUQUPZUSUPZYKZUTUPZ
+      UMUNKVHAUXGUXLUMAUXFUXKHUTAUXFDUWIUXEYKZUXKAUWOUXFUXMVNUWQDUWDUWIUXEYFXBA
+      DUWIUXEUXJAUWRUWIWKZWRZUXDUXIUXAUSUXOUXBUWTUXCUXHUQUXOUWTUXOFUWSUXOAFYGWK
+      AUXNXRZAFTVKXBUXOXQUWRXQYGWKUXOYHVPUXOUWRAUWIWMUWRAUWHWMWKGWMWKUWIWMYIAGA
+      GUBVGZVJUXQUWHGYJYLYMVKYNYOZVTUXOUWTEUXRUXOAEYGWKUXPUVFXBWEWFVSYPWCVSWGUL
+      YQYRAUUNUUTKURAUUMUUSUUBURAUULUURVEUQAUUKUUQUUCUSAUUJUUPVDUVHWGVSYAVSVSYS
+      $.
+  $}
+
+  ${
+    $d A j t $.  $d A k t $.  $d A t u v $.  $d B t u v $.  $d C t $.
+    $d D t $.  $d F j t $.  $d G t u v $.  $d H j t $.  $d H t u v $.
+    $d I j $.  $d J k t $.  $d M t u v $.  $d O t u v $.  $d Q t $.  $d S j $.
+    $d S k $.  $d T j t $.  $d T k t $.  $d T t u v $.  $d W b $.  $d W j t $.
+    $d X b $.  $d X j t $.  $d X k t $.  $d X t u v $.  $d j ph t $.
+    $d k ph t $.  $d ph t u v $.
+    dssmrect.s $e |- S = ( H + ( _i x. t ) ) $.
+    dssmrect.i $e |- I = { b e. NN | ( W ` b ) <_ X } $.
+    dssmrect.w $e |- ( ph -> W : NN --> RR+ ) $.
+    dssmrect.fi $e |- ( ph -> I e. Fin ) $.
+    dssmrect.f $e |- ( ph -> F : NN --> ( 0 [,) +oo ) ) $.
+    dssmrect.h $e |- ( ph -> H e. RR+ ) $.
+    dssmrect.a $e |- ( ph -> A e. RR+ ) $.
+    dssmrect.x $e |- ( ph -> X e. RR+ ) $.
+    dssmrect.abs $e |- ( ph -> seq 1 ( + , ( j e. NN |-> ( ( F ` j ) / ( ( W `
+      j ) ^c H ) ) ) ) ~~> ( D + sum_ k e. J ( C / ( H - Q ) ) ) ) $.
+    dssmrect.val $e |- ( ( ph /\ t e. RR ) -> seq 1 ( + , ( j e. NN |-> ( ( F `
+      j ) / ( ( W ` j ) ^c S ) ) ) ) ~~> ( ( G ` S ) + sum_ k e. J ( C / ( S -
+      Q ) ) ) ) $.
+    dssmrect.u $e |- ( ( ph /\ t e. RR ) -> ( G ` S ) e. CC ) $.
+    dssmrect.gt $e |- ( ph -> 1 < X ) $.
+    dssmrect.j $e |- ( ph -> J e. Fin ) $.
+    dssmrect.c $e |- ( ( ph /\ k e. J ) -> C e. CC ) $.
+    dssmrect.q $e |- ( ( ph /\ k e. J ) -> Q e. RR+ ) $.
+    dssmrect.qh $e |- ( ( ph /\ k e. J ) -> Q < H ) $.
+    dssmrect.d $e |- ( ph -> D e. CC ) $.
+    dssmrect.t $e |- ( ph -> T e. RR+ ) $.
+    dssmrect.n $e |- N = ( TopOpen ` CCfld ) $.
+    dssmrect.o $e |- ( ph -> O e. N ) $.
+    dssmrect.reg $e |- ( ph -> O C_ dom ( CC _D G ) ) $.
+    dssmrect.b $e |- ( ph -> B e. RR+ ) $.
+    dssmrect.bh $e |- ( ph -> B < H ) $.
+    dssmrect.z $e |- ( ph -> 0 e/ O ) $.
+    dssmrect.n0 $e |- ( ph -> -u A e/ O ) $.
+    dssmrect.m $e |- ( ph -> M e. ( 0 [,) +oo ) ) $.
+    dssmrect.box $e |- ( ( ph /\ ( u e. ( B [,] H ) /\ v e. ( -u T [,] T ) ) )
+      -> ( ( u + ( _i x. v ) ) e. O /\ ( abs ` ( G ` ( u + ( _i x. v ) ) ) ) <_
+      M ) ) $.
+    $( Estimate the power-smoothed count of a positive discrete measure by the
+       main terms of its Dirichlet series.  A uniform bound for the regular
+       part on a rectangle gives explicit tail, horizontal, and left-edge
+       errors.  Any finite family of positive real poles and complex residues
+       is allowed.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    dssmrect $p |- ( ph -> ( abs ` ( sum_ j e. I ( ( F ` j ) x. ( 1 - ( ( ( W `
+      j ) / X ) ^c A ) ) ) - sum_ k e. J ( C x. ( ( X ^c Q ) x. ( A / ( Q x. (
+      Q + A ) ) ) ) ) ) ) <_ ( ( ( A / ( 2 x. _pi ) ) x. ( ( ( ( 2 x. ( ( X ^c
+      H ) x. ( ( abs ` D ) + ( 2 x. sum_ k e. J ( ( abs ` C ) / ( H - Q ) ) ) )
+      ) ) / T ) x. _pi ) + ( ( ( ( ( M x. ( X ^c H ) ) + ( M x. ( X ^c H ) ) )
+      / ( T x. T ) ) x. ( H - B ) ) + ( ( ( M x. ( X ^c B ) ) / ( sqrt ` ( B x.
+      ( B + A ) ) ) ) x. _pi ) ) ) ) + sum_ k e. J ( ( abs ` C ) / Q ) ) ) $=
+      ( cv cfv c1 cdiv co ccxp cmin cmul csu caddc cabs c2 cneg cicc citg csqrt
+      cpi dssmtrunc crp wcel 2rp a1i rpmulcld rpdivcld rpred rpcxpcld abscld wa
+      pirp adantr resubcld clt wbr cc0 posdifd mpbid redivcld fsumrecl remulcld
+      cr gt0ne0d readdcld rpne0d cvv ovex wss renegcld iccssre syl2anc cvol cdm
+      iccmbl cmpt cibl cle cn cpnf cico cc cseq cli elrege0 sylib simpld oveq1d
+      syl wceq fveq2d oveq12d rge0ssre ax-resscn sstri ffvelcdmda simprd absidd
+      fssd mpteq2dva seqeq3d climrel releldmi eqeltrd dssmpolebd iblss rpaddcld
+      itgcl rpsqrtcld rpge0d 1red ltled jca elicopnf mpbird 0re oveq2d itgeq2dv
+      wb ci subeq0bd abs0 eqtrd leidd eqbrtrd mellcutrect recnd addlidd breqtrd
+      leadd2dd lemul2ad leadd1dd xrletr2d ) AQLVLZNVMZVNUWBUBVMZUCVOVPEVQVPVRVP
+      VSVPLVTRGUCIVQVPEIIEWAVPVSVPVOVPVSVPVSVPMVTVRVPWBVMZEWCWHVSVPZVOVPZWCUCPV
+      QVPZHWBVMZWCRGWBVMZPIVRVPZVOVPZMVTZVSVPZWAVPZVSVPZVSVPZKVOVPZWHVSVPZDKWDZ
+      KWEVPZJOVMZUCJVQVPZVSVPZJJEWAVPZVSVPZVOVPZWFZWBVMZWAVPZVSVPZRUWJIVOVPZMVT
+      ZWAVPUWGUWSSUWHVSVPZUXNWAVPZKKVSVPZVOVPZPFVRVPZVSVPZSUCFVQVPZVSVPZFFEWAVP
+      ZVSVPZWGVMZVOVPZWHVSVPZWAVPZWAVPZVSVPZUXMWAVPADEGHIJKUXBLMNPQRUBUCUDUEUFU
+      GUHUIUJUKULUMUNUOUPUQURUSUTVAVBWIAUXKUYIUXMAUWGUXJAUWGAEUWFUKAWCWHWCWJWKA
+      WLWMZWHWJWKAWTWMZWNWOZWPZAUWSUXIAUWRWHAUWQKAWCUWPAWCUYJWPZAUWHUWOAUWHAUCP
+      ULAPUJWPZWQWPZAUWIUWNAHVAWRAWCUWMUYNARUWLMUQAMVLRWKZWSZUWJUWKUYRGURWRZUYR
+      PIAPXKWKUYQUYOXAZUYRIUSWPZXBUYRUWKUYRIPXCXDXEUWKXCXDUTUYRIPVUAUYTXFXGXLXH
+      XIXJXMXJXJAKVBWPZAKVBXNXHAWHUYKWPZXJZAUXHADUXAUXGXOUXGXOWKZADVLZUXAWKWSZU
+      XDUXFVOXPZWMADUXAXKUXGXOAUWTXKWKZKXKWKZUXAXKXQAKVUBXRZVUBUWTKXSXTAVUIVUJU
+      XAYAYBWKVUKVUBUWTKYCXTVUEAVUFXKWKWSVUHWMADXKUXGYDYEWKUWEUWGDXKUXGWFVSVPWB
+      VMUXMWAVPYFXDADEGIJUXBLMNPQRUBUCUDUEUFUGUHAYGXEYHYIVPZYJNUIVULYJXQAVULXKY
+      JUUAUUBUUCWMUUGUJUKULAWALYGUWCWBVMZUWDPVQVPZVOVPZYDZVNYKWALYGUWCVUNVOVPZY
+      DZVNYKZYLYBZAVUPVURWAVNALYGVUOVUQAUWBYGWKWSZVUMUWCVUNVOVVAUWCVVAUWCXKWKZX
+      EUWCYFXDZVVAUWCVULWKVVBVVCWSAYGVULUWBNUIUUDUWCYMYNZYOVVAVVBVVCVVDUUEUUFYP
+      UUHUUIAVUSHRGUWKVOVPMVTWAVPZYLXDVUSVUTWKUMVUSVVEYLUUJUUKYQUULUNUOUPUQURUS
+      UTUUMYOUUNUUPZWRZXMZXJAUWGUYHUYMAUWSUYGVUDAUXSUYFAUXQUXRAUXOUXPAUXNUXNASU
+      WHASXKWKZXESYFXDZASVULWKVVIVVJWSVJSYMYNYOZUYPXJZVVLXMAUXPAKKVBVBWNZWPAUXP
+      VVMXNXHAPFUYOAFVFWPZXBXJAUYEWHAUYAUYDASUXTVVKAUXTAUCFULVVNWQWPXJAUYDAUYCA
+      FUYBVFAFEVFUKUUOZWNUUQZWPAUYDVVPXNXHVUCXJXMZXMZXJARUXLMUQUYRUWJIUYSVUAUYR
+      IUSXNXHXIAUXJUYHUWGVVHVVRUYMAUWGUYLUURAUXIUYGUWSVVGVVQVUDAUXIXEUYGWAVPUYG
+      YFABCDEPKUXHOTXEFSUAUCVCVDVEVFUYOVGVBAEUKWPVVOVHVIAUCVNYHYIVPWKZUCXKWKZVN
+      UCYFXDZWSZAVVTVWAAUCULWPZAVNUCAUUSZVWCUPUUTUVAAVNXKWKVVSVWBUVGVWDVNUCUVBY
+      QUVCVJVVFXEXKWKAUVDWMZVKAUXHDUXAPUVHVUFVSVPWAVPZOVMZUCVWFVQVPZVSVPZVWFVWF
+      EWAVPZVSVPZVOVPZWFZVRVPZWBVMZXEXEYFAVWOXEWBVMZXEAVWNXEWBAUXHVWMVVFADUXAUX
+      GVWLVUGUXDVWIUXFVWKVOVUGUXBVWGUXCVWHVSVUGJVWFOJVWFYRVUGUEWMZYSVUGJVWFUCVQ
+      VWQUVEYTVUGJVWFUXEVWJVSVWQVUGJVWFEWAVWQYPYTYTUVFUVIYSVWPXEYRAUVJWMUVKAXEV
+      WEUVLUVMUVNAUYGAUYGVVQUVOUVPUVQUVRUVSUVTUWA $.
+  $}
+
+  ${
+    elstripbl.j $e |- J = ( TopOpen ` CCfld ) $.
+    elstripbl.o $e |- O = ( ( `' Re " ( A (,) B ) ) i^i ( C ( ball ` ( abs o. -
+      ) ) R ) ) $.
+    elstripbl.c $e |- ( ph -> C e. CC ) $.
+    elstripbl.r $e |- ( ph -> R e. RR* ) $.
+    $( The intersection of a vertical open strip and a complex metric ball is
+       open.  Membership amounts to the real-part interval test and the
+       distance to the specified complex center.  The radius may be an extended
+       real.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    elstripbl $p |- ( ph -> ( O e. J /\ ( Z e. O <-> ( Z e. CC /\ ( Re ` Z ) e.
+      ( A (,) B ) /\ ( abs ` ( Z - C ) ) < R ) ) ) ) $=
+      ( wcel cc cre cfv co clt a1i wa cioo cmin cabs wbr w3a ccnv cima ccom cbl
+      wb cin wceq ctop cnfldtop repreimaioopn cxmet cxr cnfldtopn blopn syl3anc
+      cnxmet inopn eqeltrd simpr eleqtrd elin sylib simpld wfn cr ref ffn ax-mp
+      elpreima simprd simpl syl eqid cnmetdval syl2anc abssubd eqtrd elbl mpbid
+      wf eqbrtrrd 3jca simp1d simp2d jca sylibr simp3d eqbrtrd eleqtrrd impbida
+      mpbird ) AGFMHGMZHNMZHOPBCUAQZMZHDUBQUCPZERUDZUEZUJAGOUFWSUGZDEUCUBUHZUIP
+      QZUKZFGXGULZAJSAFUMMZXDFMZXFFMZXGFMXIAFIUNSXJABCFIUOSAXENUPPMZDNMZEUQMZXK
+      XLAVASZKLXEDEFNFIURUSUTXDXFFVBUTVCAWQXCAWQTZWRWTXBXPWRWTXPHXDMZWRWTTZXPXQ
+      HXFMZXPHXGMZXQXSTZXPHGXGAWQVDXHXPJSVEHXDXFVFZVGZVHONVIZXQXRUJNVJOWEYDVKNV
+      JOVLVMNHWSOVNVMZVGZVHZXPWRWTYFVOXPDHXEQZXAERXPYHDHUBQUCPZXAXPXMWRYHYIULZX
+      PAXMAWQVPZKVQZYGDHXEXEVRVSZVTXPDHYLYGWAWBXPWRYHERUDZXPXSWRYNTZXPXQXSYCVOX
+      PAXSYOUJZYKAXLXMXNYPXOKLHXEDENWCUTZVQWDVOWFWGAXCTZHXGGYRYAXTYRXQXSYRXRXQY
+      RWRWTYRWRWTXBAXCVDZWHZYRWRWTXBYSWIWJYEWKYRXSYOYRWRYNYTYRYHXAERYRYHYIXAYRX
+      MWRYJYRAXMAXCVPZKVQZYTYMVTYRDHUUBYTWAWBYRWRWTXBYSWLWMWJYRAYPUUAYQVQWPWJYB
+      WKXHYRJSWNWOWJ $.
+  $}
+
+  ${
+    $d A j t $.  $d A k t $.  $d A t u v $.  $d B t u v $.  $d C t $.
+    $d D t $.  $d F j t $.  $d G t u v $.  $d G u v z $.  $d H j t $.
+    $d H k t $.  $d H t u v $.  $d I j $.  $d J k t $.  $d M t u v $.
+    $d M u v z $.  $d P t u v $.  $d P u v z $.  $d Q t $.  $d R t u v $.
+    $d R u v z $.  $d T j t $.  $d T k t $.  $d T t u v $.  $d V t u v $.
+    $d V u v z $.  $d W b $.  $d W j t $.  $d X b $.  $d X j t $.  $d X k t $.
+    $d X t u v $.  $d j ph t $.  $d k ph t $.  $d ph t u v $.  $d ph u v z $.
+    dssmstrip.i $e |- I = { b e. NN | ( W ` b ) <_ X } $.
+    dssmstrip.w $e |- ( ph -> W : NN --> RR+ ) $.
+    dssmstrip.fi $e |- ( ph -> I e. Fin ) $.
+    dssmstrip.f $e |- ( ph -> F : NN --> ( 0 [,) +oo ) ) $.
+    dssmstrip.h $e |- ( ph -> H e. RR+ ) $.
+    dssmstrip.a $e |- ( ph -> A e. RR+ ) $.
+    dssmstrip.abs $e |- ( ph -> seq 1 ( + , ( j e. NN |-> ( ( F ` j ) / ( ( W `
+      j ) ^c H ) ) ) ) ~~> ( D + sum_ k e. J ( C / ( H - Q ) ) ) ) $.
+    dssmstrip.val $e |- ( ( ph /\ t e. RR ) -> seq 1 ( + , ( j e. NN |-> ( ( F
+      ` j ) / ( ( W ` j ) ^c ( H + ( _i x. t ) ) ) ) ) ) ~~> ( ( G ` ( H + ( _i
+      x. t ) ) ) + sum_ k e. J ( C / ( ( H + ( _i x. t ) ) - Q ) ) ) ) $.
+    dssmstrip.u $e |- ( ( ph /\ t e. RR ) -> ( G ` ( H + ( _i x. t ) ) ) e. CC
+      ) $.
+    dssmstrip.x $e |- ( ph -> X e. ( 1 (,) +oo ) ) $.
+    dssmstrip.j $e |- ( ph -> J e. Fin ) $.
+    dssmstrip.c $e |- ( ( ph /\ k e. J ) -> C e. CC ) $.
+    dssmstrip.q $e |- ( ( ph /\ k e. J ) -> Q e. RR+ ) $.
+    dssmstrip.qh $e |- ( ( ph /\ k e. J ) -> Q < H ) $.
+    dssmstrip.d $e |- ( ph -> D e. CC ) $.
+    dssmstrip.t $e |- ( ph -> T e. RR+ ) $.
+    dssmstrip.b $e |- ( ph -> B e. RR+ ) $.
+    dssmstrip.bh $e |- ( ph -> B < H ) $.
+    dssmstrip.m $e |- ( ph -> M e. ( 0 [,) +oo ) ) $.
+    dssmstrip.p $e |- ( ph -> P e. ( 0 [,) +oo ) ) $.
+    dssmstrip.v $e |- ( ph -> V e. RR ) $.
+    dssmstrip.r $e |- ( ph -> R e. RR ) $.
+    dssmstrip.pb $e |- ( ph -> P < B ) $.
+    dssmstrip.hv $e |- ( ph -> H < V ) $.
+    dssmstrip.ht $e |- ( ph -> ( H + T ) < R ) $.
+    dssmstrip.reg $e |- ( ( ph /\ z e. CC ) -> ( ( ( Re ` z ) e. ( P [,] V ) /\
+      ( abs ` z ) <_ R ) -> ( z e. dom ( CC _D G ) /\ ( abs ` ( G ` z ) ) <_ M
+      ) ) ) $.
+    $( A bound for the regular part of a Dirichlet series on a closed vertical
+       strip intersected with a disk controls its smoothed count.  The
+       inversion rectangle fits strictly inside that region.  The outer radius
+       need only exceed the right abscissa plus the truncation height.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    dssmstrip $p |- ( ph -> ( abs ` ( sum_ j e. I ( ( F ` j ) x. ( 1 - ( ( ( W
+      ` j ) / X ) ^c A ) ) ) - sum_ k e. J ( C x. ( ( X ^c Q ) x. ( A / ( Q x.
+      ( Q + A ) ) ) ) ) ) ) <_ ( ( ( A / ( 2 x. _pi ) ) x. ( ( ( ( 2 x. ( ( X
+      ^c H ) x. ( ( abs ` D ) + ( 2 x. sum_ k e. J ( ( abs ` C ) / ( H - Q ) )
+      ) ) ) ) / T ) x. _pi ) + ( ( ( ( ( M x. ( X ^c H ) ) + ( M x. ( X ^c H )
+      ) ) / ( T x. T ) ) x. ( H - B ) ) + ( ( ( M x. ( X ^c B ) ) / ( sqrt ` (
+      B x. ( B + A ) ) ) ) x. _pi ) ) ) ) + sum_ k e. J ( ( abs ` C ) / Q ) ) )
+      $=
+      ( vv vu ci cv cmul co caddc cfv cre cioo cc0 cabs cmin eqid cr c1 clt wbr
+      wcel cpnf wa cxr rexrd syl mpbid simpld a1i simprd w3a elstripbl cle cicc
+      wb simpr adantr simp2d sseli simp1d abscld subid1d fveq2d simp3d eqbrtrrd
+      cc ltled jca wi mpd wnel lenltd wceq rered eqeltrrd elioo2 syl2anc df-nel
+      wn mtand sylibr cneg rpred renegcld xrletr2d elicc2 lelttrd mpbird eleq1d
+      recnd 3jca breq1d anbi12d ctopn ccnv cima ccom cbl cin 1red elioopnf 0red
+      ccnfld 0lt1 lttrd elrpd 0cnd cdv cdm ioossicc simpl ex ssrdv cico elrege0
+      sylib rpgt0d lt0neg2d simprl ax-icn simprr mulcld addcld ltletrd readdcld
+      crred eqeltrd abstrid rpge0d absidd absmuld oveq1d mullidd 3eqtrd oveq12d
+      absi breqtrd absled le2addd eqbrtrd ralrimiva id imbi12d rspccva dssmrect
+      wral ) AVJVKCDEFGIPVLCVMVNVOVPVOZKLMNOPQRSUUJUUAVQZVRUUBHTVSVOZUUCVTJWAWB
+      UUDUUEVQVOUUFZUAUBUCUWNWCUDUEUFUGUHUIAUBAUBWDWHZWEUBWFWGZAUBWEWIVSVOWHZUW
+      RUWSWJZUMAWEWKWHUWTUXAXBAWEAUUGZWLWEUBUUHWMWNZWOZAVTWEUBAUUIZUXBUXDVTWEWF
+      WGAUUKWPAUWRUWSUXCWQZUULUUMUJUKULUXFUNUOUPUQURUSUWOWCZAUWQUWOWHZVTUWQWHZV
+      TXMWHZVTVRVQZUWPWHZVTVTWBVOWAVQJWFWGZWRZXBZAHTVTJUWOUWQVTUXGUWQWCZAUUNZAJ
+      VEWLZWSZWOABUWQXMOUUOVOUUPZABVMZUWQWHZUYAUXTWHZAUYBWJZUYCUYAOVQZWAVQZSWTW
+      GZUYDUYAVRVQZHTXAVOZWHZUYAWAVQZJWTWGZWJZUYCUYGWJZUYDUYJUYLUYDUYHUWPWHZUYJ
+      UYDUYAXMWHZUYOUYAVTWBVOZWAVQZJWFWGZUYDUYBUYPUYOUYSWRZAUYBXCAUYBUYTXBZUYBA
+      UXHVUAAHTVTJUWOUWQUYAUXGUXPUXQUXRWSWQXDWNZXEUWPUYIUYHHTUUQZXFWMUYDUYKJUYD
+      UYAUYDUYPUYOUYSVUBXGZXHAJWDWHZUYBVEXDUYDUYRUYKJWFUYDUYQUYAWAUYDUYAVUDXIXJ
+      UYDUYPUYOUYSVUBXKXLXNXOUYDAUYPWJUYMUYNXPZUYDAUYPAUYBUURVUDXOVIWMXQWOUUSUU
+      TUTVAAUXIYFVTUWQXRAUXIHVTWFWGZAVTHWTWGZVUGYFAHWDWHZVUHAHVTWIUVAVOWHVUIVUH
+      WJVCHUVBUVCZWQZAVTHUXEAVUIVUHVUJWOZXSWNAUXIWJZVTWDWHZVUGVTTWFWGZVUMVTUWPW
+      HZVUNVUGVUOWRZVUMUXKVTUWPAUXKVTXTUXIAVTUXEYAXDVUMUXJUXLUXMVUMUXIUXNAUXIXC
+      AUXOUXIAUXHUXOUXSWQXDWNXEYBVUMHWKWHZTWKWHZVUPVUQXBAVURUXIAHVULWLZXDAVUSUX
+      IATVDWLZXDHTVTYCYDWNXEYGVTUWQYEYHADYIZUWQWHZYFVVBUWQXRAVVCHVVBWFWGZAVVBHW
+      TWGVVDYFAVVBVTHAVVBVTADADUIYJZYKZUXEAVTDWFWGVVBVTWFWGADUIUVDADVVEUVEWNXNV
+      UKYLAVVBHVVFVULXSWNAVVCWJZVVBWDWHZVVDVVBTWFWGZVVGVVBUWPWHZVVHVVDVVIWRZVVG
+      VVBVRVQZVVBUWPAVVLVVBXTVVCAVVBVVFYAXDVVGVVBXMWHZVVLUWPWHZVVBVTWBVOWAVQJWF
+      WGZVVGVVCVVMVVNVVOWRZAVVCXCAVVCVVPXBZVVCAUXHVVQAHTVTJUWOUWQVVBUXGUXPUXQUX
+      RWSWQXDWNXEYBVVGVURVUSVVJVVKXBAVURVVCVUTXDAVUSVVCVVAXDHTVVBYCYDWNXEYGVVBU
+      WQYEYHVBAVKVMZEPXAVOWHZVJVMZKYIZKXAVOWHZWJZWJZVVRVLVVTVNVOZVPVOZUWQWHZVWF
+      OVQZWAVQZSWTWGZVWDVWGVWFXMWHZVWFVRVQZUWPWHZVWFVTWBVOZWAVQZJWFWGZWRZVWDVWK
+      VWMVWPVWDVVRVWEVWDVVRVWDVVRWDWHZEVVRWTWGZVVRPWTWGZVWDVVSVWRVWSVWTWRZAVVSV
+      WBUVFVWDEWDWHZPWDWHZVVSVXAXBAVXBVWCAEUTYJXDZAVXCVWCAPUHYJXDZEPVVRYMYDWNZX
+      GZYQZVWDVLVVTVLXMWHVWDUVGWPZVWDVVTVWDVVTWDWHZVWAVVTWTWGZVVTKWTWGZVWDVWBVX
+      JVXKVXLWRZAVVSVWBUVHVWDVWAWDWHZKWDWHZVWBVXMXBAVXNVWCAKAKUSYJZYKXDAVXOVWCV
+      XPXDZVWAKVVTYMYDWNZXGZYQZUVIZUVJZVWDVWLVVRUWPVWDVVRVVTVXGVXSUVMVWDVVRUWPW
+      HZVWRHVVRWFWGZVVRTWFWGZWRZVWDVWRVYDVYEVXGVWDHEVVRAVUIVWCVULXDVXDVXGAHEWFW
+      GVWCVFXDVWDVWRVWSVWTVXFXEZUVKVWDVVRPTVXGVXEATWDWHVWCVDXDVWDVWRVWSVWTVXFXK
+      ZAPTWFWGVWCVGXDYNYRVWDVURVUSVYCVYFXBAVURVWCVUTXDAVUSVWCVVAXDHTVVRYCYDYOUV
+      NVWDVWOVWFWAVQZJWFVWDVWNVWFWAVWDVWFVYBXIXJVWDVYIPKVPVOZJVWDVWFVYBXHVWDPKV
+      XEVXQUVLAVUEVWCVEXDZVWDVYIVVRVVTWAVQZVPVOZVYJVWDVYIVVRWAVQZVWEWAVQZVPVOVY
+      MWTVWDVVRVWEVXHVYAUVOVWDVYNVVRVYOVYLVPVWDVVRVXGVWDVTEVVRAVTEWTWGVWCAEUTUV
+      PXDVYGYLUVQVWDVYOVLWAVQZVYLVNVOWEVYLVNVOVYLVWDVLVVTVXIVXTUVRVWDVYPWEVYLVN
+      VYPWEXTVWDUWCWPUVSVWDVYLVWDVYLVWDVVTVXTXHZYQUVTUWAUWBUWDVWDVVRVYLPKVXGVYQ
+      VXEVXQVYHVWDVYLKWTWGVXKVXLWJVWDVXKVXLVWDVXJVXKVXLVXRXEVWDVXJVXKVXLVXRXKXO
+      VWDVVTKVXSVXQUWEYOUWFYLAVYJJWFWGVWCVHXDYNUWGYRAVWGVWQXBZVWCAUXHVYRAHTVTJU
+      WOUWQVWFUXGUXPUXQUXRWSWQXDZYOZVWDVWFUXTWHZVWJVWDVWLUYIWHZVYIJWTWGZWJZWUAV
+      WJWJZVWDWUBWUCVWDVWMWUBVWDVWKVWMVWPVWDVWGVWQVYTVYSWNZXEUWPUYIVWLVUCXFWMVW
+      DVYIJVWDVWFVWDVWKVWMVWPWUFXGZXHVYKVWDVWOVYIJWFVWDVWNVWFWAVWDVWFWUGXIXJVWD
+      VWKVWMVWPWUFXKXLXNXOVWDVUFBXMUWMZVWKWUDWUEXPZAWUHVWCAVUFBXMVIUWHXDWUGVUFW
+      UIBVWFXMUYAVWFXTZUYMWUDUYNWUEWUJUYJWUBUYLWUCWUJUYHVWLUYIWUJUYAVWFVRWUJUWI
+      ZXJYPWUJUYKVYIJWTWUJUYAVWFWAWUKXJYSYTWUJUYCWUAUYGVWJWUJUYAVWFUXTWUKYPWUJU
+      YFVWISWTWUJUYEVWHWAWUJUYAVWFOWUKXJXJYSYTUWJUWKYDXQWQXOUWL $.
+  $}
+
+  ${
+    $d F s $.  $d S s $.  $d f s x z $.
+    $( At a point in the domain of a derivative the original function has a
+       complex value, and the point belongs to the ambient set of
+       differentiation.  Both facts follow from the derivative-domain
+       hypothesis alone.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    dvptcl $p |- ( X e. dom ( S _D F ) -> ( X e. S /\ ( F ` X ) e. CC ) ) $=
+      ( vs vf vx vz cdv co cdm wcel cfv cc wss cpm wa cv csn c0 cvv cpw cop cxp
+      wf ciun wn df-ov ndmfv eqtrid dmeqd dm0 eqtrdi eleq2d mtbiri con4i ccnfld
+      noel ctopn crest cnt cdif cmin cdiv cmpt climc df-dv dmmpossx sseli oveq2
+      syl opeliunxp2 sylib simprd wb cnex a1i simpld elexd elpm2g syl2anc mpbid
+      elpwi dvbss id sseldd ffvelcdmd jca ) CABHIZJZKZCAKCBLMKWJBJZACWJWKMBUDZW
+      KANZWJBMAOIZKZWLWMPZWJAMUAZKZWOWJABUBZDWQDQZRMWTOIZUCUEZKZWRWOPWJWSHJZKZX
+      CXEWJXEUFZWJCSKCUQXFWISCXFWISJSXFWHSXFWHWSHLSABHUGWSHUHUIUJUKULUMUNUOXDXB
+      WSDEWQXAFEQZJZUPURLWTUSIUTLLFQZRZGXHXJVAGQZXGLXIXGLVBIXKXIVBIVCIVDXIVEIUC
+      UEHFGEDVFVGVHVJDWQXAABWNWTAMOVIVKVLZVMWJMTKZATKWOWPVNXMWJVOVPWJAWQWJWRWOX
+      LVQZVRMABTTVSVTWAZVMZWJWIWKCWJWKABWJWRAMNXNAMWBVJWJWLWMXOVQZXPWCWJWDWEZWE
+      WJWKMCBXQXRWFWG $.
+  $}
+
+  ${
+    $d B l w $.  $d D l w $.  $d G l w $.  $d K l w $.  $d Q l w $.
+    $d U l w $.  $d V l w $.  $d Z l w $.  $d l ph w $.
+    logstripbd.u $e |- ( ph -> U e. RR+ ) $.
+    logstripbd.k $e |- ( ph -> K e. RR ) $.
+    logstripbd.q $e |- ( ph -> Q e. RR ) $.
+    logstripbd.v $e |- ( ph -> V e. RR ) $.
+    logstripbd.z $e |- ( ph -> Z e. CC ) $.
+    logstripbd.s $e |- ( ph -> ( Re ` Z ) e. ( Q [,] V ) ) $.
+    logstripbd.reg $e |- ( ( ph /\ l e. ( U [,) +oo ) /\ w e. CC ) -> ( ( ( Re
+      ` w ) e. ( ( Q - ( 1 / ( l ^c K ) ) ) [,] V ) /\ ( abs ` w ) <_ ( exp ` l
+      ) ) -> ( w e. D /\ ( abs ` ( G ` w ) ) <_ ( l ^c B ) ) ) ) $.
+    $( Disk estimates on a narrowing strip give logarithmic growth throughout
+       the fixed central strip.  Choose the logarithm of the sum of the initial
+       disk radius and the modulus of the point.  The exponent in the width and
+       the exponent in the estimate are independent.  Any class membership
+       certified on the disks transfers with the estimate.  (Contributed by Zhi
+       Wang, 4-Dec-2026.) $)
+    logstripbd $p |- ( ph -> ( Z e. D /\ ( abs ` ( G ` Z ) ) <_ ( ( log ` ( (
+      exp ` U ) + ( abs ` Z ) ) ) ^c B ) ) ) $=
+      ( wcel cle cre cfv c1 ce cabs caddc co clog ccxp cdiv cmin cicc wbr wa cr
+      w3a wb elicc2 syl2anc mpbid simp1d cc0 recnd subidd crp 1rp rpred reefcld
+      a1i abscld readdcld 0red rpefcld rpgt0d addridd absge0d leadd2dd eqbrtrrd
+      ltletrd elrpd relogcld reeflogd breqtrrd mpbird rpcxpcld rpdivcld eqbrtrd
+      efle rpge0d syl3anc simp2d xrletr2d simp3d 3jca resubcld addlidd leadd1dd
+      suble jca cv wi cc wral cpnf cico 3expia ralrimiv ralrimiva elicopnf wceq
+      syl id oveq1d oveq2d eleq2d fveq2d breq2d anbi12d imbi12d ralbidv rspccva
+      anbi2d eleq1d breq1d mpd ) AJUAUBZEUCFUDUBZJUEUBZUFUGZUHUBZHUIUGZUJUGZUKU
+      GZIULUGZSZYHYJUDUBZTUMZUNZJDSZJGUBZUEUBZYJCUIUGZTUMZUNZAYOYQAYOYFUOSZYMYF
+      TUMZYFITUMZUPZAUUEUUFUUGAUUEEYFTUMZUUGAYFEIULUGSZUUEUUIUUGUPZQAEUOSZIUOSZ
+      UUJUUKUQNOEIYFURUSUTZVAAYMEYFAYMETUMZEEUKUGZYLTUMZAUUPVBYLTAEAENVCVDAYLAU
+      CYKUCVESAVFVIAYJHAYJAYIAYIAYGYHAFAFLVGZVHZAJPVJZVKZAVBYGYIAVLZUUSUVAAYGAF
+      UURVMZVNAYGVBUFUGYGYITAYGAYGUUSVCVOAVBYHYGUVBUUTUUSAJPVPVQVRZVSVTZWAZAVBF
+      YJUVBUURUVFAFLVNAFYJTUMZYGYPTUMZAYGYIYPTUVDAYIUVEWBZWCAFUOSZYJUOSZUVGUVHU
+      QUURUVFFYJWHUSWDZVSVTMWEWFZWIWGAUULYLUOSUULUUOUUQUQNAYLUVMVGZNEYLEWRWJWDA
+      UUEUUIUUGUUNWKWLAUUEUUIUUGUUNWMWNAYMUOSUUMYOUUHUQAEYLNUVNWOOYMIYFURUSWDAY
+      HYIYPTAVBYHUFUGYHYITAYHAYHUUTVCWPAVBYGYHUVBUUSUUTAYGUVCWIWQVRUVIWCWSABWTZ
+      UAUBZYNSZUVOUEUBZYPTUMZUNZUVODSZUVOGUBZUEUBZUUBTUMZUNZXAZBXBXCZJXBSYRUUDX
+      AZAUVPEUCKWTZHUIUGZUJUGZUKUGZIULUGZSZUVRUWIUDUBZTUMZUNZUWAUWCUWICUIUGZTUM
+      ZUNZXAZBXBXCZKFXDXEUGZXCYJUXCSZUWGAUXBKUXCAUWIUXCSZUNUXABXBAUXEUVOXBSUXAR
+      XFXGXHAUXDUVKUVGUNZAUVKUVGUVFUVLWSAUVJUXDUXFUQUURFYJXIXKWDUXBUWGKYJUXCUWI
+      YJXJZUXAUWFBXBUXGUWQUVTUWTUWEUXGUWNUVQUWPUVSUXGUWMYNUVPUXGUWLYMIULUXGUWKY
+      LEUKUXGUWJYKUCUJUXGUWIYJHUIUXGXLZXMXNXNXMXOUXGUWOYPUVRTUXGUWIYJUDUXHXPXQX
+      RUXGUWSUWDUWAUXGUWRUUBUWCTUXGUWIYJCUIUXHXMXQYBXSXTYAUSPUWFUWHBJXBUVOJXJZU
+      VTYRUWEUUDUXIUVQYOUVSYQUXIUVPYFYNUXIUVOJUAUXIXLZXPYCUXIUVRYHYPTUXIUVOJUEU
+      XJXPYDXRUXIUWAYSUWDUUCUXIUVOJDUXJYCUXIUWCUUAUUBTUXIUWBYTUEUXIUVOJGUXJXPXP
+      YDXRXSYAUSYE $.
+  $}
+
+  ${
+    $d A j t $.  $d A k t $.  $d B t $.  $d C k t $.  $d C s t $.
+    $d F j s t $.  $d G l t w $.  $d G s t $.  $d G w z $.  $d H j s t $.
+    $d H k t $.  $d H l t w $.  $d I j $.  $d K l w $.  $d L l t w $.
+    $d L w z $.  $d M t $.  $d M z $.  $d P t $.  $d P z $.  $d Q k t $.
+    $d Q l t w $.  $d Q s t $.  $d T j t $.  $d T k t $.  $d U l w $.
+    $d V l t w $.  $d V w z $.  $d W b $.  $d W j s t $.  $d X b $.
+    $d X j t $.  $d X k t $.  $d j ph s t $.  $d k ph t $.  $d l ph t w $.
+    $d ph w z $.
+    dsregsm.i $e |- I = { b e. NN | ( W ` b ) <_ X } $.
+    dsregsm.w $e |- ( ph -> W : NN --> RR+ ) $.
+    dsregsm.fi $e |- ( ph -> I e. Fin ) $.
+    dsregsm.f $e |- ( ph -> F : NN --> ( 0 [,) +oo ) ) $.
+    dsregsm.h $e |- ( ph -> H e. RR+ ) $.
+    dsregsm.a $e |- ( ph -> A e. RR+ ) $.
+    dsregsm.x $e |- ( ph -> X e. ( 1 (,) +oo ) ) $.
+    dsregsm.t $e |- ( ph -> T e. RR+ ) $.
+    dsregsm.b $e |- ( ph -> B e. RR+ ) $.
+    dsregsm.bh $e |- ( ph -> B < H ) $.
+    dsregsm.v $e |- ( ph -> V e. RR ) $.
+    dsregsm.pb $e |- ( ph -> P < B ) $.
+    dsregsm.hv $e |- ( ph -> H < V ) $.
+    dsregsm.m $e |- M = ( L ^c K ) $.
+    dsregsm.p $e |- P = ( Q - ( 1 / M ) ) $.
+    dsregsm.q $e |- ( ph -> Q e. RR+ ) $.
+    dsregsm.qh $e |- ( ph -> Q < H ) $.
+    dsregsm.c $e |- ( ph -> C e. CC ) $.
+    dsregsm.k $e |- ( ph -> K e. RR ) $.
+    dsregsm.u $e |- ( ph -> U e. RR+ ) $.
+    dsregsm.l $e |- ( ph -> L e. ( U [,) +oo ) ) $.
+    dsregsm.p0 $e |- ( ph -> P e. ( 0 [,) +oo ) ) $.
+    dsregsm.ht $e |- ( ph -> ( H + T ) < ( exp ` L ) ) $.
+    dsregsm.ser $e |- ( ( ph /\ s e. CC /\ Q < ( Re ` s ) ) -> seq 1 ( + , ( j
+      e. NN |-> ( ( F ` j ) / ( ( W ` j ) ^c s ) ) ) ) ~~> ( ( G ` s ) + ( C /
+      ( s - Q ) ) ) ) $.
+    dsregsm.reg $e |- ( ( ph /\ l e. ( U [,) +oo ) /\ w e. CC ) -> ( ( ( Re ` w
+      ) e. ( ( Q - ( 1 / ( l ^c K ) ) ) [,] V ) /\ ( abs ` w ) <_ ( exp ` l ) )
+      -> ( w e. dom ( CC _D G ) /\ ( abs ` ( G ` w ) ) <_ ( l ^c K ) ) ) ) $.
+    $( A regularized Dirichlet series with expanding disks of continuation
+       gives an explicit smoothed counting estimate.  The main term comes from
+       one simple pole.  The disk scale, truncation height, inversion and left
+       abscissae, and smoothing exponent are free parameters; the logarithmic
+       growth exponent is real.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    dsregsm $p |- ( ph -> ( abs ` ( sum_ j e. I ( ( F ` j ) x. ( 1 - ( ( ( W `
+      j ) / X ) ^c A ) ) ) - ( C x. ( ( X ^c Q ) x. ( A / ( Q x. ( Q + A ) ) )
+      ) ) ) ) <_ ( ( ( A / ( 2 x. _pi ) ) x. ( ( ( ( 2 x. ( ( X ^c H ) x. ( (
+      abs ` ( G ` H ) ) + ( 2 x. ( ( abs ` C ) / ( H - Q ) ) ) ) ) ) / T ) x.
+      _pi ) + ( ( ( ( ( M x. ( X ^c H ) ) + ( M x. ( X ^c H ) ) ) / ( T x. T )
+      ) x. ( H - B ) ) + ( ( ( M x. ( X ^c B ) ) / ( sqrt ` ( B x. ( B + A ) )
+      ) ) x. _pi ) ) ) ) + ( ( abs ` C ) / Q ) ) ) $=
+      ( vk vz vt cv cfv c1 cdiv co ccxp cmin cmul csu caddc cabs c2 cpi cle wbr
+      ce cn cmpt cseq cli cre clt rpred rered breqtrrd wi cc wceq fveq2d breq2d
+      id oveq2d mpteq2dv seqeq3d oveq1d oveq12d breq12d imbi12d wcel 3expia cvv
+      rpcnd crp recnd cc0 mpbid divcld eqid sumsn syl2anc cr wa ci adantr simpr
+      a1i wral mulcld wne syl cicc 3jca wb mpbird eqeltrd simpld simprd anbi12d
+      cpnf csn csqrt ralrimiva rspcdva mpd elexd resubcld posdifd gt0ne0d crred
+      ax-icn addcld subcld ltned eqnetrd neeqtrrd fveq2 necon3i subne0d cdv cdm
+      necomd clog ltled elicc2 cico simplll simplr 3impa logstripbd dvptcl snfi
+      w3a cfn elicopnf 0red rpgt0d ltletrd elrpd rpcxpcld rpge0d elrege0 sylibr
+      jca reefcld ralrimiv eleq2d anbi2d ralbidv eleq1d breq1d eqtrid dssmstrip
+      rspccva anbi1d cioo cxr 1red rexrd elioopnf 0lt1 rpaddcld rpmulcld rpne0d
+      lttrd abscld ) ANJVLZKVMZVNUXGSVMZTVOVPCVQVPVRVPVSVPJVTZGUUAZETGVQVPZCGGC
+      WAVPZVSVPZVOVPZVSVPZVSVPZVIVTZVRVPZWBVMZCWCWDVSVPVOVPZWCTMVQVPZMLVMZWBVMZ
+      WCUXKEWBVMZMGVRVPZVOVPZVIVTZVSVPZWAVPZVSVPZVSVPZHVOVPZWDVSVPZQUYBVSVPZUYO
+      WAVPHHVSVPVOVPMDVRVPVSVPQTDVQVPVSVPDDCWAVPVSVPUUBVMVOVPWDVSVPWAVPZWAVPZVS
+      VPZUXKUYEGVOVPZVIVTZWAVPZWEWFUXJUXQVRVPZWBVMZUYAWCUYBUYDWCUYGVSVPZWAVPZVS
+      VPZVSVPZHVOVPZWDVSVPZUYPWAVPZVSVPZUYSWAVPZWEWFAVJVKCDEUYCFGPWGVMZHJVIKLMN
+      UXKQRSTUBUDUEUFUGUHUIAWAJWHUXHUXIMVQVPZVOVPZWIZVNWJZUYCEUYFVOVPZWAVPZUYCU
+      XKVURVIVTZWAVPWKAGMWLVMZWMWFZVUQVUSWKWFZAGMVVAWMUTAMAMUHWNZWOZWPAGUAVLZWL
+      VMZWMWFZWAJWHUXHUXIVVFVQVPZVOVPZWIZVNWJZVVFLVMZEVVFGVRVPZVOVPZWAVPZWKWFZW
+      QZVVBVVCWQUAWRMVVFMWSZVVHVVBVVQVVCVVSVVGVVAGWMVVSVVFMWLVVSXBZWTXAVVSVVLVU
+      QVVPVUSWKVVSVVKVUPWAVNVVSJWHVVJVUOVVSVVIVUNUXHVOVVSVVFMUXIVQVVTXCXCXDXEVV
+      SVVMUYCVVOVURWAVVSVVFMLVVTWTVVSVVNUYFEVOVVSVVFMGVRVVTXFXCXGXHXIAVVRUAWRAV
+      VFWRXJVVHVVQVGXKUUCZAMUHXMZUUDUUEAVUTVURUYCWAAGXLXJZVURWRXJVUTVURWSAGXNUS
+      UUFZAEUYFVAAUYFAMGVVDAGUSWNZUUGXOZAUYFAGMWMWFZXPUYFWMWFUTAGMVWEVVDUUHXQUU
+      IZXRVURVURVIGXLVURVURWSVIVLZGWSZVURXSYGXTYAXCWPAVKVLZYBXJZYCZWAJWHUXHUXIM
+      YDVWKVSVPZWAVPZVQVPZVOVPZWIZVNWJZVWOLVMZEVWOGVRVPZVOVPZWAVPZVWTUXKVXBVIVT
+      ZWAVPWKVWMGVWOWLVMZWMWFZVWSVXCWKWFZVWMGMVXEWMAVWGVWLUTYEVWMMVWKAMYBXJZVWL
+      VVDYEZAVWLYFZUUJZWPVWMVVRVXFVXGWQUAWRVWOVVFVWOWSZVVHVXFVVQVXGVXLVVGVXEGWM
+      VXLVVFVWOWLVXLXBZWTXAVXLVVLVWSVVPVXCWKVXLVVKVWRWAVNVXLJWHVVJVWQVXLVVIVWPU
+      XHVOVXLVVFVWOUXIVQVXMXCXCXDXEVXLVVMVWTVVOVXBWAVXLVVFVWOLVXMWTVXLVVNVXAEVO
+      VXLVVFVWOGVRVXMXFXCXGXHXIAVVRUAWRYHVWLVWAYEVWMMVWNAMWRXJZVWLVWBYEVWMYDVWK
+      YDWRXJVWMUUKYGVWMVWKVXJXOYIUULZUUDUUEVWMVXDVXBVWTWAVWMVWCVXBWRXJVXDVXBWSA
+      VWCVWLVWDYEVWMEVXAAEWRXJZVWLVAYEVWMVWOGVXOAGWRXJVWLAGUSXMZYEZUUMVWMVWOGVX
+      OVXRVWMVXEGWLVMZYJVWOGYJVWMVXEGVXSVWMVXEMGVXKAMGYJVWLAGMAGMVWEUTUUNUVBYEU
+      UOVWMGAGYBXJZVWLVWEYEZWOUUPVWOGVXEVXSVWOGWLUUQUURYKUUSXRVXBVXBVIGXLVXBVXB
+      WSVWJVXBXSYGXTYAXCWPVWMVWOWRXJZVWTWRXJZVWMVWOWRLUUTVPUVAZXJZVYBVYCYCVWMVY
+      EVWTWBVMIWGVMZVWOWBVMWAVPUVCVMOVQVPWEWFVWMBOVYDGILORVWOUCAIXNXJVWLVCYEAOY
+      BXJVWLVBYEVYAARYBXJZVWLUNYEZVXOVWMVXEMGRYLVPZVXKVWMMVYIXJZVXHGMWEWFZMRWEW
+      FZUVMZVWMVXHVYKVYLVXIAVYKVWLAGMVWEVVDUTUVDZYEAVYLVWLAMRVVDUNUPUVDZYEYMVWM
+      VXTVYGVYJVYMYNZVYAVYHGRMUVEZYAYOYPVWMUCVLZIYTUVFVPZXJZBVLZWRXJZWUAWLVMZGV
+      NVYROVQVPZVOVPZVRVPZRYLVPZXJZWUAWBVMZVYRWGVMZWEWFZYCZWUAVYDXJZWUALVMZWBVM
+      ZWUDWEWFZYCZWQZVWMVYTYCZWUBYCZAVYTWUBUVMWURWUTAVYTWUBAVWLVYTWUBUVGVWMVYTW
+      UBUVHWUSWUBYFYMVHYKUVIUVJYQWRLVWOUVKYKYRUJUXKUVNXJAGUVLYGAVXPVWIUXKXJZVAY
+      EAGXNXJWVAUSYEAVWGWVAUTYEAVXNUYCWRXJZAMVYDXJZVXNWVBYCAWVCUYDVYFMWBVMWAVPU
+      VCVMOVQVPWEWFABOVYDGILORMUCVCVBVWEUNVWBAVVAMVYIVVEAVYJVYMAVXHVYKVYLVVDVYN
+      VYOYMAVXTVYGVYPVWEUNVYQYAYOYPVHUVJYQWRLMUVKYKYRUKULUMAQYBXJZXPQWEWFZYCQXP
+      YTUVFVPXJAWVDWVEAQAQPOVQVPZXNQWVFWSZAUQYGZAPOAPAPYBXJZIPWEWFZAPVYSXJZWVIW
+      VJYCZVDAIYBXJWVKWVLYNAIVCWNZIPUVOYKXQZYQZAXPIPAUVPZWVMWVOAIVCUVQAWVIWVJWV
+      NYRUVRUVSVBUVTYPZWNAQWVQUWAUWDQUWBUWCVEUNAPWVOUWEUOUPVFAVJVLZWRXJZYCZWVRW
+      LVMZFRYLVPZXJZWVRWBVMZVUMWEWFZYCZWVRVYDXJZWVRLVMZWBVMZQWEWFZYCZWQWWAGVNWV
+      FVOVPZVRVPZRYLVPZXJZWWEYCZWWGWWIWVFWEWFZYCZWQZWVTWUCWWNXJZWUIVUMWEWFZYCZW
+      UMWUOWVFWEWFZYCZWQZBWRYHZWVSWWSWVTWURBWRYHZUCVYSYHZWVKWXFAWXHWVSAWXGUCVYS
+      AVYTYCWURBWRAVYTWUBWURVHXKUWFUUCYEAWVKWVSVDYEWXGWXFUCPVYSVYRPWSZWURWXEBWR
+      WXIWULWXBWUQWXDWXIWUHWWTWUKWXAWXIWUGWWNWUCWXIWUFWWMRYLWXIWUEWWLGVRWXIWUDW
+      VFVNVOWXIVYRPOVQWXIXBZXFZXCXCXFUWGWXIWUJVUMWUIWEWXIVYRPWGWXJWTXAYSWXIWUPW
+      XCWUMWXIWUDWVFWUOWEWXKXAUWHXIUWIUWNYAAWVSYFWXEWWSBWVRWRWUAWVRWSZWXBWWPWXD
+      WWRWXLWWTWWOWXAWWEWXLWUCWWAWWNWXLWUAWVRWLWXLXBZWTUWJWXLWUIWWDVUMWEWXLWUAW
+      VRWBWXMWTUWKYSWXLWUMWWGWXCWWQWXLWUAWVRVYDWXMUWJWXLWUOWWIWVFWEWXLWUNWWHWBW
+      XLWUAWVRLWXMWTWTUWKYSXIUWNYAWVTWWFWWPWWKWWRWVTWWCWWOWWEWVTWWBWWNWWAAWWBWW
+      NWSWVSAFWWMRYLAFGVNQVOVPZVRVPWWMURAWXNWWLGVRAQWVFVNVOWVHXCXCUWLXFYEUWGUWO
+      WVTWWJWWQWWGWVTQWVFWWIWEAWVGWVSWVHYEXAUWHXIYOUWMAUXTVUCVUAVULWEAUXSVUBWBA
+      UXRUXQUXJVRAVWCUXQWRXJUXRUXQWSVWDAEUXPVAAUXLUXOAUXLATGATATYBXJZVNTWMWFZAT
+      VNYTUWPVPXJZWXOWXPYCZUJAVNUWQXJWXQWXRYNAVNAUWRZUWSVNTUWTYKXQZYQZAXPVNTWVP
+      WXSWYAXPVNWMWFAUXAYGAWXOWXPWXTYRUXEUVSVWEUVTXMACUXNACUIXMAUXNAGUXMUSAGCUS
+      UIUXBUXCZXMAUXNWYBUXDXRYIYIUXQUXQVIGXLUXQUXQWSVWJUXQXSYGXTYAXCWTAUYRVUKUY
+      TUYSWAAUYQVUJUYAVSAUYNVUIUYPWAAUYMVUHWDVSAUYLVUGHVOAUYKVUFWCVSAUYJVUEUYBV
+      SAUYIVUDUYDWAAUYHUYGWCVSAVWCUYGWRXJUYHUYGWSVWDAUYEUYFAUYEAEVAUXFXOZVWFVWH
+      XRUYGUYGVIGXLUYGUYGWSVWJUYGXSYGXTYAXCXCXCXCXFXFXFXCAVWCUYSWRXJUYTUYSWSVWD
+      AUYEGWYCVXQAGUSUXDXRUYSUYSVIGXLUYSUYSWSVWJUYSXSYGXTYAXGXHXQ $.
+  $}
+
+  ${
+    $d A x $.  $d B x $.  $d C x $.  $d J x $.  $d M x $.  $d ph x $.
+    cxpefdomlim.a $e |- ( ph -> A e. RR+ ) $.
+    cxpefdomlim.b $e |- ( ph -> B e. RR+ ) $.
+    cxpefdomlim.c $e |- ( ph -> C e. RR+ ) $.
+    cxpefdomlim.j $e |- ( ph -> J e. RR ) $.
+    cxpefdomlim.m $e |- ( ph -> M e. RR ) $.
+    cxpefdomlim.f $e |- ( ( ph /\ x e. RR+ ) -> F e. CC ) $.
+    cxpefdomlim.bd $e |- ( ( ph /\ ( x e. RR+ /\ M <_ x ) ) -> ( abs ` F ) <_ (
+      A x. ( ( x ^c J ) x. ( exp ` -u ( B x. ( x ^c C ) ) ) ) ) ) $.
+    $( A complex function eventually bounded in modulus by a real power times a
+       decaying stretched exponential tends to zero at positive infinity.  The
+       polynomial exponent is arbitrary and the decay rate and stretch exponent
+       are any positive reals.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    cxpefdomlim $p |- ( ph -> ( x e. RR+ |-> F ) ~~>r 0 ) $=
+      ( crp co cmul wcel syl cabs cfv c1 caddc cdiv ccxp cneg cv cmin 0cnd cmpt
+      cc0 crli cvv wa simpl recnd abscld 1red readdcld absge0d clt wbr 0lt1 a1i
+      addgegt0d elrpd rpdivcld rpred rpcxpcld renegcld rpmulcld rpcnd elexd wss
+      cc simpr cr remulcld resubcld rpreccld rpssre rlimconst syl2anc ltaddposd
+      leabsd lelttrd rpne0d divcan2d breqtrrd posdifd cxplim rlimmul mul01d cle
+      mpbid breqtrd jca subid1d fveq2d ce rpge0d cxpefdecay lemul2ad negsubdi2d
+      rpefcld wceq oveq2d cxpnegd eqtr3d mulassd eqtr4d xrletr2d eqbrtrd absidd
+      eqtrd rlimsqzlem ) ABPCGUAUBZUCUDQZEUEQZXTUFQZDXTUGZUFQZRQZRQZUCBUHZEXTRQ
+      ZGUIQZUFQZUEQZRQZFULULHMAUJABPYKUKYEULRQULUMABPYEYJYEULUNAYFPSZUOZYEVPYMA
+      YEVPSZAYLUPZAYEACYDIAYAYCAXTXTAXSEAXSAXRUCAGAGLUQZURZAUSZUTZAXRUCYQYRAGYP
+      VAULUCVBVCZAVDVEZVFVGKVHZAXTUUBVIZVJADYBJAXTUUCVKVJVLZVLZVMZTVNYMYJVPYMYJ
+      YMYIYMYFYHAYLVQZYMAYHVRSYOAYGGAEXTAEKVIZUUCVSZLVTZTZVJWAZVMZVNAPVRVOZYNBP
+      YEUKYEUMVCUUNAWBVEUUFBPYEWCWDAYHPSBPYJUKULUMVCAYHUUJAGYGVBVCULYHVBVCAGXSY
+      GVBAGXRXSLYQYSAGLWFAYTXRXSVBVCUUAAUCXRYRYQWEWPWGAXSEAXSYSUQAEKVMAEKWHWIWJ
+      AGYGLUUIWKWPVGYHBWLTWMAYEUUFWNWQYMYKYMYEYJYMAYEPSYOUUETUULVLZVMNAYLHYFWOV
+      CZUOZUOZFULUIQZUAUBZYKYKULUIQZUAUBZWOUURUUTFUAUBZYKWOUURUUSFUAUURFUURYMFV
+      PSUURAYLAUUQUPUURUUQYLAUUQVQYLUUPUPTWRZNTWSWTUURUVCCYFGUFQZDYFEUFQZRQZUGZ
+      XAUBZRQZRQZYKOUURYMUVKYKWOVCUVDYMUVKCYDYFGYGUIQZUFQZRQZRQZYKWOYMUVJUVNCYM
+      UVJYMUVEUVIYMYFGUUGYMAGVRSYOLTZVJYMUVHYMUVGYMUVGYMDUVFYMADPSYOJTZYMYFEUUG
+      YMAEVRSYOUUHTZVJVLVIVKXFVLVIYMUVNYMYDUVMYMAYDPSYOUUDTZYMYFUVLUUGYMAUVLVRS
+      YOAGYGLUUIVTTVJVLVIYMACVRSYOACIVITYMCYMACPSYOITZXBYMDEYFXTGUUGUVQUVRUVPYM
+      AXTPSYOUUBTXCXDYMUVOCYDYJRQZRQYKYMUVNUWACRYMUVMYJYDRYMYFYHUGZUFQUVMYJYMUW
+      BUVLYFUFYMAUWBUVLXGYOAYGGAYGUUIUQYPXETXHYMYFYHYMYFUUGVMYMYFUUGWHYMYHUUKUQ
+      XIXJXHXHYMCYDYJYMCUVTVMYMYDUVSVMUUMXKXLWQTXMXNUURUVBYKUAUBYKUURUVAYKUAUUR
+      YKUURYKUURYMYKPSUVDUUOTZVMWSWTUURYKUURYKUWCVIUURYKUWCXBXOXPWJXQ $.
+  $}
+
+  ${
+    cxpshiftdamp.x $e |- ( ph -> X e. CC ) $.
+    cxpshiftdamp.q $e |- ( ph -> Q e. CC ) $.
+    cxpshiftdamp.c $e |- ( ph -> C e. CC ) $.
+    cxpshiftdamp.m $e |- ( ph -> M e. CC ) $.
+    cxpshiftdamp.n $e |- ( ph -> N e. CC ) $.
+    cxpshiftdamp.l $e |- ( ph -> L e. CC ) $.
+    cxpshiftdamp.xn $e |- ( ph -> X =/= 0 ) $.
+    cxpshiftdamp.mn $e |- ( ph -> M =/= 0 ) $.
+    cxpshiftdamp.lg $e |- ( ph -> ( log ` X ) = ( M x. L ) ) $.
+    $( A shift in the exponent of a complex power and an exponential damping
+       factor combine into a single exponential when the logarithm of the base
+       is factored.  The displacement, damping coefficient and logarithmic
+       factors may all be complex.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    cxpshiftdamp $p |- ( ph -> ( ( X ^c ( Q + ( C / M ) ) ) / ( exp ` ( N x. L
+      ) ) ) = ( ( X ^c Q ) x. ( exp ` ( ( C - N ) x. L ) ) ) ) $=
+      ( co cmul ce cfv cdiv ccxp cmin divcld cxpaddd clog cxpefd oveq2d mulassd
+      caddc eqtr4d divcan1d oveq1d eqtrd fveq2d cxpcld mulcld efne0d divassd cc
+      efcld subdird wcel wceq efsub syl2anc eqcomd 3eqtrd ) AGCBEUAQZUJQUBQZFDR
+      QZSTZUAQGCUBQZBDRQZSTZRQZVLUAQVMVOVLUAQZRQVMBFUCQDRQZSTZRQAVJVPVLUAAVJVMG
+      VIUBQZRQVPAGCVIHNIABEJKOUDZUEAVTVOVMRAVTVIGUFTZRQZSTVOAGVIHNWAUGAWCVNSAWC
+      VIERQZDRQZVNAWCVIEDRQZRQWEAWBWFVIRPUHAVIEDWAKMUIUKAWDBDRABEJKOULUMUNUOUNU
+      HUNUMAVMVOVLAGCHIUPAVNABDJMUQZVAAVKAFDLMUQZVAAVKWHURUSAVQVSVMRAVSVQAVSVNV
+      KUCQZSTZVQAVRWISABFDJLMVBUOAVNUTVCVKUTVCWJVQVDWGWHVNVKVEVFUNVGUHVH $.
+  $}
+
+  ${
+    cxpcontourbd.x $e |- ( ph -> X e. CC ) $.
+    cxpcontourbd.q $e |- ( ph -> Q e. CC ) $.
+    cxpcontourbd.c $e |- ( ph -> C e. CC ) $.
+    cxpcontourbd.m $e |- ( ph -> M e. CC ) $.
+    cxpcontourbd.n $e |- ( ph -> N e. CC ) $.
+    cxpcontourbd.l $e |- ( ph -> L e. RR ) $.
+    cxpcontourbd.b $e |- ( ph -> B e. RR ) $.
+    cxpcontourbd.a $e |- ( ph -> A e. RR+ ) $.
+    cxpcontourbd.xn $e |- ( ph -> X =/= 0 ) $.
+    cxpcontourbd.mn $e |- ( ph -> M =/= 0 ) $.
+    cxpcontourbd.lg $e |- ( ph -> ( log ` X ) = ( M x. L ) ) $.
+    cxpcontourbd.t $e |- ( ph -> T = ( ( exp ` L ) x. A ) ) $.
+    cxpcontourbd.l0 $e |- ( ph -> 0 <_ L ) $.
+    cxpcontourbd.bd $e |- ( ph -> ( Re ` ( C - N ) ) <_ B ) $.
+    $( A common exponential envelope for shifted powers at a scaled truncation
+       height.  The exponent of the height and the displacement may be complex.
+       Only the real part of their difference controls growth.  The same
+       inequality applies at both vertical edges and at every truncation order.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    cxpcontourbd $p |- ( ph -> ( abs ` ( ( X ^c ( Q + ( C / M ) ) ) / ( T ^c N
+      ) ) ) <_ ( ( ( abs ` ( X ^c Q ) ) x. ( exp ` ( L x. B ) ) ) / ( abs ` ( A
+      ^c N ) ) ) ) $=
+      ( cdiv co caddc ccxp cabs cfv cmin cre ce cle oveq1d rpefcld rpred rpge0d
+      cmul mulcxpd clog rpcnd rpne0d cxpefd relogefd oveq2d fveq2d eqtrd 3eqtrd
+      divcld addcld cxpcld recnd mulcld efcld efne0d eqcomd cxpshiftdamp subcld
+      cxpne0d divdiv1d absdivd absmuld cc wcel absef syl mulcomd remul2d abscld
+      wceq recld remulcld reefcld absrpcld absge0d wbr lemul2ad cr efle syl2anc
+      wb mpbid lediv1dd eqbrtrd ) AJEDHUEUFZUGUFZUHUFZFIUHUFZUEUFZUIUJZJEUHUFZU
+      IUJZGDIUKUFZULUJZUSUFZUMUJZUSUFZBIUHUFZUIUJZUEUFZXMGCUSUFZUMUJZUSUFZXTUEU
+      FUNAXKXLXNGUSUFZUMUJZUSUFZXSUEUFZUIUJYGUIUJZXTUEUFYAAXJYHUIAXJXHIGUSUFZUM
+      UJZXSUSUFZUEUFZXHYKUEUFZXSUEUFZYHAXIYLXHUEAXIGUMUJZBUSUFZIUHUFYPIUHUFZXSU
+      SUFYLAFYQIUHUBUOAYPBIAYPAGPUPZUQAYPYSURABRUQABRUROUTAYRYKXSUSAYRIYPVAUJZU
+      SUFZUMUJYKAYPIAYPYSVBAYPYSVCOVDAUUAYJUMAYTGIUSAGPVEVFVGVHUOVIVFAYOYMAXHYK
+      XSAJXGKAEXFLADHMNTVJVKVLAYJAIGOAGPVMZVNZVOABIABRVBZOVLZAYJUUCVPABIUUDABRV
+      COVTZWAVQAYNYGXSUEADEGHIJKLMNOUUBSTUAVRUOVIVGAYGXSAXLYFAJEKLVLZAYEAXNGADI
+      MOVSZUUBVNZVOZVNUUEUUFWBAYIXRXTUEAYIXMYFUIUJZUSUFXRAXLYFUUGUUJWCAUUKXQXMU
+      SAUUKYEULUJZUMUJZXQAYEWDWEUUKUUMWKUUIYEWFWGAUULXPUMAUULGXNUSUFZULUJXPAYEU
+      UNULAXNGUUHUUBWHVGAGXNPUUHWIVHVGVHVFVHUOVIAXRYDXTAXMXQAXLUUGWJZAXPAGXOPAX
+      NUUHWLZWMZWNZWMAXMYCUUOAYBAGCPQWMZWNZWMAXSUUEUUFWOAXQYCXMUURUUTUUOAXLUUGW
+      PAXPYBUNWQZXQYCUNWQZAXOCGUUPQPUCUDWRAXPWSWEYBWSWEUVAUVBXBUUQUUSXPYBWTXAXC
+      WRXDXE $.
+  $}
+
+  ${
+    mellrectmaj.x $e |- ( ph -> X e. ( 0 [,) +oo ) ) $.
+    mellrectmaj.y $e |- ( ph -> Y e. ( 0 [,) +oo ) ) $.
+    mellrectmaj.m $e |- ( ph -> M e. ( 0 [,) +oo ) ) $.
+    mellrectmaj.k $e |- ( ph -> K e. ( 0 [,) +oo ) ) $.
+    mellrectmaj.n $e |- ( ph -> N e. ( 0 [,) +oo ) ) $.
+    mellrectmaj.w $e |- ( ph -> W e. ( 0 [,) +oo ) ) $.
+    mellrectmaj.d $e |- ( ph -> D e. ( 0 [,) +oo ) ) $.
+    mellrectmaj.r $e |- ( ph -> R e. RR+ ) $.
+    mellrectmaj.a $e |- ( ph -> A e. RR+ ) $.
+    mellrectmaj.t $e |- ( ph -> T e. RR+ ) $.
+    mellrectmaj.c $e |- ( ph -> C e. RR ) $.
+    mellrectmaj.v $e |- ( ph -> V e. RR ) $.
+    mellrectmaj.t1 $e |- ( ph -> 1 <_ T ) $.
+    mellrectmaj.ra $e |- ( ph -> R <_ A ) $.
+    mellrectmaj.wv $e |- ( ph -> W <_ V ) $.
+    mellrectmaj.cx $e |- ( ph -> C <_ ( N x. ( M x. X ) ) ) $.
+    mellrectmaj.dx $e |- ( ph -> ( X / T ) <_ D ) $.
+    mellrectmaj.dy $e |- ( ph -> Y <_ D ) $.
+    $( A common majorant for two edge weights in rectangular contour estimates.
+       A bound for X divided by the height controls a second division when the
+       height is at least one.  A lower bound for the other denominator
+       controls the vertical term.  The edge lengths and coefficients are
+       independent and the common envelope can vanish.  (Contributed by Zhi
+       Wang, 4-Dec-2026.) $)
+    mellrectmaj $p |- ( ph -> ( ( ( C / ( T x. T ) ) x. W ) + ( ( ( M x. Y ) /
+      A ) x. K ) ) <_ ( ( ( N x. V ) + ( K / R ) ) x. ( M x. D ) ) ) $=
+      ( cmul co cdiv caddc cle rpmulcld rpred rpne0d redivcld wcel cc0 wbr cpnf
+      cr cico wa elrege0 sylib simpld remulcld simprd lediv1dd lemul1ad mulassd
+      recnd eqcomd oveq1d divassd eqtrd mulcomd oveq2d divdiv1d mulge0d divge0d
+      c1 crp 1rp a1i lediv12ad div1d breqtrd lemul12ad lemul2ad xrletr2d div23d
+      eqbrtrd le2addd adddird breqtrrd ) ACFFULUMZUNUMZKULUMZHMULUMZBUNUMZGULUM
+      ZUOUMIJULUMZHDULUMZULUMZGEUNUMZXHULUMZUOUMXGXJUOUMXHULUMUPAXCXFXIXKAXBKAC
+      XAUDAXAAFFUCUCUQZURZAXAXLUSZUTZAKVEVAZVBKUPVCZAKVBVDVFUMZVAXPXQVGSKVHVIZV
+      JZVKAXEGAXDBAHMAHVEVAZVBHUPVCZAHXRVAYAYBVGPHVHVIZVJZAMVEVAZVBMUPVCZAMXRVA
+      YEYFVGOMVHVIZVJZVKABUBURZABUBUSZUTZAGVEVAZVBGUPVCZAGXRVAYLYMVGQGVHVIZVJZV
+      KAXGXHAIJAIVEVAZVBIUPVCZAIXRVAYPYQVGRIVHVIZVJZUEVKZAHDYDADVEVAZVBDUPVCZAD
+      XRVAUUAUUBVGTDVHVIVJZVKZVKAXJXHAGEYOAEUAURZAEUAUSZUTZUUDVKAXCIHLULUMZULUM
+      ZXAUNUMZKULUMZXIAXBUUJKXOAUUIXAAIUUHYSAHLYDALVEVAZVBLUPVCZALXRVAUULUUMVGN
+      LVHVIZVJZVKVKZXMXNUTXTAXPXQXSVLZACUUIXAUDUUPXLUIVMVNAUUKIHULUMZJDULUMZULU
+      MZXIUPAUUKUURKLFUNUMZFUNUMZULUMZULUMZUUTUPAUUKUURKLXAUNUMZULUMZULUMZUVDAU
+      UKUURUVEKULUMZULUMZUVGAUUKUURUVEULUMZKULUMZUVIAUUKUURLULUMZXAUNUMZKULUMUV
+      KAUUJUVMKULAUUIUVLXAUNAUVLUUIAIHLAIYSVPZAHYDVPZALUUOVPZVOVQVRVRAUVMUVJKUL
+      AUURLXAAUURAIHYSYDVKZVPZUVPAXAXMVPXNVSVRVTAUURUVEKUVRAUVEALXAUUOXMXNUTVPZ
+      AKXTVPZVOVTAUVHUVFUURULAUVEKUVSUVTWAWBVTAUVFUVCUURULAUVEUVBKULAUVBUVEALFF
+      UVPAFAFUCURZVPZUWBAFUCUSZUWCWCVQWBWBVTAUVCUUSUURAKUVBXTAUVAFALFUUOUWAUWCU
+      TZUWAUWCUTZVKAJDUEUUCVKZUVQAIHYSYDAYPYQYRVLAYAYBYCVLZWDAKJUVBDXTUEUWEUUCU
+      UQAUVAFUWDUCALFUUOUCAUULUUMUUNVLWEZWEUHAUVBDWFUNUMDUPAUVADWFFUWDUUCWFWGVA
+      AWHWIUWAUWHUJUFWJADADUUCVPZWKWLWMWNWQAUUTXGDHULUMZULUMZXIAUUTIJUWJULUMZUL
+      UMZUWKAUUTIUUSHULUMZULUMZUWMAUUTIHUUSULUMZULUMUWOAIHUUSUVNUVOAUUSUWFVPZVO
+      AUWPUWNIULAHUUSUVOUWQWAWBVTAUWNUWLIULAJDHAJUEVPZUWIUVOVOWBVTAUWKUWMAIJUWJ
+      UVNUWRAUWJADHUUCYDVKVPVOVQVTAUWJXHXGULADHUWIUVOWAWBVTWLWOAXFGHULUMZDEUNUM
+      ZULUMZXKUPAXFUWSMBUNUMZULUMZUXAUPAXFGHUXBULUMZULUMZUXCAXFGXEULUMUXEAXEGAX
+      EYKVPAGYOVPZWAAXEUXDGULAHMBUVOAMYHVPABYIVPYJVSWBVTAUXCUXEAGHUXBUXFUVOAUXB
+      AMBYHYIYJUTZVPVOVQVTAUXBUWTUWSUXGADEUUCUUEUUFUTAGHYOYDVKZAGHYOYDAYLYMYNVL
+      UWGWDAMDEBYHUUCUAYIAYEYFYGVLUKUGWJWNWQAUXAGXHULUMZEUNUMZXKAUXAUWSDULUMZEU
+      NUMZUXJAUXLUXAAUWSDEAUWSUXHVPUWIAEUUEVPZUUFVSVQAUXKUXIEUNAGHDUXFUVOUWIVOV
+      RVTAGXHEUXFAXHUUDVPZUXMUUFWPVTWLWRAXGXJXHAXGYTVPAXJUUGVPUXNWSWT $.
+  $}
+
+  ${
+    $d A j $.  $d C s $.  $d F j s $.  $d G l w $.  $d G s $.  $d H j s $.
+    $d H l w $.  $d I j $.  $d K l w $.  $d L l w $.  $d Q l w $.  $d Q s $.
+    $d T j $.  $d U l w $.  $d V l w $.  $d W b $.  $d W j s $.  $d X b $.
+    $d X j $.  $d j ph s $.  $d l ph w $.
+    dsregenv.i $e |- I = { b e. NN | ( W ` b ) <_ X } $.
+    dsregenv.w $e |- ( ph -> W : NN --> RR+ ) $.
+    dsregenv.fi $e |- ( ph -> I e. Fin ) $.
+    dsregenv.f $e |- ( ph -> F : NN --> ( 0 [,) +oo ) ) $.
+    dsregenv.h $e |- ( ph -> H e. RR+ ) $.
+    dsregenv.a $e |- ( ph -> A e. RR+ ) $.
+    dsregenv.x $e |- ( ph -> X e. ( 1 (,) +oo ) ) $.
+    dsregenv.t $e |- ( ph -> T e. RR+ ) $.
+    dsregenv.b $e |- ( ph -> B e. RR+ ) $.
+    dsregenv.bh $e |- ( ph -> B < H ) $.
+    dsregenv.v $e |- ( ph -> V e. RR ) $.
+    dsregenv.pb $e |- ( ph -> P < B ) $.
+    dsregenv.hv $e |- ( ph -> H < V ) $.
+    dsregenv.m $e |- M = ( L ^c K ) $.
+    dsregenv.p $e |- P = ( Q - ( 1 / M ) ) $.
+    dsregenv.q $e |- ( ph -> Q e. RR+ ) $.
+    dsregenv.qh $e |- ( ph -> Q < H ) $.
+    dsregenv.c $e |- ( ph -> C e. CC ) $.
+    dsregenv.k $e |- ( ph -> K e. RR ) $.
+    dsregenv.u $e |- ( ph -> U e. RR+ ) $.
+    dsregenv.l $e |- ( ph -> L e. ( U [,) +oo ) ) $.
+    dsregenv.p0 $e |- ( ph -> P e. ( 0 [,) +oo ) ) $.
+    dsregenv.ht $e |- ( ph -> ( H + T ) < ( exp ` L ) ) $.
+    dsregenv.ser $e |- ( ( ph /\ s e. CC /\ Q < ( Re ` s ) ) -> seq 1 ( + , ( j
+      e. NN |-> ( ( F ` j ) / ( ( W ` j ) ^c s ) ) ) ) ~~> ( ( G ` s ) + ( C /
+      ( s - Q ) ) ) ) $.
+    dsregenv.reg $e |- ( ( ph /\ l e. ( U [,) +oo ) /\ w e. CC ) -> ( ( ( Re `
+      w ) e. ( ( Q - ( 1 / ( l ^c K ) ) ) [,] V ) /\ ( abs ` w ) <_ ( exp ` l )
+      ) -> ( w e. dom ( CC _D G ) /\ ( abs ` ( G ` w ) ) <_ ( l ^c K ) ) ) ) $.
+    dsregenv.r $e |- ( ph -> R e. RR+ ) $.
+    dsregenv.j $e |- ( ph -> J e. RR+ ) $.
+    dsregenv.d $e |- ( ph -> D e. RR+ ) $.
+    dsregenv.rb $e |- ( ph -> R <_ ( sqrt ` ( B x. ( B + A ) ) ) ) $.
+    dsregenv.sep $e |- ( ph -> ( J / M ) <_ ( H - Q ) ) $.
+    dsregenv.t1 $e |- ( ph -> 1 <_ T ) $.
+    dsregenv.right $e |- ( ph -> ( ( X ^c H ) / T ) <_ D ) $.
+    dsregenv.left $e |- ( ph -> ( X ^c B ) <_ D ) $.
+    $( A common envelope for both edge weights of a truncated Mellin contour
+       bounds the error in a smoothed count.  The coefficient depends only on
+       the residue, the smoothing exponent, the upper strip edge, the geometric
+       mean distance of the left edge from the kernel poles and the scaled
+       separation from the pole.  The height and cutoff occur only in the edge
+       weight hypotheses.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    dsregenv $p |- ( ph -> ( abs ` ( sum_ j e. I ( ( F ` j ) x. ( 1 - ( ( ( W `
+      j ) / X ) ^c A ) ) ) - ( C x. ( ( X ^c Q ) x. ( A / ( Q x. ( Q + A ) ) )
+      ) ) ) ) <_ ( ( ( A / ( 2 x. _pi ) ) x. ( ( ( ( 2 x. _pi ) x. ( 1 + ( 2 x.
+      ( ( abs ` C ) / J ) ) ) ) + ( ( 2 x. V ) + ( _pi / R ) ) ) x. ( M x. D )
+      ) ) + ( ( abs ` C ) / Q ) ) ) $=
+      ( cv cfv c1 cdiv co ccxp cmin cmul caddc cabs cpi rpred crp wcel remulcld
+      c2 a1i rpmulcld rpne0d redivcld cr clt wbr cpnf wa wb mpbid simpld simprd
+      syl cc0 lttrd elrpd rpcxpcld cc cle cre cicc ce wceq oveq2d ltled syl2anc
+      rpge0d readdcld rpgt0d eqbrtrd wi wral oveq1d anbi12d rpcnd divge0d recnd
+      fveq2d divcld mulcld addcld eqtrd eqcomd sselid csu dsregsm 2rp pirp cioo
+      csqrt cxr 1red rexrd elioopnf 0red 0lt1 cdv cdm rered w3a eqtrid elicopnf
+      cico eqbrtrrd eqeltrrd elicc2 mpbird eqeltrd absidd reefcld ltaddposd jca
+      3expia ralrimiv ralrimiva id eleq2d breq2d anbi2d imbi12d ralbidv rspccva
+      3jca eleq1d breq1d mpd dvptcl resubcld posdifd ltletrd rpaddcld rpsqrtcld
+      abscld 1rp divassd mul32d mulge0d absge0d addge0d breqtrrd rpdivcld leidd
+      div23d lediv12ad divdiv2d div12d breqtrd lemul2ad le2addd mulridd oveq12d
+      mul12d adddid lemul12ad mulassd ioorp ioossico eqsstrri ltsubposd 2timesd
+      mellrectmaj adddird leadd1dd xrletr2d ) APLVTZMWAWBUYAUBWAUCWCWDCWEWDWFWD
+      WGWDLUUAEUCHWEWDCHHCWHWDWGWDWCWDWGWDWGWDWFWDWIWACWOWJWGWDZWCWDZWOUCOWEWDZ
+      ONWAZWIWAZWOEWIWAZOHWFWDZWCWDZWGWDZWHWDZWGWDZWGWDZJWCWDZWJWGWDZTUYDWGWDZU
+      YPWHWDZJJWGWDZWCWDZODWFWDZWGWDZTUCDWEWDZWGWDZDDCWHWDZWGWDZUUFWAZWCWDZWJWG
+      WDZWHWDZWHWDZWGWDZUYGHWCWDZWHWDUYCUYBWBWOUYGQWCWDZWGWDZWHWDZWGWDZWOUAWGWD
+      ZWJIWCWDZWHWDZWHWDZTFWGWDZWGWDZWGWDZVULWHWDABCDEGHJKLMNOPRSTUAUBUCUDUEUFU
+      GUHUIUJUKULUMUNUOUPUQURUSUTVAVBVCVDVEVFVGVHVIVJVKUUBAVUKVVCVULAUYCVUJACUY
+      BACULWKZAWOWJAWOWOWLWMAUUCWPZWKZAWJWJWLWMAUUDWPZWKZWNZAUYBAWOWJVVEVVGWQZW
+      RWSZAUYOVUIAUYNWJAUYMJAWOUYLVVFAUYDUYKAUYDAUCOAUCAUCWTWMZWBUCXAXBZAUCWBXC
+      UUEWDWMZVVLVVMXDZUMAWBUUGWMVVNVVOXEAWBAUUHZUUIWBUCUUJXIXFZXGZAXJWBUCAUUKZ
+      VVPVVRXJWBXAXBAUULWPAVVLVVMVVQXHXKXLZAOUKWKZXMZWKZAUYFUYJAUYEAOXNWMZUYEXN
+      WMZAOXNNUUMWDUUNZWMZVWDVWEXDAVWGUYFSRWEWDZXOXBZAOXPWAZHWBVWHWCWDZWFWDZUAX
+      QWDZWMZOWIWAZSXRWAZXOXBZXDZVWGVWIXDZAVWNVWQAVWJOVWMAOVWAUUOAOVWMWMZOWTWMZ
+      VWLOXOXBZOUAXOXBZUUPZAVXAVXBVXCVWAAGVWLOXOAGHWBTWCWDZWFWDVWLVAAVXEVWKHWFA
+      TVWHWBWCTVWHXSAUTWPZXTXTUUQZAGOAGWTWMZXJGXOXBZAGXJXCUUSWDZWMZVXHVXIXDZVHA
+      XJWTWMVXKVXLXEVVSXJGUURXIXFXGZVWAAGDOVXMADUOWKZVWAURUPXKYAUUTAOUAVWAUQUSY
+      AUVSAVWLWTWMUAWTWMVWTVXDXEAGVWLWTVXGVXMUVAUQVWLUAOUVBYBUVCUVDAVWOOVWPXOAO
+      VWAAOUKYCUVEAOVWPVWAASASWTWMZKSXOXBZASKXCUUSWDZWMZVXOVXPXDZVGAKWTWMVXRVXS
+      XEAKVFWKZKSUURXIXFZXGZUVFZAOOJWHWDZVWPVWAAOJVWAAJUNWKZYDVYCAXJJXAXBOVYDXA
+      XBAJUNYEAJOVYEVWAUVGXFVIXKYAYFUVHABVTZXPWAZVWMWMZVYFWIWAZVWPXOXBZXDZVYFVW
+      FWMZVYFNWAZWIWAZVWHXOXBZXDZYGZBXNYHZVWDVWRVWSYGZAVYGHWBUFVTZRWEWDZWCWDZWF
+      WDZUAXQWDZWMZVYIVYTXRWAZXOXBZXDZVYLVYNWUAXOXBZXDZYGZBXNYHZUFVXQYHVXRVYRAW
+      ULUFVXQAVYTVXQWMZXDWUKBXNAWUMVYFXNWMWUKVKUVIUVJUVKVGWULVYRUFSVXQVYTSXSZWU
+      KVYQBXNWUNWUHVYKWUJVYPWUNWUEVYHWUGVYJWUNWUDVWMVYGWUNWUCVWLUAXQWUNWUBVWKHW
+      FWUNWUAVWHWBWCWUNVYTSRWEWUNUVLZYIZXTXTYIUVMWUNWUFVWPVYIXOWUNVYTSXRWUOYNUV
+      NYJWUNWUIVYOVYLWUNWUAVWHVYNXOWUPUVNUVOUVPUVQUVRYBAOUKYKVYQVYSBOXNVYFOXSZV
+      YKVWRVYPVWSWUQVYHVWNVYJVWQWUQVYGVWJVWMWUQVYFOXPWUQUVLZYNUVTWUQVYIVWOVWPXO
+      WUQVYFOWIWURYNUWAYJWUQVYLVWGVYOVWIWUQVYFOVWFWURUVTWUQVYNUYFVWHXOWUQVYMUYE
+      WIWUQVYFONWURYNYNUWAYJUVPUVRYBUWBZXGXNNOUWCXIXHZUWIZAWOUYIVVFAUYGUYHAEVDU
+      WIZAOHVWAAHVBWKZUWDZAUYHAUYHWVDAHOXAXBXJUYHXAXBVCAHOWVCVWAUWEXFXLZWRZWSZW
+      NZYDZWNWNVYEAJUNWRZWSVVHWNZAVUAVUHAUYSUYTAUYQUYRAUYPUYPATUYDATATVWHWLVXFA
+      SRASVYBAXJKSVVSVXTVYBAKVFYEAVXOVXPVYAXHUWFXLVEXMUVDZWKZVWCWNZWVNYDZAJJVYE
+      VYEWNAUYRAJJUNUNWQWRWSAODVWAVXNUWDZWNAVUGWJAVUCVUFATVUBWVMAVUBAUCDVVTVXNX
+      MZWKWNAVUFAVUEADVUDUOADCUOULUWGWQUWHZWKAVUFWVRWRWSVVHWNYDZYDZWNAUYCVVBVVK
+      AVUTVVAAVUPVUSAUYBVUOVVIAWBVUNAWBWBWLWMAUWJWPZWKAWOVUMVVFAUYGQWVBAQVMWKAQ
+      VMWRZWSZWNYDZWNZAVUQVURAWOUAVVFUQWNAWJIVVHAIVLWKAIVLWRZWSYDZYDATFWVMAFVNW
+      KZWNZWNZWNAUYGHWVBWVCAHVBWRWSAVUJVVBUYCWVTWWJVVKACUYBVVDVVJACULYCYLAVUJVU
+      PVVAWGWDZVUSVVAWGWDZWHWDVVBXOAUYOVUIWWKWWLWVKWVSAVUPVVAWWEWWIWNAVUSVVAWWG
+      WWIWNAUYOUYBFTVUOWGWDZWGWDZWGWDZWWKXOAUYOUYBUYDJWCWDZUYKWGWDZWGWDZWWOXOAU
+      YOUYBUYLJWCWDZWGWDZWWRAUYOWOWWSWGWDZWJWGWDWWTAUYNWXAWJWGAWOUYLJAWOVVEYKZA
+      UYDUYKAUYDVWBYKZAUYFUYJAUYFWVAYMAWOUYIWXBAUYGUYHAUYGWVBYMZAUYHWVEYKWVFYOY
+      PYQZYPZAJUNYKZWVJUWKYIAWOWWSWJWXBAUYLJWXFWXGWVJYOAWJVVGYKZUWLYRAWWSWWQUYB
+      WGAUYDUYKJWXCWXEWXGWVJUWSXTYRAWWQWWNUYBAWWPUYKAUYDJVWCVYEWVJWSZWVIWNAFWWM
+      WWHATVUOWVMWWDWNZWNVVIAWOWJVVFVVHAWOVVEYCZAWJVVGYCUWMAWWPFUYKWWMWXIWWHWVI
+      WXJAUYDJVWCUNAUYDVWBYCYLAUYFUYJWVAWVHAUYEWUTUWNAWOUYIVVFWVGWXKAUYGUYHWVBW
+      VEAEVDUWNZYLUWMUWOVRAUYKTWOTVUMWGWDZWGWDZWHWDZWWMXOAUYFUYJTWXNWVAWVHWVMAW
+      OWXMVVFATVUMWVMWWCWNZWNAUYFVWHTXOAVWGVWIWUSXHVXFUWPAUYIWXMWOWVGWXPVVFWXKA
+      UYIUYGQTWCWDZWCWDZWXMXOAUYGUYGWXQUYHWVBWVBAQTVMWVLUWQWVDWXLAUYGWVBUWRVPUW
+      TAWXRUYGTWGWDQWCWDZWXMAUYGQTWXDAQVMYKZATWVLYKZWWBATWVLWRUXAAWXSUYGTQWCWDW
+      GWDWXMAUYGTQWXDWYAWXTWWBUWKAUYGTQWXDWYAWXTWWBUXBYRYRUXCUXDUXEAWXOTWBWGWDZ
+      TVUNWGWDZWHWDZWWMATWYBWXNWYCWHAWYBTATWYAUXFYSAWOTVUMWXBWYAAUYGQWXDWXTWWBY
+      OZUXHUXGAWWMWYDATWBVUNWYAAWBWWAYKZAWOVUMWXBWYEYPZUXIYSYRUXCUXJUXDYFAWWOTV
+      UPFWGWDZWGWDZWWKAWWOTUYBFWGWDZVUOWGWDZWGWDZWYIAWWOWYJWWMWGWDZWYLAWYMWWOAU
+      YBFWWMAWOWJWXBWXHYPZAFVNYKZATVUOWYAAWBVUNWYFWYGYQZYPUXKYSAWYJTVUOAUYBFWYN
+      WYOYPWYAWYPUXHYRAWYKWYHTWGAUYBFVUOWYNWYOWYPUWLXTYRATVUPFWYAAUYBVUOWYNWYPY
+      PZWYOUXHYRUXCAVUFUYQFIJWJTWOUAUYTUYDVUBAWLVXJUYDWLXJXCUUEWDVXJUXLXJXCUXMU
+      XNZVWBYTAWLVXJVUBWYRWVQYTAWLVXJTWYRWVLYTAWLVXJWJWYRVVGYTAWLVXJWOWYRVVEYTA
+      WLVXJUYTWYRAUYTWVPADOXAXBXJUYTXAXBUPADOVXNVWAUWEXFXLYTAWLVXJFWYRVNYTVLWVR
+      UNWVOUQVQVOAUYTUAWVPUQAUYTOUAWVPVWAUQAXJDXAXBUYTOXAXBADUOYEADOVXNVWAUXOXF
+      USXKYAAUYQWOUYPWGWDZWYSXOAWYSUYQAUYPATUYDWYAWXCYPUXPYSAWYSAWOUYPVVFWVNWNU
+      WRYFVRVSUXQUXEAVUPVUSVVAWYQAVUQVURAWOUAWXBAUAUQYMYPAWJIWXHAIVLYKWWFYOYQAT
+      FWYAWYOYPUXRUWPUXDUXSUXT $.
+  $}
+
+  ${
+    $d A j $.  $d C s $.  $d F j s $.  $d G l w $.  $d G s $.  $d I j $.
+    $d J j s $.  $d J l w $.  $d K l w $.  $d L j $.  $d L l w $.  $d M j s $.
+    $d M l w $.  $d N j $.  $d Q j s $.  $d Q l w $.  $d U l w $.  $d V l w $.
+    $d W b $.  $d W j s $.  $d X b $.  $d X j $.  $d j ph s $.  $d l ph w $.
+    dsregdamp.i $e |- I = { b e. NN | ( W ` b ) <_ X } $.
+    dsregdamp.w $e |- ( ph -> W : NN --> RR+ ) $.
+    dsregdamp.fi $e |- ( ph -> I e. Fin ) $.
+    dsregdamp.f $e |- ( ph -> F : NN --> ( 0 [,) +oo ) ) $.
+    dsregdamp.a $e |- ( ph -> A e. RR+ ) $.
+    dsregdamp.x $e |- ( ph -> X e. ( 1 (,) +oo ) ) $.
+    dsregdamp.v $e |- ( ph -> V e. RR ) $.
+    dsregdamp.m $e |- M = ( L ^c K ) $.
+    dsregdamp.q $e |- ( ph -> Q e. RR+ ) $.
+    dsregdamp.c $e |- ( ph -> C e. CC ) $.
+    dsregdamp.k $e |- ( ph -> K e. RR ) $.
+    dsregdamp.u $e |- ( ph -> U e. RR+ ) $.
+    dsregdamp.l $e |- ( ph -> L e. ( U [,) +oo ) ) $.
+    dsregdamp.ser $e |- ( ( ph /\ s e. CC /\ Q < ( Re ` s ) ) -> seq 1 ( + , (
+      j e. NN |-> ( ( F ` j ) / ( ( W ` j ) ^c s ) ) ) ) ~~> ( ( G ` s ) + ( C
+      / ( s - Q ) ) ) ) $.
+    dsregdamp.reg $e |- ( ( ph /\ l e. ( U [,) +oo ) /\ w e. CC ) -> ( ( ( Re `
+      w ) e. ( ( Q - ( 1 / ( l ^c K ) ) ) [,] V ) /\ ( abs ` w ) <_ ( exp ` l )
+      ) -> ( w e. dom ( CC _D G ) /\ ( abs ` ( G ` w ) ) <_ ( l ^c K ) ) ) ) $.
+    dsregdamp.r $e |- ( ph -> R e. RR+ ) $.
+    dsregdamp.j $e |- ( ph -> J e. RR+ ) $.
+    dsregdamp.j1 $e |- ( ph -> J < 1 ) $.
+    dsregdamp.n $e |- ( ph -> N e. RR+ ) $.
+    dsregdamp.lg $e |- ( ph -> ( log ` X ) = ( M x. L ) ) $.
+    dsregdamp.lo $e |- ( ph -> R <_ ( Q - ( 1 / M ) ) ) $.
+    dsregdamp.hi $e |- ( ph -> ( Q + ( 1 / M ) ) <_ V ) $.
+    dsregdamp.t1 $e |- ( ph -> 1 <_ ( ( exp ` L ) x. N ) ) $.
+    dsregdamp.ht $e |- ( ph -> ( V + ( ( exp ` L ) x. N ) ) < ( exp ` L ) ) $.
+    $( Choose the two contour abscissae one continuation width apart and the
+       height as a fraction of the disk radius.  Both Mellin edge weights then
+       give the same exponential saving.  The pole may be placed anywhere
+       strictly between the edges.  The coefficient of the error is independent
+       of the disk scale and the cutoff.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    dsregdamp $p |- ( ph -> ( abs ` ( sum_ j e. I ( ( F ` j ) x. ( 1 - ( ( ( W
+      ` j ) / X ) ^c A ) ) ) - ( C x. ( ( X ^c Q ) x. ( A / ( Q x. ( Q + A ) )
+      ) ) ) ) ) <_ ( ( ( A / ( 2 x. _pi ) ) x. ( ( ( ( 2 x. _pi ) x. ( 1 + ( 2
+      x. ( ( abs ` C ) / J ) ) ) ) + ( ( 2 x. V ) + ( _pi / R ) ) ) x. ( M x. (
+      ( ( X ^c Q ) x. ( exp ` ( L x. ( J - 1 ) ) ) ) / N ) ) ) ) + ( ( abs ` C
+      ) / Q ) ) ) $=
+      ( c1 cmin co cdiv caddc ccxp cmul cfv crp wceq a1i wcel cle wbr cpnf cico
+      ce cr wa wb rpred elicopnf syl mpbid simpld cc0 0red rpgt0d ltletrd elrpd
+      rpcxpcld eqeltrd rpdivcld rpaddcld rpefcld rpmulcld 1rp resubcld redivcld
+      simprd rpne0d readdcld ltaddposd oveq2d divcld breqtrrd xrltle2d xrletr2d
+      rpcnd subcld ltadd1dd eqbrtrd rpge0d remulcld lttrd csqrt fveq2d eqbrtrrd
+      clt mulge0d leidd cabs cre rered cxpcontourbd mulcld cxp1d divge0d absidd
+      eqtrd oveq12d 3brtr3d cxp0d div1d divsubdird addsub12d ltsubposd ltadd2dd
+      addcomd 3eqtrd ltdiv1d eqid jca elrege0 sylibr cioo cxr rexrd elioopnf c2
+      0lt1 cexp sqvald sqrtsqd eqtr3d addge0d sqrtled pncan2d eqidd oveq1d 0cnd
+      lemul2ad subid1d ltaddpos2d mulridd ltmul2d mpbird lediv12ad dsregenv ) A
+      BCELVGVHVIZOVJVIZVKVIZDSEVLVIZNUVPVMVIZWCVNZVMVIZPVJVIZEVGOVJVIZVHVIZEFNW
+      CVNZPVMVIZGHIJELOVJVIZVKVIZKLMNOQRSTUAUBUCUDUEUFAEUWHUKALOUSAONMVLVIZVOOU
+      WJVPAUJVQANMANANWDVRZGNVSVTZANGWAWBVIVRZUWKUWLWEZUOAGWDVRUWMUWNWFAGUNWGZG
+      NWHWIWJZWKZAWLGNAWMZUWOUWQAGUNWNAUWKUWLUWPXFWOWPZUMWQWRZWSZWTZUGUHAUWFPAN
+      UWQXAZVAXBZAUVRAEUVQAEUKWGZAUVPOALVGALUSWGZAVGVGVOVRAXCVQZWGZXDZAOUWTWGZA
+      OUWTXGZXEXHZAWLFUVRUWRAFURWGUXLAFURWNAFUWEUVRVCAUWEUVRAUWEUWEUWHVKVIZUVRY
+      EAWLUWHYEVTZUWEUXMYEVTAUWHUXAWNZAUWHUWEAUWHUXAWGZAEUWDUXEAVGOUXHUXJUXKXEZ
+      XDZXIWJAUVREUWHUWDVHVIZVKVIUWHUWEVKVIUXMAUVQUXSEVKALVGOALUSXOZAVGUXGXOZAO
+      UWTXOZUXKUUAXJAEUWHUWDAEUKXOZALOUXTUYBUXKXKZAVGOUYAUYBUXKXKZUUBAUWHUWEUYD
+      AEUWDUYCUYEXPUUEUUFZXLZXMXNZWOWPZAUVRUXMUWIYEUYFAUWEEUWHUXRUXEUXPAWLUWDYE
+      VTUWEEYEVTAUWDAVGOUXGUWTWSWNAUWDEUXQUXEUUCWJXQXRUIUYGAUWIEUWDVKVIQAEUWHUX
+      EUXPXHZAEUWDUXEUXQXHUIAUWHUWDEUXPUXQUXEALVGYEVTUWHUWDYEVTUTALVGOUXFUXHUWT
+      UUGWJUUDVDWOZUJUWEUUHUKAUXNEUWIYEVTUXOAUWHEUXPUXEXIWJULUMUNUOAUWEWDVRZWLU
+      WEVSVTZWEUWEWLWAWBVIVRAUYLUYMUXRAWLFUWEAFURXSVCXNUUIUWEUUJUUKAUWIUWGVKVIZ
+      QUWGVKVIUWFAUWIUWGUYJAUWFPAUWFUXCWGZAPVAWGZXTZXHZAQUWGUIUYQXHUYOAUWIQUWGU
+      YJUIUYQUYKXQVFYAZUPUQURUSAUWBPAUVSUWAASEASASWDVRZVGSYEVTZASVGWAUULVIVRZUY
+      TVUAWEZUHAVGUUMVRVUBVUCWFAVGUXHUUNVGSUUOWIWJZWKZAWLVGSUWRUXHVUEWLVGYEVTAU
+      UQVQAUYTVUAVUDXFYAWPZUXEWQZAUVTANUVPUWQUXIXTXAZXBVAWSAFUVRUVRUVRCVKVIZVMV
+      IZYBVNZUYHAUVRUVRVMVIZYBVNZUVRVUKVSAUVRUUPUURVIZYBVNVUMUVRAVUNVULYBAUVRAU
+      VRUYIXOUUSYCAUVRUXLAUVRUYIXSZUUTUVAAVULVUJVSVTVUMVUKVSVTAUVRVUIUVRUXLAUVR
+      CUXLACUGWGZXHZUXLVUOAUVRVUIAWLCYEVTUVRVUIYEVTACUGWNACUVRVUPUXLXIWJXMUVHAV
+      ULVUJAUVRUVRUXLUXLXTAUVRUVRUXLUXLVUOVUOYFAUVRVUIUXLVUQXTAUVRVUIUXLVUQVUOA
+      UVRCUXLVUPVUOACUGXSUVBYFUVCWJYDXNAUWHUWHUWIEVHVIVSAUWHUXPYGAEUWHUYCUYDUVD
+      XLVEASUWIVLVIZUWGVGVLVIZVJVIZYHVNZUVSYHVNZUWAVMVIZPVGVLVIZYHVNZVJVIVURUWG
+      VJVIZUWCVSAPUVPLEUWGNOVGSASVUFXOZUYCUXTUYBUYAUWQUXIVAASVUFXGZUXKVBAUWGUVE
+      ZANUWSXSZAUVPYIVNUVPUVPVSAUVPUXIYJAUVPUXIYGZXRYKAVVAVVFYHVNVVFAVUTVVFYHAV
+      USUWGVURVJAUWGAUWFPAUWFUXCXOZAPVAXOZYLZYMXJYCAVVFAVURUWGAVURASUWIVUFUYJWQ
+      ZWGZUYQAUWGUXDXGXEAVURUWGVVPUXDAVURVVOXSYNYOYPAVVCUWBVVEPVJAVVBUVSUWAVMAU
+      VSAUVSVUGWGZAUVSVUGXSZYOUVFZAVVEPYHVNPAVVDPYHAPVVMYMYCAPUYPAPVAXSYOYPYQYR
+      ASUVRVLVIZUWBUWCAVVTVGVJVIZUWBVGVJVIZVVTUWBVSAVVTUWGWLVLVIZVJVIZYHVNZVVCP
+      WLVLVIZYHVNZVJVIVWAVWBVSAPUVPUVPEUWGNOWLSVVGUYCALVGUXTUYAXPZUYBAUVGUWQUXI
+      VAVVHUXKVBVVIVVJAUVPWLVHVIZYIVNZUVPUVPVSAVWJVWIUVPAVWIAUVPWLUXIUWRXDYJAUV
+      PVWHUVIYPVVKXRYKAVWEVWAYHVNVWAAVWDVWAYHAVWCVGVVTVJAUWGVVNYSXJYCAVWAAVVTVG
+      AVVTASUVRVUFUXLWQZWGZUXHAVGUXGXGXEAVVTVGVWLUXGAVVTVWKXSYNYOYPAVVCUWBVWGVG
+      VJVVSAVWGVGYHVNVGAVWFVGYHAPVVMYSYCAVGUXHAVGUXGXSYOYPYQYRAVVTAVVTVWKXOYTAU
+      WBAUVSUWAAUVSVUGXOAUWAVUHXOYLYTZYRAVWBUWBUWCVSVWMAUWBUWBPVGAUVSUWAVVQAUWA
+      VUHWGZXTZVWOVAUXHAUVSUWAVVQVWNVVRAUWAVUHXSYFAUWBVWOYGAPVGAPVGYEVTUWGUWFVG
+      VMVIZYEVTAUWGUWFVWPYEAUWGUYNUWFUYQUYRUYOAWLUWIYEVTUWGUYNYEVTAUWIUXBWNAUWI
+      UWGUYJUYQUVJWJUYSYAAUWFVVLUVKXLAPVGUWFUYPUXHUXCUVLUVMXMUVNYDXNUVO $.
+  $}
+
+  ${
+    $d A t x $.  $d B t x $.  $d C t x $.  $d D t x $.  $d E t x $.
+    $d J t x $.  $d ph x $.
+    cxpefpowray.a $e |- ( ph -> A e. RR ) $.
+    cxpefpowray.d $e |- ( ph -> D e. RR ) $.
+    cxpefpowray.j $e |- ( ph -> J e. RR ) $.
+    cxpefpowray.b $e |- ( ph -> B e. RR+ ) $.
+    cxpefpowray.c $e |- ( ph -> C e. RR+ ) $.
+    cxpefpowray.e $e |- ( ph -> E e. RR+ ) $.
+    $( Every stretched exponential with positive decay rate eventually beats
+       any prescribed power, with any prescribed positive leading constant.
+       The prefactor may contain an arbitrary real power and an arbitrary
+       signed coefficient.  The cutoff is uniform on a full closed ray.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    cxpefpowray $p |- ( ph -> E. t e. RR+ A. x e. ( t [,) +oo ) ( A x. ( ( x ^c
+      J ) x. ( exp ` -u ( B x. ( x ^c C ) ) ) ) ) <_ ( E x. ( x ^c D ) ) ) $=
+      ( co cmul wbr wcel adantr cv ccxp cneg ce cfv cle cpnf cico wral c1 caddc
+      cabs cdiv cmin crp wceq id oveq1d raleqdv recnd abscld 1rp rpred readdcld
+      a1i cc0 0red absge0d rpgt0d ltaddposd mpbid lelttrd elrpd rpdivcld subcld
+      rpne0d redivcld rpcxpcld renegcld rpmulcld remulcld resubcld leabsd rpcnd
+      clt divcan2d breqtrrd ltsubadd2d ltsubaddd mpbird wa cr simpr wb elicopnf
+      posdifd simpld simprd ltletrd rpefcld rpge0d xrltle2d lemul1ad cc mulassd
+      syl eqtr3d cxpefdecay lemul2ad cxpabsorbcoef eqbrtrrd ralrimiva rspcedvdw
+      xrletr2d ) ADBUAZIUBPZEXOFUBPZQPZUCZUDUEZQPZQPZHXOGUBPZQPZUFRZBCUAZUGUHPZ
+      UIYEBDULUEZUJUKPZHUMPZIGUNPZULUEZUJUKPZFUMPZYNUBPZEYNUCZUBPZQPZQPZUJGIFYN
+      QPZUNPZUNPZUMPZUBPZUGUHPZUICUUDUOYFUUDUPZYEBYGUUEUUFYFUUDUGUHUUFUQURUSAYS
+      UUCAYJYRAYIHAYIAYHUJADADJUTZVAZAUJUJUOSAVBVEZVCZVDZAVFYHYIAVGZUUHUUKADUUG
+      VHAVFUJWERZYHYIWERAUJUUIVIZAUJYHUUJUUHVJVKZVLVMZOVNZAYOYQAYNYNAYMFAYMAYLU
+      JAYKAIGAILUTAGKUTVOZVAZUUJVDZAVFYLYMUULUUSUUTAYKUURVHAUUMYLYMWERUUNAUJYLU
+      UJUUSVJVKZVLVMZNVNZAYMFUUTAFNVCZAFNVPZVQZVRAEYPMAYNUVFVSVRVTZVTZAUJUUBUUJ
+      AGUUAKAIYTLAFYNUVDUVFWAZWBZWBZAUUBAUUBUVKAUUAGWERZVFUUBWERAUVLIGYTUKPWERZ
+      AYKYTWERUVMAYKYMYTWEAYKYLYMAIGLKWBZUUSUUTAYKUVNWCUVAVLAYMFAYMUVBWDAFNWDUV
+      EWFWGAIGYTLKUVIWHVKAIYTGLUVIKWIWJZAUUAGUVJKWPVKVMVPVQVRZAYEBUUEAXOUUESZWK
+      ZYBYIYAQPZYDUVRDYIYAADWLSUVQJTAYIWLSUVQUUKTUVRYAUVRXPXTUVRXOIUVRXOUVRXOWL
+      SZUUDXOUFRZUVRUVQUVTUWAWKZAUVQWMUVRUUDWLSZUVQUWBWNAUWCUVQAUUDUVPVCTZUUDXO
+      WOXFVKZWQZUVRVFUUDXOAVFWLSUVQUULTUWDUWFAVFUUDWERUVQAUUDUVPVITUVRUVTUWAUWE
+      WRZWSVMZAIWLSUVQLTZVRUVRXSUVRXRUVRXRUVREXQAEUOSUVQMTZUVRXOFUWHAFWLSUVQUVD
+      TZVRVTVCVSWTVTZVCZUVRYAUWLXAADYIUFRUVQADYIADYHYIJUUHUUKADJWCUUOVLXBTXCUVR
+      HYJYAQPZQPZUVSYDUFUVRHYJQPZYAQPUWOUVSUVRHYJYAAHXDSUVQAHOWDZTAYJXDSUVQAYJU
+      UQWDTZUVRYAUWLWDXEUVRUWPYIYAQAUWPYIUPUVQAYIHAYIUUPWDUWQAHOVPWFTURXGUVRUWN
+      YCHUVRUWNUVRYJYAAYJUOSUVQUUQTUWLVTVCUVRYCUVRXOGUWHAGWLSUVQKTZVRVCAHWLSUVQ
+      AHOVCTAVFHUFRUVQAHOXATUVRUWNYSGUUAXOUWHAYSUOSUVQUVHTAUUAWLSUVQUVJTZUWSAUV
+      LUVQUVOTUWGUVRUWNYJYRXOUUAUBPZQPZQPYSUXAQPUFUVRYAUXBYJUWMUVRUXBUVRYRUXAAY
+      RUOSUVQUVGTUVRXOUUAUWHUWTVRZVTVCAYJWLSUVQAYJUUQVCTAVFYJUFRUVQAYJUUQXATUVR
+      EFXOYNIUWHUWJUWKUWIAYNUOSUVQUVCTXHXIUVRYJYRUXAUWRAYRXDSUVQAYRUVGWDTUVRUXA
+      UXCWDXEWGXJXIXKXNXLXM $.
+  $}
+
+  ${
+    $d K l t $.  $d N l t $.  $d Q l t $.  $d R l t $.  $d U l t $.
+    $d V l t $.  $d l ph $.
+    logdiskfit.r $e |- ( ph -> R e. RR ) $.
+    logdiskfit.q $e |- ( ph -> Q e. RR ) $.
+    logdiskfit.v $e |- ( ph -> V e. RR ) $.
+    logdiskfit.u $e |- ( ph -> U e. RR ) $.
+    logdiskfit.k $e |- ( ph -> K e. RR+ ) $.
+    logdiskfit.n $e |- ( ph -> N e. RR+ ) $.
+    logdiskfit.rq $e |- ( ph -> R < Q ) $.
+    logdiskfit.qv $e |- ( ph -> Q < V ) $.
+    logdiskfit.n1 $e |- ( ph -> N < 1 ) $.
+    $( A shrinking power width and a fixed positive fraction of an expanding
+       disk eventually fit between any two prescribed strip margins.  One
+       cutoff serves every subsequent scale, both margins, the minimum height
+       and the strict outer disk bound.  The three real strip locations may
+       have either sign.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    logdiskfit $p |- ( ph -> E. t e. RR+ A. l e. ( t [,) +oo ) ( l e. ( U [,)
+      +oo ) /\ ( ( R <_ ( Q - ( 1 / ( l ^c K ) ) ) /\ ( Q + ( 1 / ( l ^c K ) )
+      ) <_ V ) /\ ( 1 <_ ( ( exp ` l ) x. N ) /\ ( V + ( ( exp ` l ) x. N ) ) <
+      ( exp ` l ) ) ) ) ) $=
+      ( c1 wbr cv cpnf cico co wcel ccxp cdiv cmin cle caddc wa ce cfv cmul clt
+      wral cabs crp wceq oveq1d raleqdv recnd abscld 1rp a1i rpred readdcld cc0
+      id 0red absge0d ltaddrpd lelttrd elrpd resubcld posdifd rpdivcld redivcld
+      mpbid rpne0d rpcxpcld rpaddcld cr simpr adantr elicopnf syl simpld leabsd
+      xrltle2d leidd xrletr2d simprd jca mpbird rpgt0d ltletrd ltaddrp2d rpge0d
+      wb cxprootle lediv23d leaddsub2d leaddsub syl3anc releef rpefcld remulcld
+      ledivmul2d rpcnd cc subdid mulridd breqtrd ltaddsubd ralrimiva rspcedvdw
+      eqtrd ) AIUAZEUBUCUDUEZDCSXSFUFUDZUGUDZUHUDUITZCYBUJUDHUITZUKZSXSULUMZGUN
+      UDZUITZHYGUJUDYFUOTZUKZUKZUKZIBUAZUBUCUDZUPYLIEUQUMZSUJUDZSCDUHUDZUGUDZSF
+      UGUDZUFUDZUJUDZSHCUHUDZUGUDZYSUFUDZSGUGUDZHUQUMZSUJUDZSGUHUDZUGUDZUJUDZUJ
+      UDZUJUDZUBUCUDZUPBUULURYMUULUSZYLIYNUUMUUNYMUULUBUCUUNVIUTVAAUUAUUKAYPYTA
+      YPAYOSAEAEMVBZVCZASSURUEZAVDVEZVFZVGZAVHYOYPAVJZUUPUUTAEUUOVKAYOSUUPUURVL
+      ZVMVNZAYRYSASYQUURAYQACDKJVOADCUOTVHYQUOTPADCJKVPVSVNZVQZASFUUSAFNVFZAFNV
+      TVRZWAZWBZAUUDUUJAUUCYSASUUBUURAUUBAHCLKVOACHUOTVHUUBUOTQACHKLVPVSVNZVQZU
+      VGWAZAUUEUUIASGUUROVQZAUUGUUHAUUGAUUFSAHAHLVBZVCZUUSVGZAVHUUFUUGUVAUVOUVP
+      AHUVNVKAUUFSUVOUURVLZVMVNAUUHASGUUSAGOVFZVOZAGSUOTVHUUHUOTRAGSUVRUUSVPVSV
+      NZVQZWBZWBZWBZAYLIUUMAXSUUMUEZUKZXTYKUWFXTXSWCUEZEXSUITZUKZUWFUWGUWHUWFUW
+      GUULXSUITZUWFUWEUWGUWJUKZAUWEWDUWFUULWCUEZUWEUWKWTAUWLUWEAUUAUUKAYPYTUUTA
+      YTUVHVFZVGZAUUDUUJAUUDUVLVFZAUUEUUIASGUUSUVRAGOVTVRZAUUGUUHUVPUVSAUUHUVTV
+      TVRZVGZVGZVGWEZUULXSWFWGVSZWHZUWFEYPXSAEYPUITUWEAEYPAEYOYPMUUPUUTAEMWIUVB
+      VMWJWEUWFYPUULXSAYPUULUITUWEAYPUUAUULAYPYPUUAAYPUUTWKAYPUUAAYPYTUUTUVHVLW
+      JWLAUUAUULAUUAUUKUWNUWCVLWJZWLWEUWFUWGUWJUXAWMZWLWLWNUWFEWCUEZXTUWIWTAUXE
+      UWEMWEEXSWFWGWOUWFYEYJUWFYCYDUWFDYBUJUDCUITZYCUWFUXFYBYQUITUWFSYQYAASWCUE
+      UWEUUSWEZAYQURUEUWEUVDWEUWFXSFUWFXSUXBUWFVHUULXSAVHWCUEUWEUVAWEUWTUXBAVHU
+      ULUOTUWEAUULUWDWPWEUXDWQVNZAFWCUEUWEUVFWEWAZUWFYTXSUITYRYAUITUWFYTUULXSAY
+      TUULUITUWEAYTUUAUULAYTYTUUAAYTUWMWKAYTUUAAYTYPUWMUVCWRWJWLUXCWLWEUXDWLUWF
+      YRFXSAFURUEUWENWEZAYRURUEUWEUVEWEUXBUWFXSUXHWSZXAVSXBUWFDYBCADWCUEZUWEJWE
+      ZUWFYBUWFSYAAUUQUWEUURWEUXIVQVFZACWCUEZUWEKWEZXCWOUWFUXLYBWCUEUXOUXFYCWTU
+      XMUXNUXPDYBCXDXEVSUWFYDYBUUBUITUWFSUUBYAUXGAUUBURUEUWEUVJWEUXIUWFUUDXSUIT
+      UUCYAUITUWFUUDUULXSAUUDUULUITUWEAUUDUUKUULAUUDUUDUUKAUUDUWOWKAUUDUUKAUUDU
+      UJUWOUWBVLWJWLAUUKUULAUUKUUAUWSUVIWRWJZWLWEUXDWLUWFUUCFXSUXJAUUCURUEUWEUV
+      KWEUXBUXKXAVSXBUWFCYBHUXPUXNAHWCUEUWELWEZXCWOWNUWFYHYIUWFUUEYFUITYHUWFUUE
+      XSYFUWFUUEUULXSAUUEUULUITUWEAUUEUUKUULAUUEUUJUUKAUUEUUEUUJAUUEUWPWKAUUEUU
+      JAUUEUUIUWPUWAVLWJWLAUUJUUKAUUJUUDUWRUVLWRWJZWLUXQWLWEUXDWLUWFXSUXBXFZWLU
+      WFSYFGUXGUWFYFUWFXSUXBXGZVFZAGURUEUWEOWEXIVSUWFYIHYFYGUHUDZUOTUWFHYFUUHUN
+      UDZUYCUOUWFHUUGUYDUXRAUUGWCUEUWEUVPWEZUWFYFUUHUYBAUUHWCUEUWEUVSWEXHAHUUGU
+      OTUWEAHUUFUUGLUVOUVPAHLWIUVQVMWEUWFUUIYFUITUUGUYDUITUWFUUIXSYFUWFUUIUULXS
+      AUUIUULUITUWEAUUIUUKUULAUUIUUJUUKAUUIUUIUUJAUUIUWQWKAUUIUUJAUUIUUEUWQUVMW
+      RWJWLUXSWLUXQWLWEUXDWLUXTWLUWFUUGYFUUHUYEUYBAUUHURUEUWEUVTWEXIVSWQUWFUYDY
+      FSUNUDZYGUHUDUYCUWFYFSGUWFYFUYAXJZASXKUEUWEASUURXJWEAGXKUEUWEAGOXJWEXLUWF
+      UYFYFYGUHUWFYFUYGXMUTXRXNUWFHYGYFUXRUWFYFGUYBAGWCUEUWEUVRWEXHUYBXOWOWNWNW
+      NXPXQ $.
+  $}
+
+  ${
+    $d A a b t x $.  $d A a b x y $.  $d B a b t x $.  $d B a b x y $.
+    $d C a b t x $.  $d C a b x y $.  $d D a b t x $.  $d D a b x y $.
+    $d E a b t x $.  $d E a b x y $.  $d F a b t x $.  $d F a b x y $.
+    $d J a b t x $.  $d J a b x y $.  $d Q a b t x $.  $d Q a b x y $.
+    $d a b ph x y $.
+    cxplogrem.a $e |- ( ph -> A e. RR ) $.
+    cxplogrem.f $e |- ( ph -> F e. RR ) $.
+    cxplogrem.j $e |- ( ph -> J e. RR ) $.
+    cxplogrem.d $e |- ( ph -> D e. RR ) $.
+    cxplogrem.b $e |- ( ph -> B e. RR+ ) $.
+    cxplogrem.c $e |- ( ph -> C e. RR+ ) $.
+    cxplogrem.q $e |- ( ph -> Q e. RR+ ) $.
+    cxplogrem.e $e |- ( ph -> E e. RR+ ) $.
+    $( A stretched exponential in the logarithm and a reciprocal power of the
+       cutoff together beat every prescribed logarithmic power on a whole ray.
+       The coefficients of both errors and the logarithmic exponents may be
+       arbitrary reals.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    cxplogrem $p |- ( ph -> E. t e. ( 1 (,) +oo ) A. x e. ( t [,) +oo ) ( ( A
+      x. ( ( ( log ` x ) ^c J ) x. ( exp ` -u ( B x. ( ( log ` x ) ^c C ) ) ) )
+      ) + ( F / ( x ^c Q ) ) ) <_ ( E x. ( ( log ` x ) ^c D ) ) ) $=
+      ( co vy va vb cv ccxp cmul cneg ce cfv c2 cdiv cle wbr cpnf cico wral crp
+      wrex clog caddc c1 cioo wcel 2rp a1i rpdivcld cxpefpowray wa cc0 0red 1rp
+      ad2antrr wceq id oveq1d raleqdv clt simp-4r simplr rpaddcld rpred rpefcld
+      cr efgt1 syl jca cxr wb simp-4l rexrd elioopnf mpbird simpl simpr simpllr
+      elicopnf simpld simprd ltletrd rplogcld rpge0d recxpcld rpcxpcld remulcld
+      mpbid renegcld reefcld 0lt1 lttrd elrpd rpne0d redivcld ltaddrpd xrltle2d
+      relogefd logled eqbrtrrd xrletr2d oveq2d oveq12d breq12d rspccva rpreccld
+      negeqd fveq2d syl2anc rpcnd cxp0d cxp1d mulcld efneg cxpefd eqcomd 3eqtrd
+      mullidd cc recnd ex rexlimdva mpd divrecd 3eqtr4d le2addd 2timesd mulassd
+      ltaddrp2d eqtr3d divcan2d eqtrd breqtrd ralrimiva rspcedvdw ) ADUAUDZKUET
+      ZEUUMFUETZUFTZUGZUHUIZUFTZUFTZIUJUKTZUUMGUETZUFTZULUMZUAUBUDZUNUOTZUPZUBU
+      QURDBUDZUSUIZKUETZEUVIFUETZUFTZUGZUHUIZUFTZUFTZJUVHHUETZUKTZUTTZIUVIGUETZ
+      UFTZULUMZBCUDZUNUOTZUPZCVAUNVBTZURZAUAUBDEFGUVAKLONPQAIUJSUJUQVCAVDVEZVFZ
+      VGAUVGUWGUBUQAUVEUQVCZVHZUVGUWGUWKUVGVHZJUUMVIUETZHUUMVAUETZUFTZUGZUHUIZU
+      FTZUFTZUVCULUMZUAUCUDZUNUOTZUPZUCUQURZUWGAUXDUWJUVGAUAUCJHVAGUVAVIMOAVJZR
+      VAUQVCAVKVEZUWIVGVLUWLUXCUWGUCUQUWLUXAUQVCZVHZUXCUWGUXHUXCVHZUWEUWBBUVEUX
+      AUTTZUHUIZUNUOTZUPCUXKUWFUWCUXKVMZUWBBUWDUXLUXMUWCUXKUNUOUXMVNVOVPUXIUXKU
+      WFVCZUXKWCVCZVAUXKVQUMZVHZUXIUXOUXPUXIUXKUXIUXJUXIUXJUXIUVEUXAAUWJUVGUXGU
+      XCVRZUWLUXGUXCVSVTZWAWBWAUXIUXJUQVCZUXPUXSUXJWDZWEWFUXIVAWGVCZUXNUXQWHUXI
+      AUYBAUWJUVGUXGUXCWIZAVAAVAUXFWAZWJWEVAUXKWKWEWLUXIUWBBUXLUXIUVHUXLVCZVHZU
+      VSUVAUVTUFTZUYGUTTZUWAULUYFUVPUVRUYGUYGUYFDUVOUYFADWCVCUYFUXIAUXIUYEWMZUY
+      CWEZLWEUYFUVJUVNUYFUVIKUYFUVIUYFUVHUYFUVHWCVCZUXKUVHULUMZUYFUYEUYKUYLVHZU
+      XIUYEWNUYFUXOUYEUYMWHUYFUXKUYFUXJUYFUXJUYFUVEUXAUYFUXIUWJUYIUXRWEZUWLUXGU
+      XCUYEWOZVTZWAZWBZWAZUXKUVHWPWEXEZWQZUYFVAUXKUVHUYFAVAWCVCUYJUYDWEZUYSVUAU
+      YFUXTUXPUYPUYAWEUYFUYKUYLUYTWRZWSZWTZWAZUYFUVIVUEXAUYFAKWCVCUYJNWEXBUYFUV
+      MUYFUVLUYFEUVKUYFAEWCVCUYJAEPWAWEUYFUVKUYFUVIFVUEUYFAFWCVCUYJAFQWAWEXCWAX
+      DXFXGXDXDUYFJUVQUYFAJWCVCUYJMWEUYFUVQUYFUVHHUYFUVHVUAUYFVIVAUVHUYFAVIWCVC
+      UYJUXEWEVUBVUAVIVAVQUMUYFXHVEVUDXIXJZUYFAHWCVCUYJAHRWAWEXCZWAUYFUVQVUHXKZ
+      XLUYFUVAUVTUYFAUVAWCVCUYJAUVAUWIWAWEUYFUVTUYFUVIGVUEUYFAGWCVCUYJOWEXCZWAX
+      DZVUKUYFUVGUVIUVFVCZUVPUYGULUMZUWKUVGUXGUXCUYEVRUYFVULUVIWCVCZUVEUVIULUMZ
+      VHZUYFVUNVUOVUFUYFUVEUXJUVIUYFUVEUXJUYFUVEUXAUYFUVEUYNWAZUYOXMXNUYFUXKUSU
+      IZUXJUVIULUYFUXJUYQXOUYFUYLVURUVIULUMVUCUYFUXKUVHUYRVUGXPXEXQZXRWFUYFUVEW
+      CVCVULVUPWHVUQUVEUVIWPWEWLUVDVUMUAUVIUVFUUMUVIVMZUUTUVPUVCUYGULVUTUUSUVOD
+      UFVUTUUNUVJUURUVNUFVUTUUMUVIKUEVUTVNZVOVUTUUQUVMUHVUTUUPUVLVUTUUOUVKEUFVU
+      TUUMUVIFUEVVAVOXSYDYEXTXSVUTUVBUVTUVAUFVUTUUMUVIGUEVVAVOXSZYAYBYFUYFJUVIV
+      IUETZHUVIVAUETZUFTZUGZUHUIZUFTZUFTZUVRUYGULUYFJVAVAUVQUKTZUFTZUFTJVVJUFTV
+      VIUVRUYFVVKVVJJUFUYFVVJUYFVVJUYFUVQVUHYCYGYOXSUYFVVHVVKJUFUYFVVCVAVVGVVJU
+      FUYFUVIUYFUVIVUEYGZYHUYFVVGHUVIUFTZUGZUHUIZVAVVMUHUIZUKTZVVJUYFVVFVVNUHUY
+      FVVEVVMUYFVVDUVIHUFUYFUVIVVLYIXSYDYEUYFVVMYPVCVVOVVQVMUYFHUVIUYFAHYPVCUYJ
+      AHRYGWEZVVLYJVVMYKWEUYFVVPUVQVAUKUYFUVQVVPUYFUVHHUYFUVHVUGYGUYFUVHVUGXKVV
+      RYLYMXSYNXTXSUYFJUVQUYFAJYPVCUYJAJMYQWEUYFUVQVUHYGVUIUUAUUBUYFUXCUVIUXBVC
+      ZVVIUYGULUMZUXHUXCUYEVSUYFVVSVUNUXAUVIULUMZVHZUYFVUNVWAVUFUYFUXAUXJUVIUYF
+      UXAUXJUYFUXAUVEUYFUXAUYOWAZUYNUUFXNVUSXRWFUYFUXAWCVCVVSVWBWHVWCUXAUVIWPWE
+      WLUWTVVTUAUVIUXBVUTUWSVVIUVCUYGULVUTUWRVVHJUFVUTUWMVVCUWQVVGUFVUTUUMUVIVI
+      UEVVAVOVUTUWPVVFUHVUTUWOVVEVUTUWNVVDHUFVUTUUMUVIVAUEVVAVOXSYDYEXTXSVVBYAY
+      BYFXQUUCUYFUYHUJUVAUFTZUVTUFTZUWAUYFUJUYGUFTZUYHVWEUYFUYGUYFUYGVUKYQUUDUY
+      FVWEVWFUYFUJUVAUVTUYFAUJYPVCUYJAUJUWHYGZWEUYFAUVAYPVCUYJAUVAUWIYGWEUYFUVT
+      VUJYGUUEYMUUGUYFVWDIUVTUFUYFAVWDIVMUYJAIUJAISYGVWGAUJUWHXKUUHWEVOUUIUUJUU
+      KUULYRYSYTYRYSYT $.
+  $}
+
+  ${
+    $d P l x $.  $d P t x $.  $d a b l ph x $.  $d a b t th $.  $d b ps x $.
+    $d ch l $.  $d l th $.
+    lograyjoin.p $e |- ( ph -> P e. RR+ ) $.
+    lograyjoin.g $e |- ( ph -> E. a e. RR+ A. l e. ( a [,) +oo ) ps ) $.
+    lograyjoin.e $e |- ( ph -> E. b e. ( 1 (,) +oo ) A. x e. ( b [,) +oo ) ch )
+      $.
+    lograyjoin.mp $e |- ( ( ph /\ l e. RR+ /\ x e. ( 1 (,) +oo ) ) -> ( ( ps /\
+      ch /\ ( log ` x ) = ( l ^c P ) ) -> th ) ) $.
+    $( Transfer two eventual estimates to one cutoff when the coordinates are
+       related by a positive real power of the logarithm.  The predicates and
+       their pointwise consequence are arbitrary.  The individual cutoffs need
+       not agree.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    lograyjoin $p |- ( ph -> E. t e. ( 1 (,) +oo ) A. x e. ( t [,) +oo ) th )
+      $=
+      ( co c1 wcel wa syl rpred cv cpnf cico wral crp wrex cioo ad2antrr ce cfv
+      ccxp caddc wceq id oveq1d raleqdv cr clt simp-4r simp-4l rpcxpcld rpefcld
+      wbr simplr cxr wb 1rp a1i rexrd elioopnf mpbid simpld cc0 0red 0lt1 lttrd
+      simprd elrpd readdcld ltaddrp2d jca mpbird nfv nfan nfra1 clog eqeq2d cle
+      simpr simpllr elicopnf ltletrd rplogcld rpne0d redivcld relogefd ltaddrpd
+      cdiv simpl xrltle2d xrletr2d logled eqbrtrrd cmul divcan1d oveq2d cxpmuld
+      rpcnd cxp1d 3eqtr3d breqtrrd rpge0d cxple2d eqcomd rspcedvdw w3a rsp 3jca
+      wi mpd rpgt0d ex rexlimd ralrimia rexlimdva ) ABJHUAZUBUCOZUDZHUEUFDEFUAZ
+      UBUCOZUDZFPUBUGOZUFZLAYHYMHUEAYFUEQZRZYHYMYOYHRZCEIUAZUBUCOZUDZIYLUFZYMAY
+      TYNYHMUHYPYSYMIYLYPYQYLQZRZYSYMUUBYSRZYKDEYFGUKOZUIUJZYQULOZUBUCOZUDFUUFY
+      LYIUUFUMZDEYJUUGUUHYIUUFUBUCUUHUNUOUPUUCUUFYLQZUUFUQQZPUUFURVCZRZUUCUUJUU
+      KUUCUUEYQUUCUUEUUCUUDUUCUUDUUCYFGAYNYHUUAYSUSZUUCGUUCAGUEQZAYNYHUUAYSUTZK
+      STVATVBZTUUCYQUUCYQUUCYQUQQZPYQURVCZUUCUUAUUQUURRZYPUUAYSVDUUCPVEQZUUAUUS
+      VFZUUCAUUTUUOAPAPPUEQZAVGVHZTZVIZSZPYQVJZSVKZVLZUUCVMPYQUUCAVMUQQZUUOAVNZ
+      SUUCAPUQQZUUOUVDSZUVIVMPURVCZUUCVOVHUUCUUQUURUVHVQZVPVRTVSZUUCPYQUUFUVMUV
+      IUVPUVOUUCYQUUEUVIUUPVTVPWAUUCUUTUUIUULVFUVFPUUFVJSWBUUCDEUUGUUBYSEYPUUAE
+      YOYHEAYNEAEWCYNEWCWDYHEWCWDUUAEWCWDCEYRWEWDUUCEUAZUUGQZRZUVQWFUJZJUAZGUKO
+      ZUMZJYGUFDUVSUWCUVTUVTPGWROZUKOZGUKOZUMJUWEYGUWAUWEUMZUWBUWFUVTUWGUWAUWEG
+      UKUWGUNUOWGUVSUWEYGQZUWEUQQZYFUWEWHVCZRZUVSUWIUWJUVSUWEUVSUVTUWDUVSUVQUVS
+      UVQUQQZUUFUVQWHVCZUVSUVRUWLUWMRZUUCUVRWIUVSUUJUVRUWNVFUVSUUEYQUVSUUEUVSUU
+      DUVSUUDUVSYFGUVSUUCYNUUCUVRWSZUUMSZUVSGUVSAUUNUVSUUCAUWOUUOSZKSZTZVATZVBZ
+      TZUVSYQUVSYQUVSUUQUURUVSUUAUUSYPUUAYSUVRWJUVSUUTUVAUVSAUUTUWQUVESZUVGSVKZ
+      VLZUVSVMPYQUVSAUVJUWQUVKSZUVSAUVLUWQUVDSZUXEUVNUVSVOVHZUVSUUQUURUXDVQZVPV
+      RZTZVSZUUFUVQWKSVKZVLZUVSPUUFUVQUVSPUVSAUVBUWQUVCSZTZUXLUXNUVSPYQUUFUXPUX
+      EUXLUXIUVSYQUUEUXEUXAVTZVPUVSUWLUWMUXMVQZWLZWMZUVSPGUXPUWSUVSGUWRWNZWOZVA
+      ZTZUVSUWJUUDUWFWHVCUVSUUDUVTUWFWHUVSUUEWFUJZUUDUVTWHUVSUUDUWTWPUVSUUEUVQW
+      HVCUYEUVTWHVCUVSUUEUUFUVQUVSUUEUUFUVSUUEYQUXBUXJWQWTUXRXAUVSUUEUVQUXAUVSU
+      VQUXNUVSVMPUVQUXFUXGUXNUXHUXSVPVRXBVKXCUVSUVTUWDGXDOZUKOUVTPUKOUWFUVTUVSU
+      YFPUVTUKUVSPGUVSPUXOXHUVSGUWRXHZUYAXEXFUVSUVTUWDGUXTUYBUYGXGUVSUVTUVSUVTU
+      XTXHXIXJZXKUVSYFUWEGUVSYFUWPTZUVSYFUWPXLUYDUVSUWEUYCXLUWRXMWBWAUVSYFUQQZU
+      WHUWKVFUYIYFUWEWKSWBUVSUWFUVTUYHXNXOUVSUWCDJYGUUCUVRJUUBYSJYPUUAJYOYHJAYN
+      JAJWCYNJWCWDBJYGWEWDUUAJWCWDYSJWCWDUVRJWCWDDJWCUVSUWAYGQZUWCDXSUVSUYKRZUW
+      CDUYLUWCRZBCUWCXPZDUYMBCUWCUYMUYKBUVSUYKUWCVDZUYMYHUYKBXSUYMUYLYHUYLUWCWS
+      ZUYLUVSYHUVSUYKWSZYOYHUUAYSUVRUSSSBJYGXQSXTUVSCUYKUWCUVSUVQYRQZCUVSUYRUWL
+      YQUVQWHVCZRZUVSUWLUYSUXNUVSYQUUFUVQUVSYQUUFUXQWTUXRXAWAUVSUUQUYRUYTVFUXKY
+      QUVQWKSWBUVSYSUYRCXSUUBYSUVRVDCEYRXQSXTUHUYLUWCWIXRUYMAUWAUEQZUVQYLQZXPUY
+      NDXSUYMAVUAVUBUYMUYLAUYPUYLUVSAUYQUWQSSZUYMUWAUYMUWAUQQZYFUWAWHVCZUYMUYKV
+      UDVUERZUYOUYMUYJUYKVUFVFUYMYFUYMUYLYNUYPUYLUVSYNUYQUWPSSZTZYFUWAWKSVKZVLZ
+      UYMVMYFUWAUYMAUVJVUCUVKSVUHVUJUYMYFVUGYAUYMVUDVUEVUIVQWLVRUVSVUBUYKUWCUVS
+      VUBUWLPUVQURVCZRZUVSUWLVUKUXNUXSWAUVSUUTVUBVULVFUXCPUVQVJSWBUHXRNSXTYBYBY
+      CXTYDXOYBYEXTYBYEXT $.
+  $}
+
+  ${
+    $d A a b j t x $.  $d A l v w x $.  $d A j s v x $.  $d C a b j t x $.
+    $d C l v w x $.  $d C j s v x $.  $d D a b j t x $.  $d D l v w x $.
+    $d D j s v x $.  $d E a b j t x $.  $d E l v w x $.  $d E j s v x $.
+    $d F a b j t $.  $d F j s v $.  $d G l w $.  $d G s $.  $d I a b t $.
+    $d I a b v $.  $d I y $.  $d K a b j t x $.  $d K l v w x $.
+    $d K j s v x $.  $d Q a b j t x $.  $d Q l v w x $.  $d Q j s v x $.
+    $d U a b j v x $.  $d U l v w x $.  $d U j s v x $.  $d V a b j v x $.
+    $d V l v w x $.  $d V j s v x $.  $d W a b j t $.  $d W d h $.
+    $d W j s v $.  $d a b j ph v x $.  $d d h x $.  $d h j x $.
+    $d l ph v w x $.  $d ph s v x $.  $d ph x y $.
+    dsregsmlog.i $e |- I = ( d e. RR+ |-> { h e. NN | ( W ` h ) <_ d } ) $.
+    dsregsmlog.w $e |- ( ph -> W : NN --> RR+ ) $.
+    dsregsmlog.f $e |- ( ph -> F : NN --> ( 0 [,) +oo ) ) $.
+    dsregsmlog.a $e |- ( ph -> A e. RR+ ) $.
+    dsregsmlog.v $e |- ( ph -> V e. RR ) $.
+    dsregsmlog.q $e |- ( ph -> Q e. RR+ ) $.
+    dsregsmlog.c $e |- ( ph -> C e. CC ) $.
+    dsregsmlog.u $e |- ( ph -> U e. RR+ ) $.
+    dsregsmlog.ser $e |- ( ( ph /\ s e. CC /\ Q < ( Re ` s ) ) -> seq 1 ( + , (
+      j e. NN |-> ( ( F ` j ) / ( ( W ` j ) ^c s ) ) ) ) ~~> ( ( G ` s ) + ( C
+      / ( s - Q ) ) ) ) $.
+    dsregsmlog.reg $e |- ( ( ph /\ l e. ( U [,) +oo ) /\ w e. CC ) -> ( ( ( Re
+      ` w ) e. ( ( Q - ( 1 / ( l ^c K ) ) ) [,] V ) /\ ( abs ` w ) <_ ( exp ` l
+      ) ) -> ( w e. dom ( CC _D G ) /\ ( abs ` ( G ` w ) ) <_ ( l ^c K ) ) ) )
+      $.
+    dsregsmlog.fi $e |- ( ( ph /\ y e. RR+ ) -> ( I ` y ) e. Fin ) $.
+    dsregsmlog.k $e |- ( ph -> K e. RR+ ) $.
+    dsregsmlog.qv $e |- ( ph -> Q < V ) $.
+    dsregsmlog.d $e |- ( ph -> D e. RR ) $.
+    dsregsmlog.e $e |- ( ph -> E e. RR+ ) $.
+    $( Every logarithmic saving holds for the smoothed count of a positive
+       Dirichlet series with a regularized simple pole in expanding disks of
+       continuation.  The positive frequencies need only be locally finite.
+       The residue may be complex, and the smoothing exponent and the
+       logarithmic error exponent are independent.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    dsregsmlog $p |- ( ph -> E. t e. ( 1 (,) +oo ) A. x e. ( t [,) +oo ) ( abs
+      ` ( sum_ j e. ( I ` x ) ( ( F ` j ) x. ( 1 - ( ( ( W ` j ) / x ) ^c A ) )
+      ) - ( C x. ( ( x ^c Q ) x. ( A / ( Q x. ( Q + A ) ) ) ) ) ) ) <_ ( ( x ^c
+      Q ) x. ( E x. ( ( log ` x ) ^c D ) ) ) ) $=
+      ( vv va vb cv cpnf cico co wcel c2 cdiv c1 ccxp cmin cle wbr caddc wa cfv
+      ce cmul clt cpi cabs clog cneg csu crp 1rp rpaddcld rpred rpne0d redivcld
+      a1i rpdivcld syl remulcld readdcld resubcld cc0 mpbid elrpd wceq w3a crab
+      wi cn cr simplr ad3antrrr simpld simprd lttrd oveq1d fveq2d eqid eqeltrrd
+      id wf cfn simpr cre simpl simp-4l 3jca 3impa rpcnd eqcomd oveq2d divcan2d
+      cc cxpmuld 3eqtrd eqtrd mulcomd negeqd oveq12d divcld recnd mulcld addcld
+      rpcxpcld mul12d eqbrtrd rphalflt halflt1 logdiskfit pirp rpmulcld posdifd
+      2rp abscld cxplogrem cioo wb rexrd elioopnf 0red 0lt1 breq2d rabbidv nnex
+      rabex fvmpt sumeq1d wral ralrimiva eleq1d rspccva syl2anc simp1 cmpt cseq
+      cxr cli cicc cdv simpllr cxpaddd simp3 cxp1d 3eqtr3d dsregdamp negsubdi2d
+      cdm rplogcld mulneg2d rpgt0d rpefcld mulassd divassd div13d adddid rpge0d
+      simp2 lemul2ad xrletr2d ex lograyjoin ) AURVAZJVBVCVDZVEZIVFVGVDZIVHUWPQV
+      IVDZVGVDZVJVDVKVLZIUXAVMVDRVKVLZVNZVHUWPVPVOZVHVFVGVDZVQVDZVKVLZRUXGVMVDU
+      XEVRVLZVNZVNZVNZFVFVSVQVDZVGVDZUXMVHVFGVTVOZUXFVGVDZVQVDZVMVDZVQVDZVFRVQV
+      DZVSUWSVGVDZVMVDZVMVDZVQVDZUXFVGVDZBVAZWAVOZVHQVHVMVDZVGVDZQVQVDZVIVDZVHU
+      XFVJVDZUYGUYIVIVDZVQVDZWBZVPVOZVQVDZVQVDZUXOIVGVDZUYFIVIVDZVGVDZVMVDZMUYG
+      HVIVDZVQVDZVKVLZUYFPVOZLVAZNVOZVHVUGSVOZUYFVGVDFVIVDVJVDVQVDZLWCZGUYTFIIF
+      VMVDVQVDVGVDVQVDVQVDZVJVDZVTVOZUYTVUDVQVDZVKVLZBEUYHUSUTURAQVHUNVHWDVEZAW
+      EWJZWFZAUSIUWSJQUXFRURAIVFAIUHWGZAVFVFWDVEZAUUGWJZWGZAVFVVBWHZWIZVUTUGAJU
+      JWGUNAVHVFVURVVBWKZAIWDVEZUWSIVRVLUHIUUAWLUOUXFVHVRVLZAUUBWJZUUCABUTUYEUY
+      LUYIHIMUYSUYJAUYDUXFAUXNUYCAFUXMAFUFWGAVFVSVVCAVSVSWDVEZAUUDWJZWGZWMZAUXM
+      AVFVSVVBVVKUUEZWHWIAUXSUYBAUXMUXRVVMAVHUXQAVHVURWGZAVFUXPVVCAUXOUXFAGUIUU
+      HZAVHVFVVOVVCVVDWIZAUXFVVFWHZWIWMWNWMAUXTUYAAVFRVVCUGWMAVSUWSVVLVVEAUWSAI
+      VFUHVVBWKZWHWIWNWNWMVVQVVRWIZAUXOIVVPVUTAIUHWHWIZAUYIQAVHUYHVVOAQVHAQUNWG
+      ZVVOWNZAUYHVUSWHWIZVWBWMZUPAUYLAVHUXFVVOVVQWOAVVHWPUYLVRVLVVIAUXFVHVVQVVO
+      UUFWQWRZAVHUYHVURVUSWKZUHUQUUIAUWPWDVEZUYFVHVBUUJVDVEZUXLVUEUYGUWPUYHVIVD
+      ZWSZWTZVUPXBAVWHVNZVWIVNZVWLVUPVWNVWLVNZVUNKVASVOZUYFVKVLZKXCXAZVUJLWCZVU
+      LVJVDZVTVOZVUOVKVWOVUMVWTVTVWOVUKVWSVULVJVWOVUFVWRVUJLVWOUYFWDVEZVUFVWRWS
+      VWOUYFVWOUYFXDVEZVHUYFVRVLZVWOVWIVXCVXDVNZVWMVWIVWLXEZVWOVHUVJVEZVWIVXEUU
+      KAVXGVWHVWIVWLAVHVVOUULXFVHUYFUUMWLWQZXGZVWOWPVHUYFAWPXDVEVWHVWIVWLAUUNZX
+      FAVHXDVEVWHVWIVWLVVOXFZVXIWPVHVRVLVWOUUOWJVWOVXCVXDVXHXHZXIWRZUAUYFVWPUAV
+      AZVKVLZKXCXAVWRWDPVXNUYFWSZVXOVWQKXCVXPVXNUYFVWPVKVXPXNUUPUUQUCVWQKXCUURU
+      USUUTWLZUVAXJXKVWOVXAUXNUYCUWTUYTUWPUXFVHVJVDZVQVDZVPVOZVQVDZUXFVGVDZVQVD
+      ZVQVDZVQVDZUYSVMVDZVUOVWODFGIUWSJLNOVWRUXFQUWPUWTUXFRSUYFTKUBVWRXLAXCWDSX
+      OVWHVWIVWLUDXFVWOVUFVWRXPVXQVWOCVAZPVOZXPVEZCWDUVBZVXBVUFXPVEZAVYJVWHVWIV
+      WLAVYICWDUMUVCXFVXMVYIVYKCUYFWDVYGUYFWSZVYHVUFXPVYLVYGUYFPVYLXNXKUVDUVEUV
+      FXMAXCWPVBVCVDNXOVWHVWIVWLUEXFAFWDVEVWHVWIVWLUFXFZVXFARXDVEVWHVWIVWLUGXFU
+      WTXLAVVGVWHVWIVWLUHXFZAGYGVEVWHVWIVWLUIXFAQXDVEVWHVWIVWLVWBXFAJWDVEVWHVWI
+      VWLUJXFVWOUWRUXKVWOVWLUXLVWNVWLXQZUXLVUEVWKUVGWLZXGVWOTVAZYGVEZIVYQXRVOVR
+      VLZVMLXCVUHVUIVYQVIVDVGVDUVHVHUVIVYQOVOGVYQIVJVDVGVDVMVDUVKVLZVWOVYRVNZVY
+      SVNZAVYRVYSWTVYTWUBAVYRVYSWUBWUAAWUAVYSXSAVWHVWIVWLVYRXTWLVWOVYRVYSXEWUAV
+      YSXQYAUKWLYBVWOUBVAZUWQVEZDVAZYGVEZWUEXRVOIVHWUCQVIVDZVGVDVJVDRUVLVDVEWUE
+      VTVOWUCVPVOVKVLVNWUEYGOUVMVDUWAVEWUEOVOVTVOWUGVKVLVNXBZVWOWUDVNZWUFVNZAWU
+      DWUFWTWUHWUJAWUDWUFWUJWUIAWUIWUFXSAVWHVWIVWLWUDXTWLVWOWUDWUFXEWUIWUFXQYAU
+      LWLYBAUWSWDVEVWHVWIVWLVVSXFZAUXFWDVEVWHVWIVWLVVFXFZAVVHVWHVWIVWLVVIXFWULV
+      WOVWJUWTUWPVHVIVDZVQVDUYGUWTUWPVQVDVWOUWPQVHVWOUWPAVWHVWIVWLUVNZYCZVWOUWP
+      WUNWHVWOQAQWDVEVWHVWIVWLUNXFYCZVWOVHAVUQVWHVWIVWLVURXFYCZUVOVWOUYGVWJVWOV
+      WLVWKVYOUXLVUEVWKUVPWLZYDVWOWUMUWPUWTVQVWOUWPWUOUVQZYEUVRVWOUXBUXCVWOUXDU
+      XJVWOUWRUXKVYPXHZXGZXGVWOUXBUXCWVAXHVWOUXHUXIVWOUXDUXJWUTXHZXGVWOUXHUXIWV
+      BXHUVSVWOVYFUYTVUBVQVDZVUOVKVWOVYFUYTUYRVQVDZUYTVUAVQVDZVMVDZWVCVWOVYEWVD
+      UYSWVEVMVWOVYEUXNUYCUYKUYTUYPVQVDZUXFVGVDZVQVDZVQVDZVQVDZUYDWVIVQVDZWVDVW
+      OVYDWVJUXNVQVWOVYCWVIUYCVQVWOUWTUYKVYBWVHVQVWOUYKUWTVWOUYKUYMQVIVDUWTVWOU
+      YGUYIQVWOUYFVXIVXLUWBZAUYIXDVEVWHVWIVWLVWDXFWUPYHVWOUYMUWPQVIVWOUYMVWJUYI
+      VIVDZUWPVWOUYGVWJUYIVIWURXJVWOWVNUWPUYHUYIVQVDZVIVDZWUMUWPVWOWVPWVNVWOUWP
+      UYHUYIWUNAUYHXDVEVWHVWIVWLVWCXFVWOUYIAUYIWDVEVWHVWIVWLVWGXFYCYHYDVWOWVOVH
+      UWPVIVWOVHUYHWUQVWOUYHAUYHWDVEVWHVWIVWLVUSXFZYCVWOUYHWVQWHYFYEWUSYIYJZXJY
+      JYDVWOVYAWVGUXFVGVWOVXTUYPUYTVQVWOVXTUYLUWPVQVDZWBZVPVOUYPVWOVXSWVTVPVWOV
+      XSUWPUYLWBZVQVDUWPUYLVQVDZWBWVTVWOVXRWWAUWPVQVWOWWAVXRVWOVHUXFWUQVWOUXFWU
+      LYCZUVTYDYEVWOUWPUYLWUOVWOUYLAUYLWDVEVWHVWIVWLVWFXFYCZUWCVWOWWBWVSVWOUWPU
+      YLWUOWWDYKYLYIXKVWOWVTUYOVPVWOWVSUYNVWOUWPUYMUYLVQVWOUYMUWPWVRYDYEYLXKYJZ
+      YEXJYMYEYEVWOWVLWVKVWOUXNUYCWVIVWOFUXMVWOFVYMYCVWOUXMAUXMWDVEVWHVWIVWLVVN
+      XFZYCZVWOUXMWWFWHYNZVWOUXSUYBVWOUXMUXRWWGVWOVHUXQWUQVWOVFUXPVWOVFAVVAVWHV
+      WIVWLVVBXFYCZVWOUXOUXFVWOUXOAUXOXDVEVWHVWIVWLVVPXFYOZWWCVWOUXFWULWHZYNYPY
+      QYPVWOUXTUYAVWOVFRWWIVWORARWDVEVWHVWIVWLARUGAWPIRVXJVUTUGAIUHUWDUOXIWRXFY
+      CYPVWOVSUWSVWOVSAVVJVWHVWIVWLVVKXFYCVWOUWSWUKYCVWOUWSWUKWHYNYQYQZVWOUYKWV
+      HVWOUYKVWOUYKVWOUYGUYJWVMAUYJXDVEVWHVWIVWLVWEXFYRWGZYOZVWOWVGUXFVWOUYTUYP
+      VWOUYTVWOUYTVWOUYFIVXMAIXDVEVWHVWIVWLVUTXFYRZWGZYOZVWOUYPVWOVXTUYPWDWWEVW
+      OVXSVWOUWPVXRVWOUWPWUNWGVWOUXFVHAUXFXDVEVWHVWIVWLVVQXFVXKWOWMUWEXMZYCZYPZ
+      WWCWWKYNYPZUWFYDVWOWVLUYEUYKWVGVQVDZVQVDZWVDVWOWVLWXBUXFVGVDZUYDVQVDZWXCV
+      WOWVLWVIUYDVQVDWXEVWOUYDWVIVWOUXNUYCWWHWWLYPZWXAYKVWOWVIWXDUYDVQVWOWXDWVI
+      VWOUYKWVGUXFWWNWWTWWCWWKUWGYDXJYJVWOWXBUXFUYDVWOUYKWVGWWNWWTYPWWCWXFWWKUW
+      HYJVWOWXCUYEUYTUYQVQVDZVQVDWVDVWOWXBWXGUYEVQVWOUYKUYTUYPWWNWWQWWSYSYEVWOU
+      YEUYTUYQVWOUYDUXFWXFWWCWWKYNZWWQVWOUYKUYPWWNWWSYPZYSYJYJYIVWOWVEUYSVWOUYS
+      UYTVWOUXOIWWJVWOIVYNYCVWOIVYNWHYNZWWQVWOUYTWWOWHZYFYDYMVWOWVCWVFVWOUYTUYR
+      VUAWWQVWOUYEUYQWXHWXIYPVWOUYSUYTWXJWWQWXKYNUWIYDYJVWOVUBVUDUYTVWOUYRVUAVW
+      OUYEUYQAUYEXDVEVWHVWIVWLVVTXFVWOUYKUYPWWMVWOUYPWWRWGWMWMVWOUYSUYTAUYSXDVE
+      VWHVWIVWLVWAXFWWPWXKWIWNVWOMVUCVWOMAMWDVEVWHVWIVWLUQXFWGVWOVUCVWOUYGHWVMA
+      HXDVEVWHVWIVWLUPXFYRWGWMWWPVWOUYTWWOUWJVWOVWLVUEVYOUXLVUEVWKUWKWLUWLYTUWM
+      YTUWNYBUWO $.
+  $}
+
+  ${
+    $d A k $.  $d B k $.  $d C k $.  $d H k $.  $d I i $.  $d I j $.  $d I l $.
+    $d W i $.  $d W j $.  $d W l $.  $d X i k $.  $d Y j k $.  $d Z k l $.
+    $d k ph $.
+    fsumcuterr.a $e |- A = { i e. I | ( W ` i ) <_ X } $.
+    fsumcuterr.b $e |- B = { j e. I | ( W ` j ) <_ Y } $.
+    fsumcuterr.c $e |- C = { l e. I | ( W ` l ) <_ Z } $.
+    fsumcuterr.x $e |- ( ph -> X e. RR+ ) $.
+    fsumcuterr.y $e |- ( ph -> Y e. RR+ ) $.
+    fsumcuterr.z $e |- ( ph -> Z e. RR+ ) $.
+    fsumcuterr.h $e |- ( ph -> H e. RR+ ) $.
+    fsumcuterr.g $e |- ( ph -> G e. RR+ ) $.
+    fsumcuterr.t $e |- ( ph -> T e. RR ) $.
+    fsumcuterr.k $e |- ( ph -> K e. RR ) $.
+    fsumcuterr.d $e |- ( ph -> D e. RR ) $.
+    fsumcuterr.e $e |- ( ph -> E e. RR ) $.
+    fsumcuterr.m $e |- ( ph -> M e. RR ) $.
+    fsumcuterr.gx $e |- ( ph -> ( ( Y ^c H ) - ( X ^c H ) ) = G ) $.
+    fsumcuterr.gz $e |- ( ph -> ( ( Z ^c H ) - ( Y ^c H ) ) = G ) $.
+    fsumcuterr.fi $e |- ( ph -> C e. Fin ) $.
+    fsumcuterr.w $e |- ( ph -> W : I --> ( 0 [,) +oo ) ) $.
+    fsumcuterr.f $e |- ( ph -> F : I --> ( 0 [,) +oo ) ) $.
+    fsumcuterr.p $e |- ( ph -> P = ( ( X ^c H ) x. sum_ k e. A ( ( F ` k ) x. (
+      1 - ( ( ( W ` k ) / X ) ^c H ) ) ) ) ) $.
+    fsumcuterr.q $e |- ( ph -> Q = ( ( Y ^c H ) x. sum_ k e. B ( ( F ` k ) x. (
+      1 - ( ( ( W ` k ) / Y ) ^c H ) ) ) ) ) $.
+    fsumcuterr.r $e |- ( ph -> R = ( ( Z ^c H ) x. sum_ k e. C ( ( F ` k ) x. (
+      1 - ( ( ( W ` k ) / Z ) ^c H ) ) ) ) ) $.
+    fsumcuterr.ex $e |- ( ph -> ( P - ( ( ( T x. ( ( X ^c H ) ^ 2 ) ) + ( K x.
+      ( X ^c H ) ) ) + D ) ) <_ E ) $.
+    fsumcuterr.ey $e |- ( ph -> ( ( ( ( T x. ( ( Y ^c H ) ^ 2 ) ) + ( K x. ( Y
+      ^c H ) ) ) + D ) - Q ) <_ M ) $.
+    fsumcuterr.ez $e |- ( ph -> ( R - ( ( ( T x. ( ( Z ^c H ) ^ 2 ) ) + ( K x.
+      ( Z ^c H ) ) ) + D ) ) <_ E ) $.
+    $( Recover the sharp mass from three power-smoothed observations spaced
+       equally in the power of the cutoff.  A quadratic fit contributes its
+       curvature coefficient times the spacing; the two one-sided observation
+       tolerances contribute their sum divided by the spacing.  This remains
+       valid at atoms and for signed curvature and tolerances.  (Contributed by
+       Zhi Wang, 4-Dec-2026.) $)
+    fsumcuterr $p |- ( ph -> ( abs ` ( sum_ k e. B ( F ` k ) - ( ( T x. ( ( Y
+      ^c H ) + ( Y ^c H ) ) ) + K ) ) ) <_ ( ( T x. G ) + ( ( M + E ) / G ) ) )
+      $=
+      ( cv cfv csu ccxp co caddc cmul cmin cabs cle wbr rpred rpcxpcld readdcld
+      cdiv remulcld wcel simpr wceq fveq2 breq1d elrab2 sylib simpld simprd clt
+      wa cc0 crp eqeltrd rpgt0d posdifd mpbird rpge0d cxplt2d xrltle2d xrletr2d
+      adantr jca sylibr ex ssrdv ssfid cr cpnf cico wf ffvelcdmd elrege0 rpne0d
+      fsumrecl redivcld recnd rpcnd addcld mulcld npncand eqcomd subdid pnpcand
+      pnpcan2d eqtrd oveq2d 3eqtrd oveq1d resubcld fsumcutslope breqtrd eqbrtrd
+      leadd2dd subled addcomd oveq12d leadd1dd divcld lesubadd2d absdifled
+      mpbid ) ACLVIZNVJZLVKZIUBPVLVMZUUJVNVMZVOVMZRVNVMZVPVMZVQVJIOVOVMZSMVNVMZ
+      OWCVMZVNVMZVRVSUUMUURVPVMUUIVRVSZUUIUUMUURVNVMVRVSZWOAUUSUUTAUUMUUIUURAUU
+      LRAIUUKUMAUUJUUJAUUJAUBPUIAPUKVTZWAZVTZUVCWBWDUNWBZACUUHLADCUTALCDAUUGCWE
+      ZUUGDWEZAUVEWOZUUGQWEZUUGTVJZUCVRVSZWOUVFUVGUVHUVJUVGUVHUVIUBVRVSZUVGUVEU
+      VHUVKWOAUVEWFKVIZTVJZUBVRVSUVKKUUGQCUVLUUGWGUVMUVIUBVRUVLUUGTWHWIUFWJWKZW
+      LZUVGUVIUBUCUVGUVHUVKUVNWMAUBUCVRVSUVEAUBUCAUBUCWNVSUUJUCPVLVMZWNVSZAUVQW
+      PUVPUUJVPVMZWNVSAUVRAUVROWQUSULWRWSAUUJUVPUVCAUVPAUCPUJUVAWAZVTZWTXAAUBUC
+      PAUBUIVTZAUBUIXBZAUCUJVTAUCUJXBUKXCXAZXDXFXEXGUDVIZTVJZUCVRVSUVJUDUUGQDUW
+      DUUGWGUWEUVIUCVRUWDUUGTWHWIUGWJXHXIXJXKUVGUUHXLWEZWPUUHVRVSZUVGUUHWPXMXNV
+      MZWEUWFUWGWOUVGQUWHUUGNAQUWHNXOUVEVBXFUVOXPUUHXQWKWLXSZAUUOUUQAIOUMAOULVT
+      ZWDZAUUPOASMUQUPWBUWJAOULXRZXTZWBZAUUMUUIVPVMZUUOIUUJUAPVLVMZVNVMZVOVMZRV
+      NVMZUUIVPVMZVNVMZUURVRAUWOUUMUWSVPVMZUWTVNVMZUXAAUXCUWOAUUMUWSUUIAUULRAIU
+      UKAIUMYAZAUUJUUJAUUJUVBYBZUXEYCZYDZARUNYAZYCZAUWRRAIUWQUXDAUUJUWPUXEAUWPA
+      UAPUHUVAWAZYBZYCZYDZUXHYCAUUIUWIYAZYEYFAUXBUUOUWTVNAUXBUULUWRVPVMZIUUKUWQ
+      VPVMZVOVMZUUOAUULUWRRUXGUXMUXHYIAUXQUXOAIUUKUWQUXDUXFUXLYGYFAUXPOIVOAUXPU
+      UJUWPVPVMZOAUUJUUJUWPUXEUXEUXKYHURYJYKYLYMYJAUWTUUQUUOAUWSUUIAUWRRAIUWQUM
+      AUUJUWPUVCAUWPUXJVTZWBWDUNWBUWIYNUWMUWKAUWTUUPUXRWCVMZUUQVRAUWTUXTVRVSZUU
+      IIUVPUUJVNVMZVOVMZRVNVMZVPVMZMSVNVMZUVRWCVMZVRVSZABCDEFGHIJKLMNPQRSMTUAUB
+      UCUDUEUFUGUHUIUJUKUMUNUOUPUQUPAUAUBWNVSUWPUUJWNVSZAUYIWPUXRWNVSAUXRAUXROW
+      QURULWRWSAUWPUUJUXSUVCWTXAAUAUBPAUAUHVTAUAUHXBUWAUWBUKXCXAUWCUTVAVBVCVDVE
+      VFVGVHYOZWLAUXROUUPWCURYKYPYRYQYSAUUNUURVRVSUUTAUUNUYEUUOVNVMZUURVRAUUNUY
+      EUYDUUMVPVMZVNVMZUYKAUYMUUNAUUIUYDUUMUXNAUYCRAIUYBUXDAUVPUUJAUVPUVSYBZUXE
+      YCZYDZUXHYCUXIYEYFAUYLUUOUYEVNAUYLUYCUULVPVMZIUYBUUKVPVMZVOVMZUUOAUYCUULR
+      UYPUXGUXHYIAUYSUYQAIUYBUUKUXDUYOUXFYGYFAUYROIVOAUYRUVROAUVPUUJUUJUYNUXEUX
+      EYIUSYJYKYLYKYJAUYKUUQUUOVNVMUURVRAUYEUUQUUOAUUIUYDUWIAUYCRAIUYBUMAUVPUUJ
+      UVTUVCWBWDUNWBYNUWMUWKAUYEUYGUUQVRAUYAUYHUYJWMAUYFUUPUVROWCAMSAMUPYAZASUQ
+      YAZYTUSUUAYPUUBAUUQUUOAUUPOASMVUAUYTYCAOULYBZUWLUUCAIOUXDVUBYDYTYPYQAUUIU
+      UMUURUWIUVDUWNUUDUUFXGAUUIUUMUURUWIUVDUWNUUEXA $.
+  $}
+
+  ${
+    $d A t x y $.  $d B t $.  $d D t $.  $d J t x y $.  $d P t $.
+    $d T t x y $.  $d ph x y $.
+    logpowwin.a $e |- ( ph -> A e. RR+ ) $.
+    logpowwin.b $e |- ( ph -> B e. RR+ ) $.
+    logpowwin.j $e |- ( ph -> J e. RR+ ) $.
+    logpowwin.p $e |- ( ph -> P e. RR ) $.
+    logpowwin.d $e |- ( ph -> D e. RR ) $.
+    logpowwin.t $e |- ( ph -> T e. RR ) $.
+    logpowwin.j1 $e |- ( ph -> J < 1 ) $.
+    logpowwin.p0 $e |- ( ph -> 0 <_ P ) $.
+    logpowwin.d0 $e |- ( ph -> D <_ 0 ) $.
+    $( Compare a power times an inverse logarithmic power uniformly over a
+       moving interval of fixed multiplicative width.  Every point of the
+       interval eventually exceeds any prescribed threshold.  The logarithmic
+       loss can use any fixed fraction strictly between zero and one,
+       independently of the interval endpoints.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    logpowwin $p |- ( ph -> E. t e. ( 1 (,) +oo ) A. x e. ( t [,) +oo ) A. y e.
+      ( ( A x. x ) [,] ( B x. x ) ) ( T <_ y /\ ( ( y ^c P ) x. ( ( log ` y )
+      ^c D ) ) <_ ( ( ( B ^c P ) x. ( J ^c D ) ) x. ( ( x ^c P ) x. ( ( log ` x
+      ) ^c D ) ) ) ) ) $=
+      ( co cv cle wbr ccxp clog cfv cmul wa cicc wral cpnf cico cdiv cmin caddc
+      c1 cabs cioo wceq id oveq1d raleqdv wcel cr clt crp 1rp rpdivcld resubcld
+      a1i rpred cc0 posdifd mpbid elrpd rpne0d redivcld rpcxpcld recnd readdcld
+      abscld absge0d ltaddrpd lelttrd rpaddcld jca cxr wb rexrd elioopnf mpbird
+      0red syl leabsd xrltle2d ad2antrr ltaddrp2d simplr elicopnf simprd simpld
+      lttrd xrletr2d ledivmuld simpr remulcld elicc2 syl2anc simp2d simp1d 0lt1
+      w3a ltletrd rpmulcld rpgt0d relogcld rplogcld logcxpd rpcnd cxpabsorbcoef
+      divrec2d leidd breqtrd eqbrtrd logled eqbrtrrd rpge0d cxple2ad cxple2negd
+      cxp1d simp3d lemul12ad mulcxpd oveq12d mul4d eqtrd ralrimiva rspcedvdw )
+      AICUAZUBUCZYSHUDTZYSUEUFZGUDTZUGTZFHUDTZJGUDTZUGTBUAZHUDTZUUGUEUFZGUDTZUG
+      TUGTZUBUCZUHZCEUUGUGTZFUUGUGTZUITZUJZBDUAZUKULTZUJUUQBUPUPEUMTZUPUPJUNTZU
+      MTZUDTZIUQUFZUPUOTZEUMTZUOTZUOTZUKULTZUJDUVHUPUKURTZUURUVHUSZUUQBUUSUVIUV
+      KUURUVHUKULUVKUTVAVBAUVHUVJVCZUVHVDVCZUPUVHVEUCZUHZAUVMUVNAUPUVGAUPUPVFVC
+      AVGVJZVKZAUVGAUVCUVFAUUTUVBAUPEUVPKVHZAUPUVAUVQAUPJUVQAJMVKZVIZAUVAAUVAUV
+      TAJUPVEUCZVLUVAVEUCQAJUPUVSUVQVMVNVOVPVQVRZAUVEEAUVEAUVDUPAIAIPVSZWAZUVQV
+      TZAVLUVDUVEAWLZUWDUWEAIUWCWBAUVDUPUWDUVPWCZWDVOKVHZWEZVKZVTZAUPUVGUVQUWIW
+      CZWFAUPWGVCUVLUVOWHAUPUVQWIUPUVHWJWMWKAUUQBUVIAUUGUVIVCZUHZUUMCUUPUWNYSUU
+      PVCZUHZYTUULUWPIUVEYSAIUVEUBUCUWMUWOAIUVEAIUVDUVEPUWDUWEAIPWNUWGWDWOWPUWP
+      UVEUUNYSUWPUVFUUGUBUCUVEUUNUBUCUWPUVFUVHUUGAUVFUVHUBUCUWMUWOAUVFUVHAUVFUV
+      GUVHAUVFUWHVKZUWJUWKAUVFUVCUWQUWBWQAUVGUPUWJUVPWQZXBWOWPUWPUUGVDVCZUVHUUG
+      UBUCZUWPUWMUWSUWTUHZAUWMUWOWRUWPUVMUWMUXAWHAUVMUWMUWOUWKWPZUVHUUGWSWMVNZW
+      TZXCUWPUVEUUGEAUVEVDVCUWMUWOUWEWPUWPUWSUWTUXCXAZAEVFVCUWMUWOKWPZXDVNUWPYS
+      VDVCZUUNYSUBUCZYSUUOUBUCZUWPUWOUXGUXHUXIXLZUWNUWOXEUWPUUNVDVCUUOVDVCUWOUX
+      JWHUWPEUUGUWPEUXFVKUXEXFZUWPFUUGUWPFAFVFVCUWMUWOLWPZVKZUXEXFZUUNUUOYSXGXH
+      VNZXIZXCXCUWPUUDUUOHUDTZJUUIUGTZGUDTZUGTZUUKUBUWPUUAUXQUUCUXSUWPUUAUWPYSH
+      UWPYSUWPUXGUXHUXIUXOXJZUWPVLUUNYSAVLVDVCUWMUWOUWFWPZUXKUYAUWPUUNUWPEUUGUX
+      FUWPUUGUXEUWPVLUPUUGUYBAUPVDVCUWMUWOUVQWPZUXEVLUPVEUCUWPXKVJUWPUPUVHUUGUY
+      CUXBUXEAUVNUWMUWOUWLWPUXDXMZXBVOZXNXOUXPXMVOZAHVDVCUWMUWONWPZVRZVKUWPUXQU
+      WPUUOHUWPFUUGUXLUYEXNUYGVRVKUWPUUCUWPUUBGUWPUUBUWPYSUYFXPZUWPVLUXRUUBUYBU
+      WPJUUIAJVDVCUWMUWOUVSWPZUWPUUIUWPUUGUXEUYDXQZVKZXFUYIUWPUXRUWPJUUIAJVFVCU
+      WMUWOMWPZUYKXNZXOUWPUUGJUDTZUEUFZUXRUUBUBUWPUUGJUYEUYJXRUWPUYOYSUBUCUYPUU
+      BUBUCUWPUYOUUNYSUWPUYOEUMTZUUGUBUCUYOUUNUBUCUWPUYQUUTUYOUGTZUUGUBUWPUYOEU
+      WPUYOUWPUUGJUYEUYJVRZXSUWPEUXFXSUWPEUXFVPYAUWPUYRUUGUPUDTUUGUBUWPUYRUUTUP
+      JUUGUYEAUUTVFVCUWMUWOUVRWPZUYJUYCAUWAUWMUWOQWPUWPUVCUVHUUGAUVCUVHUBUCUWMU
+      WOAUVCUVHAUVCUVGUVHAUVCUWBVKZUWJUWKAUVCUVFVUAUWHWCUWRXBWOWPUXDXCUWPUYRUWP
+      UUTUYOUWPUUTUYTVKUWPUYOUYSVKZXFYBXTUWPUUGUWPUUGUYEXSYJYCYDUWPUYOUUGEVUBUX
+      EUXFXDVNUXPXCUWPUYOYSUYSUYFYEVNYFZXMVOZAGVDVCUWMUWOOWPZVRZVKUWPUXSUWPUXRG
+      UYNVUEVRVKUWPUUAUYHYGUWPUUCVUFYGUWPYSUUOHUYAUWPYSUYFYGUXNUYGAVLHUBUCUWMUW
+      ORWPUWPUXGUXHUXIUXOYKYHUWPGUXRUUBUYNVUDVUEAGVLUBUCUWMUWOSWPVUCYIYLUWPUXTU
+      UEUUHUGTZUUFUUJUGTZUGTUUKUWPUXQVUGUXSVUHUGUWPFUUGHUXMUWPFUXLYGUXEUWPUUGUY
+      EYGUWPHUYGVSYMUWPJUUIGUYJUWPJUYMYGUYLUWPUUIUYKYGUWPGVUEVSYMYNUWPUUEUUHUUF
+      UUJUWPUUEUWPUUEUWPFHUXLUYGVRVKVSUWPUUHUWPUUHUWPUUGHUYEUYGVRVKVSUWPUUFUWPU
+      UFUWPJGUYMVUEVRVKVSUWPUUJUWPUUJUWPUUIGUYKVUEVRVKVSYOYPYCWFYQYQYR $.
+  $}
+
+  ${
+    $d A t u v x y $.  $d B j s y $.  $d B l w y $.  $d B j t u v x y $.
+    $d C j s y $.  $d C l w y $.  $d C j t u v x y $.  $d D j s y $.
+    $d D l w y $.  $d D j t u v x y $.  $d E j s y $.  $d E l w y $.
+    $d E j t u v x y $.  $d F j s $.  $d F j t u v x $.  $d G l w $.  $d G s $.
+    $d I j t u v x $.  $d I n $.  $d K j s y $.  $d K l w y $.  $d K j u y $.
+    $d Q j s y $.  $d Q l w y $.  $d Q j t u v x y $.  $d U j s y $.
+    $d U l w y $.  $d V j s y $.  $d V l w y $.  $d W d h $.  $d W h j $.
+    $d W j s $.  $d W j t u v x $.  $d d h y $.  $d j ph s y $.  $d l ph w y $.
+    $d n ph y $.  $d ph t u x y $.
+    dsregquadwin.i $e |- I = ( d e. RR+ |-> { h e. NN | ( W ` h ) <_ d } ) $.
+    dsregquadwin.w $e |- ( ph -> W : NN --> RR+ ) $.
+    dsregquadwin.f $e |- ( ph -> F : NN --> ( 0 [,) +oo ) ) $.
+    dsregquadwin.v $e |- ( ph -> V e. RR ) $.
+    dsregquadwin.q $e |- ( ph -> Q e. RR+ ) $.
+    dsregquadwin.c $e |- ( ph -> C e. CC ) $.
+    dsregquadwin.u $e |- ( ph -> U e. RR+ ) $.
+    dsregquadwin.ser $e |- ( ( ph /\ s e. CC /\ Q < ( Re ` s ) ) -> seq 1 ( + ,
+      ( j e. NN |-> ( ( F ` j ) / ( ( W ` j ) ^c s ) ) ) ) ~~> ( ( G ` s ) + (
+      C / ( s - Q ) ) ) ) $.
+    dsregquadwin.reg $e |- ( ( ph /\ l e. ( U [,) +oo ) /\ w e. CC ) -> ( ( (
+      Re ` w ) e. ( ( Q - ( 1 / ( l ^c K ) ) ) [,] V ) /\ ( abs ` w ) <_ ( exp
+      ` l ) ) -> ( w e. dom ( CC _D G ) /\ ( abs ` ( G ` w ) ) <_ ( l ^c K ) )
+      ) ) $.
+    dsregquadwin.fi $e |- ( ( ph /\ n e. RR+ ) -> ( I ` n ) e. Fin ) $.
+    dsregquadwin.k $e |- ( ph -> K e. RR+ ) $.
+    dsregquadwin.qv $e |- ( ph -> Q < V ) $.
+    dsregquadwin.d $e |- ( ph -> D e. RR ) $.
+    dsregquadwin.e $e |- ( ph -> E e. RR+ ) $.
+    dsregquadwin.a $e |- ( ph -> A e. RR+ ) $.
+    dsregquadwin.b $e |- ( ph -> B e. RR+ ) $.
+    dsregquadwin.d0 $e |- ( ph -> D <_ 0 ) $.
+    $( In a fixed multiplicative window about every sufficiently large cutoff,
+       the power primitive of a positive Dirichlet counting measure admits a
+       common quadratic model in the pole power.  Every prescribed inverse
+       logarithmic power and positive error coefficient hold uniformly
+       throughout the window.  The residue may be complex.  (Contributed by Zhi
+       Wang, 4-Dec-2026.) $)
+    dsregquadwin $p |- ( ph -> E. v e. ( 1 (,) +oo ) A. x e. ( v [,) +oo ) A. y
+      e. ( ( A x. x ) [,] ( B x. x ) ) ( abs ` ( ( ( y ^c Q ) x. sum_ j e. ( I
+      ` y ) ( ( F ` j ) x. ( 1 - ( ( ( W ` j ) / y ) ^c Q ) ) ) ) - ( ( C / ( Q
+      + Q ) ) x. ( ( y ^c Q ) ^ 2 ) ) ) ) <_ ( E x. ( ( ( x ^c Q ) ^ 2 ) x. ( (
+      log ` x ) ^c D ) ) ) ) $=
+      ( vu vt cv cfv c1 cdiv co ccxp cmin cmul cabs clog cle wbr cpnf cico wral
+      c2 wrex cexp rpred rpcxpcld crp wcel rpdivcld rpmulcld wa adantr cr simpr
+      a1i clt wb elioopnf syl mpbid simpld cc0 rpge0d wceq id oveq1d simplr nfv
+      nfan nfra1 simpl simp-4r elicopnf remulcld syl2anc simprd rsp mpd ltletrd
+      wi lttrd elrpd recnd cc jca cfn fveq2d cn ad2antrr ffvelcdmd rpcnd subcld
+      wf crab mulcld rpne0d divcld eqcomd eqtrd oveq2d mulassd sqvald 3eqtrd ex
+      csu caddc cioo cicc readdcld 1rp 2rp dsregsmlog cxr rexrd halflt1 addge0d
+      logpowwin raleqdv nfcv nfralw w3a simp-4l elicc2 simp1d 0red 0lt1 simpllr
+      ralrimiva eleq1d rspccva ssrab2 breq2d rabbidv rabex fvmpt eleqtrd sseldd
+      wss nnex elrege0 sylib fsumcl addcld rpaddcld subdid dividd mul4d mulcomd
+      divdiv1d divrecd absmuld absidd abscld rplogcld lemul2ad cxpaddd divcan1d
+      mpbird mul12d breqtrd xrletr2d eqbrtrd ralrimia rspcedvdw rexlimdva ) ACV
+      DZRVEZMVDZPVEZVFUXEUAVEZUXCVGVHZJVIVHZVJVHZVKVHZMUUBZHUXCJVIVHZJJJJUUCVHZ
+      VKVHZVGVHZVKVHZVKVHZVJVHZVLVEZUXMOGUXNVIVHZVFVSVGVHZIVIVHZVKVHZVGVHZUXCVM
+      VEZIVIVHZVKVHZVKVHZVNVOZCVBVDZVPVQVHZVRZVBVFVPUUDVHZVTUXMUXLVKVHZHUXNVGVH
+      ZUXMVSWAVHZVKVHZVJVHZVLVEZOBVDZJVIVHZVSWAVHZVUAVMVEZIVIVHZVKVHZVKVHZVNVOZ
+      CFVUAVKVHZGVUAVKVHZUUEVHZVRZBEVDZVPVQVHZVRZEUYNVTZACNDVBJHIJKLMUYEPQRSTUA
+      UBUCUDUEUFUGUIUHUIUJUKULUMUNUOUPUQAOUYDURAUYAUYCAGUXNUTAJJAJUIWBZVUQUUFZW
+      CAUYBIAVFVSVFWDWEZAUUGWLZVSWDWEAUUHWLWFZUQWCWGZWFZUUIAUYMVUPVBUYNAUYKUYNW
+      EZWHZUYMVUPVVEUYMWHZUYKUXCVNVOZUXCUXNVIVHZUYGVKVHZUYDVUAUXNVIVHZVUEVKVHZV
+      KVHZVNVOZWHZCVUKVRZBVCVDZVPVQVHZVRZVCUYNVTZVUPVVEVVSUYMVVEBCVCFGIUXNUYKUY
+      BAFWDWEZVVDUSWIAGWDWEZVVDUTWIAUYBWDWEVVDVVAWIAUXNWJWEZVVDVURWIAIWJWEZVVDU
+      QWIVVEUYKWJWEZVFUYKWMVOZVVEVVDVWDVWEWHZAVVDWKVVEVFUUJWEZVVDVWFWNZAVWGVVDA
+      VFAVFVUTWBZUUKZWIVFUYKWOZWPWQWRUYBVFWMVOVVEUULWLAWSUXNVNVOVVDAJJVUQVUQAJU
+      IWTZVWLUUMWIAIWSVNVOVVDVAWIUUNWIVVFVVRVUPVCUYNVVFVVPUYNWEZWHZVVRVUPVWNVVR
+      WHZVUOVULBVVQVREVVPUYNVUMVVPXAZVULBVUNVVQVWPVUMVVPVPVQVWPXBXCUUOVVFVWMVVR
+      XDVWOVULBVVQVWNVVRBVVFVWMBVVEUYMBAVVDBABXEVVDBXEXFUYMBXEXFVWMBXEXFVVOBVVQ
+      XGXFVWOVUAVVQWEZWHZVUHCVUKVWOVWQCVWNVVRCVVFVWMCVVEUYMCAVVDCACXEVVDCXEXFUY
+      JCUYLXGXFVWMCXEXFVVOCBVVQCVVQUUPVVNCVUKXGUUQXFVWQCXEXFVWRUXCVUKWEZWHZUYTU
+      XMUXTVKVHZVUGVNVWTUYTUXMUXSVKVHZVLVEUXMVLVEZUXTVKVHVXAVWTUYSVXBVLVWTVXBUY
+      SVWTVXBUYOUXMUXRVKVHZVJVHUYSVWTUXMUXLUXRVWTUXMVWTUXMVWTUXCJVWTUXCVWTUXCWJ
+      WEZVUIUXCVNVOZUXCVUJVNVOZVWTVWSVXEVXFVXGUURZVWRVWSWKZVWTVUIWJWEVUJWJWEVWS
+      VXHWNVWTFVUAVWTFVWTAVVTVWTVWRAVWRVWSXHZVWRVWOAVWOVWQXHZAVVDUYMVWMVVRUUSWP
+      WPZUSWPWBVWTVUAWJWEZVVPVUAVNVOZVWTVWQVXMVXNWHZVWOVWQVWSXDZVWTVVPWJWEZVWQV
+      XOWNVWTVXQVFVVPWMVOZVWTVWMVXQVXRWHZVVFVWMVVRVWQVWSXIVWTVWGVWMVXSWNVWTAVWG
+      VXLVWJWPZVFVVPWOWPWQZWRZVVPVUAXJWPWQZWRZXKVWTGVUAVWTGVWTAVWAVXLUTWPWBVYDX
+      KVUIVUJUXCUUTXLWQUVAZVWTWSVFUXCVWTAWSWJWEVXLAUVBWPZVWTAVFWJWEVXLVWIWPZVYE
+      WSVFWMVOVWTUVCWLZVWTVFUYKUXCVYGVWTVWDVWEVWTVVDVWFVWTVWRVVDVXJVWRVWOVVDVXK
+      AVVDUYMVWMVVRXIWPWPVWTVWGVWHVXTVWKWPWQZWRZVYEVWTVWDVWEVYIXMVWTVVGVVMVWTVW
+      SVVNVXIVWTVVOVWSVVNXQVWTVWQVVOVXPVWTVVRVWQVVOXQVWNVVRVWQVWSUVDVVOBVVQXNWP
+      XOVVNCVUKXNWPXOZWRZXPZXRXSZVWTAJWJWEZVXLVUQWPZWCZWBZXTZVWTAUXCWDWEZWHZUXL
+      YAWEVWTAVYTVXLVYNYBWUAUXDUXKMWUANVDZRVEZYCWEZNWDVRZVYTUXDYCWEZAWUEVYTAWUD
+      NWDUNUVEWIAVYTWKZWUDWUFNUXCWDWUBUXCXAZWUCUXDYCWUHWUBUXCRWUHXBYDUVFUVGXLWU
+      AUXEUXDWEZWHZUXFUXJWUJUXFWUJUXFWJWEZWSUXFVNVOZWUJUXFWSVPVQVHZWEWUKWULWHWU
+      JYEWUMUXEPAYEWUMPYJVYTWUIUGYFWUJLVDUAVEZUXCVNVOZLYEYKZYEUXEWUPYEUVOWUJWUO
+      LYEUVHWLWUJUXEUXDWUPWUAWUIWKWUAUXDWUPXAZWUIWUAVYTWUQWUGUCUXCWUNUCVDZVNVOZ
+      LYEYKWUPWDRWURUXCXAZWUSWUOLYEWUTWURUXCWUNVNWUTXBUVIUVJUEWUOLYEUVPUVKUVLWP
+      WIUVMUVNZYGUXFUVQUVRWRXTWUJVFUXIWUJVFAVUSVYTWUIVUTYFYHWUJUXIWUJUXIWUJUXHJ
+      WUJUXGUXCWUJYEWDUXEUAAYEWDUAYJVYTWUIUFYFWVAYGWUAVYTWUIWUGWIWFAVYOVYTWUIVU
+      QYFWCWBXTYIYLUVSWPZVWTHUXQVWTAHYAWEVXLUJWPZVWTUXMUXPVYSVWTJUXOVWTJVWTAJWD
+      WEVXLUIWPZYHZVWTJUXNWVEVWTJJWVEWVEUVTZYLVWTUXOVWTJUXNWVDVWTJJWVDWVDUWAZWG
+      YMYNYLYLZUWBVWTVXDUYRUYOVJVWTVXDUXMHUXMVFUXNVGVHZVKVHZVKVHZVKVHZHWVIVKVHZ
+      UXMUXMVKVHZVKVHZUYRVWTUXRWVKUXMVKVWTUXQWVJHVKVWTUXPWVIUXMVKVWTUXPJJVGVHZU
+      XNVGVHZWVIVWTWVQUXPVWTJJUXNWVEWVEWVFVWTJWVDYMZVWTUXNWVGYMZUWFYOVWTWVPVFUX
+      NVGVWTJWVEWVRUWCXCYPYQYQYQVWTWVLWVNWVMVKVHZWVOVWTWVLUXMHVKVHWVJVKVHZWVTVW
+      TWWAWVLVWTUXMHWVJVYSWVCVWTUXMWVIVYSVWTVFUXNVWTVFVWTAVUSVXLVUTWPYHWVFWVSYN
+      ZYLYRYOVWTUXMHUXMWVIVYSWVCVYSWWBUWDYPVWTWVNWVMVWTUXMUXMVYSVYSYLZVWTHWVIWV
+      CWWBYLUWEYPVWTWVOUYPWVNVKVHUYRVWTWVMUYPWVNVKVWTUYPWVMVWTHUXNWVCWVFWVSUWGY
+      OXCVWTWVNUYQUYPVKVWTUYQWVNVWTUXMVYSYSYOYQYPYTYQYPYOYDVWTUXMUXSVYSVWTUXLUX
+      RWVBWVHYIZUWHVWTVXCUXMUXTVKVWTUXMVYRVWTUXMVYQWTZUWIXCYTVWTVXAUYEVVIVKVHZV
+      UGVWTVXAUXMUYIVKVHZWWFVNVWTUXTUYIUXMVWTUXSWWDUWJVWTUXMUYHVYRVWTUYEUYGVWTU
+      YEVWTAUYEWDWEVXLVVCWPZWBZVWTUYGVWTUYFIVWTUXCVYEVYMUWKVWTAVWCVXLUQWPZWCZWB
+      ZXKXKVYRWWEVWTUXCUYLWEZUYJVWTWWMVXEVVGWHZVWTVXEVVGVYEVYLYBVWTVWDWWMWWNWNV
+      YJUYKUXCXJWPUWOVWTUYMWWMUYJXQVWTVWRUYMVXJVVEUYMVWMVVRVWQXIWPUYJCUYLXNWPXO
+      UWLVWTWWGUYEWVNUYGVKVHZVKVHZWWFVWTWWGWVNUYHVKVHZWWPVWTWWQWWGVWTUXMUXMUYHV
+      YSVYSVWTUYEUYGVWTUYEWWHYHZVWTUYGWWKYHZYLYRYOVWTWVNUYEUYGWWCWWRWWSUWPYPVWT
+      WWOVVIUYEVKVWTWVNVVHUYGVKVWTVVHWVNVWTUXCJJVWTUXCVYNYHVWTUXCVYNYMWVEWVEUWM
+      YOXCYQYPUWQVWTWWFUYEVVLVKVHZVUGVNVWTVVIVVLUYEVWTVVHUYGVWTVVHVWTUXCUXNVYNV
+      WTAVWBVXLVURWPZWCWBWWLXKVWTUYDVVKVWTUYDVWTAUYDWDWEVXLVVBWPZWBVWTVVJVUEVWT
+      VVJVWTVUAUXNVWTVUAVYDVWTWSVFVUAVYFVYGVYDVYHVWTVFVVPVUAVYGVYBVYDVWTVXQVXRV
+      YAXMVWTVXMVXNVYCXMXPZXRXSZWXAWCZWBVWTVUEVWTVUDIVWTVUAVYDWXCUWKWWJWCZWBXKX
+      KWWIVWTUYEWWHWTVWTVVGVVMVYKXMUWLVWTWWTUYEUYDVKVHZVVKVKVHZOVVKVKVHVUGVWTWX
+      HWWTVWTUYEUYDVVKWWRVWTUYDWXBYHZVWTVVJVUEVWTVVJWXEYHVWTVUEWXFYHYLYRYOVWTWX
+      GOVVKVKVWTOUYDVWTOVWTAOWDWEVXLURWPYHWXIVWTUYDWXBYMUWNXCVWTVVKVUFOVKVWTVVJ
+      VUCVUEVKVWTVVJVUBVUBVKVHZVUCVWTVUAJJVWTVUAWXDYHVWTVUAWXDYMWVEWVEUWMVWTVUC
+      WXJVWTVUBVWTVUBVWTVUBVWTVUAJWXDVYPWCWBXTYSYOYPXCYQYTUWQUWRUWSUWTUWTUXAUUA
+      UXBXOUUAUXBXO $.
+  $}
+
+  ${
+    cxpwinpt.x $e |- ( ph -> X e. RR+ ) $.
+    cxpwinpt.h $e |- ( ph -> H e. RR+ ) $.
+    cxpwinpt.a $e |- ( ph -> A e. RR+ ) $.
+    cxpwinpt.b $e |- ( ph -> B e. RR ) $.
+    cxpwinpt.s $e |- ( ph -> S e. ( A [,] B ) ) $.
+    $( Convert any point of a relative power interval to a cutoff in the
+       corresponding multiplicative window.  The recovered cutoff has exactly
+       the prescribed relative power.  The scale may lie at either endpoint of
+       the interval.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    cxpwinpt $p |- ( ph -> ( ( ( S ^c ( 1 / H ) ) x. X ) e. ( ( ( A ^c ( 1 / H
+      ) ) x. X ) [,] ( ( B ^c ( 1 / H ) ) x. X ) ) /\ ( ( ( S ^c ( 1 / H ) ) x.
+      X ) ^c H ) = ( S x. ( X ^c H ) ) ) ) $=
+      ( c1 co ccxp cmul wcel cr cle rpred rpge0d cdiv cicc wceq wbr w3a syl2anc
+      wb elicc2 mpbid simp1d cc0 rpgt0d simp2d ltletrd elrpd crp 1rp a1i rpne0d
+      0red redivcld rpcxpcld remulcld divge0d cxple2ad simp3d 3jca mpbird rpcnd
+      lemul1ad mulcxpd cxpmuld eqcomd recid2d oveq2d cxp1d 3eqtrd oveq1d eqtrd
+      jca ) ADLEUAMZNMZFOMZBWANMZFOMZCWANMZFOMZUBMPZWCENMZDFENMZOMZUCAWHWCQPZWE
+      WCRUDZWCWGRUDZUEZAWLWMWNAWBFAWBADWAADADQPZBDRUDZDCRUDZADBCUBMPZWPWQWRUEZK
+      ABQPCQPWSWTUGABISZJBCDUHUFUIZUJZAUKBDAUTZXAXCABIULAWPWQWRXBUMZUNUOZALEALL
+      UPPAUQURZSZAEHSAEHUSZVAZVBZSZAFGSZVCAWDWBFAWDABWAIXJVBSZXLXMAFGTZABDWAXAA
+      BITXCXJALEXHHALXGTVDZXEVEVJAWBWFFXLAWFACWAACJAUKDCXDXCJADXFULAWPWQWRXBVFZ
+      UNUOXJVBSZXMXOADCWAXCADXFTJXJXPXQVEVJVGAWEQPWGQPWHWOUGAWDFXNXMVCAWFFXRXMV
+      CWEWGWCUHUFVHAWIWBENMZWJOMWKAWBFEXLAWBXKTXMXOAEHVIZVKAXSDWJOAXSDWAEOMZNMZ
+      DLNMDAYBXSADWAEXFXJXTVLVMAYALDNAEXTXIVNVOADADXFVIVPVQVRVSVT $.
+  $}
+
+  ${
+    $d D u $.  $d E u $.  $d F u $.  $d H b i $.  $d H i k $.  $d H k u $.
+    $d H z $.  $d I b $.  $d I k u $.  $d I z $.  $d J u $.  $d J z $.
+    $d K u $.  $d M u $.  $d N b i $.  $d N i k $.  $d R b i $.  $d R i k $.
+    $d R k u $.  $d R z $.  $d T u $.  $d W b i $.  $d W i k $.  $d W k u $.
+    $d X b i $.  $d X i k $.  $d X k u $.  $d X z $.  $d b ph $.  $d k ph u $.
+    $d ph z $.
+    fsumcutwin.x $e |- ( ph -> X e. RR+ ) $.
+    fsumcutwin.h $e |- ( ph -> H e. RR+ ) $.
+    fsumcutwin.j $e |- ( ph -> J e. RR+ ) $.
+    fsumcutwin.r $e |- ( ph -> R e. RR+ ) $.
+    fsumcutwin.t $e |- ( ph -> T e. RR ) $.
+    fsumcutwin.k $e |- ( ph -> K e. RR ) $.
+    fsumcutwin.d $e |- ( ph -> D e. RR ) $.
+    fsumcutwin.e $e |- ( ph -> E e. RR ) $.
+    fsumcutwin.m $e |- ( ph -> M e. RR ) $.
+    fsumcutwin.j1 $e |- ( ph -> J < 1 ) $.
+    fsumcutwin.rj $e |- ( ph -> R <_ J ) $.
+    fsumcutwin.w $e |- ( ph -> W : N --> ( 0 [,) +oo ) ) $.
+    fsumcutwin.f $e |- ( ph -> F : N --> ( 0 [,) +oo ) ) $.
+    fsumcutwin.i $e |- ( ( ph /\ b e. RR+ ) -> ( I ` b ) = { i e. N | ( W ` i )
+      <_ b } ) $.
+    fsumcutwin.fi $e |- ( ( ph /\ z e. ( ( ( ( 1 - J ) ^c ( 1 / H ) ) x. X )
+      [,] ( ( ( 1 + J ) ^c ( 1 / H ) ) x. X ) ) ) -> ( I ` z ) e. Fin ) $.
+    fsumcutwin.err $e |- ( ( ph /\ u e. ( ( ( ( 1 - J ) ^c ( 1 / H ) ) x. X )
+      [,] ( ( ( 1 + J ) ^c ( 1 / H ) ) x. X ) ) ) -> ( ( ( ( u ^c H ) x. sum_ k
+      e. ( I ` u ) ( ( F ` k ) x. ( 1 - ( ( ( W ` k ) / u ) ^c H ) ) ) ) - ( (
+      ( T x. ( ( u ^c H ) ^ 2 ) ) + ( K x. ( u ^c H ) ) ) + D ) ) <_ E /\ ( ( (
+      ( T x. ( ( u ^c H ) ^ 2 ) ) + ( K x. ( u ^c H ) ) ) + D ) - ( ( u ^c H )
+      x. sum_ k e. ( I ` u ) ( ( F ` k ) x. ( 1 - ( ( ( W ` k ) / u ) ^c H ) )
+      ) ) ) <_ M ) ) $.
+    $( A quadratic model for the power primitive throughout a multiplicative
+       window bounds the sharp count at its center.  Every relative spacing up
+       to the window margin is available.  The error is the curvature times the
+       spacing plus the sum of the two one-sided observation errors divided by
+       that spacing.  No continuity of the count is required.  (Contributed by
+       Zhi Wang, 4-Dec-2026.) $)
+    fsumcutwin $p |- ( ph -> ( abs ` ( sum_ k e. ( I ` X ) ( F ` k ) - ( ( ( T
+      + T ) x. ( X ^c H ) ) + K ) ) ) <_ ( ( T x. ( R x. ( X ^c H ) ) ) + ( ( M
+      + E ) / ( R x. ( X ^c H ) ) ) ) ) $=
+      ( cfv cv csu caddc co ccxp cmul cmin cabs cle wbr crab cdiv wceq crp wral
+      wcel ralrimiva fveq2d rabbidv eqeq12d rspccva syl2anc sumeq1d recnd rpred
+      id breq2d rpcxpcld adddid adddird eqcomd eqtrd oveq1d oveq12d c1 eqid 1rp
+      a1i resubcld clt cc0 lelttrd posdifd mpbid elrpd rpne0d redivcld rpmulcld
+      rpaddcld cicc readdcld cr w3a lesub2d 0red rpcnd subid1d breqtrd ltaddrpd
+      rpge0d xrltle2d xrletr2d wb elicc2 mpbird cxpwinpt simprd subdird mullidd
+      3jca 3eqtrd oveq2d mulcld nncand cfn simpld eqeltrrd c2 cexp wa sumeq12dv
+      adantr breq1d anbi12d leadd2dd pncan2d eleq1d divcld fsumcuterr eqbrtrd
+      1cxpd ) ARLUPZHUQZJUPZHURZFFUSUTRKVAUTZVBUTZNUSUTZVCUTZVDUPGUQQUPZRVEVFZG
+      PVGZUUJHURZFUULUULUSUTVBUTZNUSUTZVCUTZVDUPFEUULVBUTZVBUTOIUSUTUVCVHUTUSUT
+      VEAUUOUVBVDAUUKUUSUUNUVAVCAUUHUURUUJHASUQZLUPZUUPUVDVEVFZGPVGZVIZSVJVKZRV
+      JVLUUHUURVIZAUVHSVJUMVMZTUVHUVJSRVJUVDRVIZUVEUUHUVGUURUVLUVDRLUVLWBZVNUVL
+      UVFUUQGPUVLUVDRUUPVEUVMWCVOVPVQVRZVSAUUMUUTNUSAUUTUUMAUUTFUULVBUTZUVOUSUT
+      ZUUMAFUULUULAFUDVTZAUULAUULARKTAKUAWAZWDZWAVTZUVTWEAUUMUVPAFFUULUVQUVQUVT
+      WFWGWHWGWIWJVNAUUPWKEVCUTZWKKVHUTZVAUTZRVBUTZVEVFZGPVGZUURUUPWKEUSUTZUWBV
+      AUTZRVBUTZVEVFZGPVGZDUWDKVAUTZUWDLUPZUUJWKUUIQUPZUWDVHUTZKVAUTZVCUTZVBUTZ
+      HURZVBUTZUULUUHUUJWKUWNRVHUTZKVAUTZVCUTZVBUTZHURZVBUTZUWIKVAUTZUWILUPZUUJ
+      WKUWNUWIVHUTZKVAUTZVCUTZVBUTZHURZVBUTZFGGHIJUVCKPNOQUWDRUWIGUWFWLUURWLUWK
+      WLAUWCRAUWAUWBAUWAAWKEAWKWKVJVLAWMWNZWAZAEUCWAZWOZAEWKWPVFWQUWAWPVFAEMWKU
+      XQAMUBWAZUXPUJUIWRAEWKUXQUXPWSWTXAAWKKUXPUVRAKUAXBZXCZWDTXDZTAUWHRAUWGUWB
+      AWKEUXOUCXEUYAWDTXDZUAAEUULUCUVSXDUDUEUFUGUHAUULUWLVCUTUULUULUVCVCUTZVCUT
+      UVCAUWLUYDUULVCAUWLUWAUULVBUTZWKUULVBUTZUVCVCUTUYDAUWDWKMVCUTZUWBVAUTRVBU
+      TWKMUSUTZUWBVAUTRVBUTXFUTZVLZUWLUYEVIZAUYGUYHUWAKRTUAAUYGAWKMUXPUXSWOZAMW
+      KWPVFWQUYGWPVFUIAMWKUXSUXPWSWTXAZAWKMUXPUXSXGZAUWAUYGUYHXFUTZVLZUWAXHVLZU
+      YGUWAVEVFZUWAUYHVEVFZXIZAUYQUYRUYSUXRAEMVEVFUYRUJAEMWKUXQUXSUXPXJWTAUWAWK
+      UYHAUWAWKWQVCUTZWKVEAWQEVEVFUWAVUAVEVFAEUCXPAWQEWKAXKZUXQUXPXJWTAWKAWKUXO
+      XLZXMZXNAWKUYHAWKMUXPUBXOXQZXRYFAUYGXHVLZUYHXHVLZUYPUYTXSUYLUYNUYGUYHUWAX
+      TVRYAYBZYCAWKEUULVUCAEUCXLZUVTYDAUYFUULUVCVCAUULUVTYEZWIYGYHAUULUVCUVTAEU
+      ULVUIUVTYIZYJWHAUXGUULVCUTUULUVCUSUTZUULVCUTUVCAUXGVULUULVCAUXGUWGUULVBUT
+      ZUYFUVCUSUTVULAUWIUYIVLZUXGVUMVIZAUYGUYHUWGKRTUAUYMUYNAUWGUYOVLZUWGXHVLZU
+      YGUWGVEVFZUWGUYHVEVFZXIZAVUQVURVUSAWKEUXPUXQXGAUYGWKUWGAUYGVUAWKVEAWQMVEV
+      FUYGVUAVEVFAMUBXPAWQMWKVUBUXSUXPXJWTVUDXNZAWKUWGAWKEUXPUCXOXQXRAEMWKUXQUX
+      SUXPUJUUAYFAVUFVUGVUPVUTXSUYLUYNUYGUYHUWGXTVRYAYBZYCAWKEUULVUCVUIUVTWFAUY
+      FUULUVCUSVUJWIYGWIAUULUVCUVTVUKUUBWHAUXHUWKYKAUVIUWIVJVLUXHUWKVIZUVKUYCUV
+      HVVCSUWIVJUVDUWIVIZUVEUXHUVGUWKVVDUVDUWILVVDWBZVNVVDUVFUWJGPVVDUVDUWIUUPV
+      EVVEWCVOVPVQVRZABUQZLUPZYKVLZBUYIVKVUNUXHYKVLZAVVIBUYIUNVMAVUNVUOVVBYLZVV
+      IVVJBUWIUYIVVGUWIVIZVVHUXHYKVVLVVGUWILVVLWBVNUUCVQVRYMUKULAUWSUWFUWRHURUW
+      LVBAUWMUWFUWRHAUVIUWDVJVLUWMUWFVIZUVKUYBUVHVVMSUWDVJUVDUWDVIZUVEUWMUVGUWF
+      VVNUVDUWDLVVNWBZVNVVNUVFUWEGPVVNUVDUWDUUPVEVVOWCVOVPVQVRVSYHAUXEUURUXDHUR
+      UULVBAUUHUURUXDHUVNVSYHAUXMUWKUXLHURUXGVBAUXHUWKUXLHVVFVSYHAUWTFUWLYNYOUT
+      ZVBUTZNUWLVBUTZUSUTZDUSUTZVCUTZIVEVFZVVTUWTVCUTZOVEVFZACUQZKVAUTZVWELUPZU
+      UJWKUWNVWEVHUTZKVAUTZVCUTZVBUTZHURZVBUTZFVWFYNYOUTZVBUTZNVWFVBUTZUSUTZDUS
+      UTZVCUTZIVEVFZVWRVWMVCUTZOVEVFZYPZCUYIVKZUYJVWBVWDYPZAVXCCUYIUOVMZAUYJUYK
+      VUHYLVXCVXECUWDUYIVWEUWDVIZVWTVWBVXBVWDVXGVWSVWAIVEVXGVWMUWTVWRVVTVCVXGVW
+      FUWLVWLUWSVBVXGVWEUWDKVAVXGWBZWIZVXGVWGUWMVWKUWRHVXGVWEUWDLVXHVNVXGVWKUWR
+      VIUUIVWGVLZVXGVWJUWQUUJVBVXGVWIUWPWKVCVXGVWHUWOKVAVXGVWEUWDUWNVHVXHYHWIYH
+      YHYRYQWJZVXGVWQVVSDUSVXGVWOVVQVWPVVRUSVXGVWNVVPFVBVXGVWFUWLYNYOVXIWIYHVXG
+      VWFUWLNVBVXIYHWJWIZWJYSVXGVXAVWCOVEVXGVWRVVTVWMUWTVCVXLVXKWJYSYTVQVRYLAUX
+      FFUULYNYOUTZVBUTZNUULVBUTZUSUTZDUSUTZVCUTZIVEVFZVXQUXFVCUTZOVEVFZAVXDRUYI
+      VLVXSVYAYPZVXFAWKUWBVAUTZRVBUTZRUYIAVYDWKRVBUTRAVYCWKRVBAUWBAWKKVUCAKUAXL
+      UXTUUDUUGWIARARTXLYEWHAVYDUYIVLVYDKVAUTUYFVIAUYGUYHWKKRTUAUYMUYNAWKUYOVLZ
+      WKXHVLZUYGWKVEVFZWKUYHVEVFZXIZAVYFVYGVYHUXPVVAVUEYFAVUFVUGVYEVYIXSUYLUYNU
+      YGUYHWKXTVRYAYBYLYMVXCVYBCRUYIVWERVIZVWTVXSVXBVYAVYJVWSVXRIVEVYJVWMUXFVWR
+      VXQVCVYJVWFUULVWLUXEVBVYJVWERKVAVYJWBZWIZVYJVWGUUHVWKUXDHVYJVWERLVYKVNVYJ
+      VWKUXDVIVXJVYJVWJUXCUUJVBVYJVWIUXBWKVCVYJVWHUXAKVAVYJVWERUWNVHVYKYHWIYHYH
+      YRYQWJZVYJVWQVXPDUSVYJVWOVXNVWPVXOUSVYJVWNVXMFVBVYJVWFUULYNYOVYLWIYHVYJVW
+      FUULNVBVYLYHWJWIZWJYSVYJVXAVXTOVEVYJVWRVXQVWMUXFVCVYNVYMWJYSYTVQVRYCAUXNF
+      UXGYNYOUTZVBUTZNUXGVBUTZUSUTZDUSUTZVCUTZIVEVFZVYSUXNVCUTZOVEVFZAVXDVUNWUA
+      WUCYPZVXFVVKVXCWUDCUWIUYIVWEUWIVIZVWTWUAVXBWUCWUEVWSVYTIVEWUEVWMUXNVWRVYS
+      VCWUEVWFUXGVWLUXMVBWUEVWEUWIKVAWUEWBZWIZWUEVWGUXHVWKUXLHWUEVWEUWILWUFVNWU
+      EVWKUXLVIVXJWUEVWJUXKUUJVBWUEVWIUXJWKVCWUEVWHUXIKVAWUEVWEUWIUWNVHWUFYHWIY
+      HYHYRYQWJZWUEVWQVYRDUSWUEVWOVYPVWPVYQUSWUEVWNVYOFVBWUEVWFUXGYNYOWUGWIYHWU
+      EVWFUXGNVBWUGYHWJWIZWJYSWUEVXAWUBOVEWUEVWRVYSVWMUXNVCWUIWUHWJYSYTVQVRYLUU
+      EUUF $.
+  $}
+
+  ${
+    $d C b j r t x y $.  $d C j k r t x y z $.  $d C l w y $.  $d C j s y $.
+    $d C k r t v x $.  $d D b j r t x y $.  $d D j k r t x y z $.
+    $d D l w y $.  $d D j s y $.  $d D k r t v x $.  $d E b j r t x y $.
+    $d E j k r t x y z $.  $d E l w y $.  $d E j s y $.  $d E k r t v x $.
+    $d F b j r t x y $.  $d F j k r t x y z $.  $d F j s y $.
+    $d F k r t v x $.  $d G l w $.  $d G s $.  $d I b j r t x y $.
+    $d I j k r t x y z $.  $d I n y z $.  $d I k r t v x $.
+    $d J b j r t x y $.  $d J j k r t x y z $.  $d J l w y $.  $d J j s y $.
+    $d J k r t v x $.  $d K j s y $.  $d K l w y $.  $d Q b h j r x y $.
+    $d Q h j k r x y z $.  $d Q l w y $.  $d Q j s y $.  $d Q b j r t x y $.
+    $d Q k r t v x $.  $d U j s y $.  $d U l w y $.  $d V j s y $.
+    $d V l w y $.  $d W b d h y $.  $d W b h j r x y $.  $d W h j k r x y z $.
+    $d W j s y $.  $d W b j r t x y $.  $d b j ph r t x y $.  $d d h y z $.
+    $d k ph r t x y z $.  $d l ph w y $.  $d m ph $.  $d n ph y z $.
+    $d ph s y $.
+    dsregsharp.i $e |- I = ( d e. RR+ |-> { h e. NN | ( W ` h ) <_ d } ) $.
+    dsregsharp.w $e |- ( ph -> W : NN --> RR+ ) $.
+    dsregsharp.f $e |- ( ph -> F : NN --> ( 0 [,) +oo ) ) $.
+    dsregsharp.v $e |- ( ph -> V e. RR ) $.
+    dsregsharp.q $e |- ( ph -> Q e. RR+ ) $.
+    dsregsharp.c $e |- ( ph -> C e. RR ) $.
+    dsregsharp.u $e |- ( ph -> U e. RR+ ) $.
+    dsregsharp.ser $e |- ( ( ph /\ s e. CC /\ Q < ( Re ` s ) ) -> seq 1 ( + , (
+      j e. NN |-> ( ( F ` j ) / ( ( W ` j ) ^c s ) ) ) ) ~~> ( ( G ` s ) + ( C
+      / ( s - Q ) ) ) ) $.
+    dsregsharp.reg $e |- ( ( ph /\ l e. ( U [,) +oo ) /\ w e. CC ) -> ( ( ( Re
+      ` w ) e. ( ( Q - ( 1 / ( l ^c K ) ) ) [,] V ) /\ ( abs ` w ) <_ ( exp ` l
+      ) ) -> ( w e. dom ( CC _D G ) /\ ( abs ` ( G ` w ) ) <_ ( l ^c K ) ) ) )
+      $.
+    dsregsharp.fi $e |- ( ( ph /\ n e. RR+ ) -> ( I ` n ) e. Fin ) $.
+    dsregsharp.k $e |- ( ph -> K e. RR+ ) $.
+    dsregsharp.qv $e |- ( ph -> Q < V ) $.
+    dsregsharp.d $e |- ( ph -> D e. RR ) $.
+    dsregsharp.e $e |- ( ph -> E e. RR+ ) $.
+    dsregsharp.d0 $e |- ( ph -> D <_ 0 ) $.
+    dsregsharp.j $e |- ( ph -> J e. RR+ ) $.
+    dsregsharp.j1 $e |- ( ph -> J < 1 ) $.
+    $( A regularized Dirichlet series of a positive measure controls its sharp
+       count at all sufficiently large cutoffs and every relative power spacing
+       in a prescribed margin.  The curvature cost grows in proportion to the
+       spacing and the observational error decreases in inverse proportion.
+       The pole, residue, margin and logarithmic precision are independent.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    dsregsharp $p |- ( ph -> E. v e. ( 1 (,) +oo ) A. x e. ( v [,) +oo ) A. r
+      e. ( 0 (,] J ) ( abs ` ( sum_ k e. ( I ` x ) ( F ` k ) - ( ( C / Q ) x. (
+      x ^c Q ) ) ) ) <_ ( ( ( C / ( Q + Q ) ) x. ( r x. ( x ^c Q ) ) ) + ( ( (
+      E x. ( ( ( x ^c Q ) ^ 2 ) x. ( ( log ` x ) ^c D ) ) ) + ( E x. ( ( ( x ^c
+      Q ) ^ 2 ) x. ( ( log ` x ) ^c D ) ) ) ) / ( r x. ( x ^c Q ) ) ) ) ) $=
+      ( vy vt vz vb vm cv ccxp co cfv c1 cdiv cmin cmul csu caddc cexp cabs cle
+      wbr wral cpnf cico wrex cc0 recnd crp wcel a1i rpred resubcld mpbid elrpd
+      c2 clt rpne0d redivcld rpcxpcld rpaddcld wa wceq id oveq1d simplr nfv syl
+      nfan rpcnd divcld addcld simp-4r cxr simpld simprd ltletrd mulcld addridd
+      cr wb 2timesd eqcomd oveq2d eqtrd 3eqtrd fveq2d w3a syl2anc simp1d simp2d
+      cn simpr remulcld wf jca crab cfn adantr ad2antrr oveq12d eqbrtrd posdifd
+      clog cicc cioo cioc 1rp dsregquadwin raleqdv nfra1 simp-4l rexrd elioopnf
+      cc elicopnf 0red 0lt1 lttrd 2rp mulcomd divdiv1d divcan2d elioc2 readdcld
+      0xr resqcld rplogcld simp3d rpge0d elrege0 sylibr ssrdv fssd simpl breq2d
+      ex rabbidv nnex rabex fvmpt ralrimiva elicc2 rpgt0d eleq1d rspccva mul02d
+      rpmulcld ssrab2 eleqtrd sseldd ffvelcdmd rpdivcld fsumrecl leabsd cbvsumv
+      wss sylib simpllr wi rsp mpd sumeq12dv breq1d eqbrtrrd abssubd fsumcutwin
+      xrletr2d ralrimia rspcedvdw rexlimdva ) AVBVGZGVHVIZUXJPVJZJVGZNVJZVKUXMT
+      VJZUXJVLVIZGVHVIZVMVIZVNVIZJVOZVNVIZEGGVPVIZVLVIZUXKWNVQVIZVNVIZVMVIZVRVJ
+      ZMBVGZGVHVIZWNVQVIZUYHUUBVJZFVHVIZVNVIZVNVIZVSVTZVBVKQVMVIZVKGVLVIZVHVIZU
+      YHVNVIZVKQVPVIZUYQVHVIZUYHVNVIZUUCVIZWAZBVCVGZWBWCVIZWAZVCVKWBUUDVIZWDUYH
+      PVJKVGZNVJZKVOZEGVLVIZUYIVNVIZVMVIZVRVJZUYCUBVGZUYIVNVIZVNVIUYNUYNVPVIVUQ
+      VLVIVPVIZVSVTZUBWEQUUEVIZWAZBDVGZWBWCVIZWAZDVUHWDZABVBCVCUYRVUAEFGHIJLMNO
+      PRSTUAUCUDUEUFUGUHUIAEUJWFZUKULUMUNUOUPUQURAUYPUYQAUYPAVKQAVKVKWGWHAUUFWI
+      ZWJZAQUTWJZWKAQVKWOVTZWEUYPWOVTVAAQVKVVIVVHUUAWLWMAVKGVVHAGUIWJZAGUIWPWQZ
+      WRZAUYTUYQAVKQVVGUTWSVVLWRZUSUUGAVUGVVEVCVUHAVUEVUHWHZWTZVUGVVEVVPVUGWTZV
+      VDVVABVUFWADVUEVUHVVBVUEXAZVVABVVCVUFVVRVVBVUEWBWCVVRXBXCUUHAVVOVUGXDVVQV
+      VABVUFVVPVUGBAVVOBABXEVVOBXEXGVUDBVUFUUIXGVVQUYHVUFWHZWTZVUSUBVUTVVTVUPVU
+      TWHZWTZVUKUYCUYCVPVIZUYIVNVIZWEVPVIZVMVIZVRVJVUOVURVSVWBVWFVUNVRVWBVWEVUM
+      VUKVMVWBVWEVWDVUMVWBVWDVWBVWCUYIVWBUYCUYCVWBEUYBVWBAEUUMWHZAVVOVUGVVSVWAU
+      UJZVVFXFZVWBUYBVWBGGVWBAGWGWHZVWHUIXFZVWKWSZXHVWBUYBVWLWPZXIZVWNXJVWBUYIV
+      WBUYHGVWBUYHVWBUYHXRWHZVUEUYHVSVTZVWBVVSVWOVWPWTZVVQVVSVWAXDVWBVUEXRWHZVV
+      SVWQXSVWBVWRVKVUEWOVTZVWBVVOVWRVWSWTZAVVOVUGVVSVWAXKVWBVKXLWHZVVOVWTXSVWB
+      AVXAVWHAVKVVHUUKXFVKVUEUULXFWLZXMZVUEUYHUUNXFWLZXMZVWBWEVKUYHVWBAWEXRWHZV
+      WHAUUOZXFZVWBAVKXRWHZVWHVVHXFZVXEWEVKWOVTVWBUUPWIVWBVKVUEUYHVXJVXCVXEVWBV
+      WRVWSVXBXNVWBVWOVWPVXDXNXOZUUQWMZVWBAGXRWHZVWHVVKXFZWRZXHXPXQVWBVWCVULUYI
+      VNVWBVWCWNUYCVNVIZWNVULWNVLVIZVNVIVULVWBVXPVWCVWBUYCVWNXTYAVWBUYCVXQWNVNV
+      WBUYCEWNGVNVIZVLVIZVXQVWBUYBVXREVLVWBVXRUYBVWBGVWBGVWKXHZXTYAYBVWBVXSEGWN
+      VNVIZVLVIZVXQVWBVXRVYAEVLVWBWNGVWBWNVWBAWNWGWHZVWHVYCAUURWIXFZXHZVXTUUSYB
+      VWBVXQVYBVWBEGWNVWIVXTVYEVWBGVWKWPZVWBWNVYDWPZUUTYAYCYCYBVWBVULWNVWBEGVWI
+      VXTVYFXIVYEVYGUVAYDXCYCYBYEVWBVDVDWEVUPUYCIKUYNNGPQWEUYNYJTUYHVEVXLVWKVWB
+      AQWGWHVWHUTXFVWBVUPVWBVUPXRWHZWEVUPWOVTZVUPQVSVTZVWBVWAVYHVYIVYJYFZVVTVWA
+      YKVWBWEXLWHZQXRWHZVWAVYKXSVYLVWBUVDWIVWBAVYMVWHVVIXFWEQVUPUVBYGWLZYHVWBVY
+      HVYIVYJVYNYIWMVWBEUYBVWBAEXRWHZVWHUJXFVWBGGVXNVXNUVCVWMWQVXHVXHVWBMUYMVWB
+      MVWBAMWGWHVWHURXFWJVWBUYJUYLVWBUYIVWBUYIVXOWJUVEVWBUYLVWBUYKFVWBUYHVXEVXK
+      UVFVWBAFXRWHVWHUQXFWRWJYLYLZVYPVWBAVVJVWHVAXFVWBVYHVYIVYJVYNUVGVWBAYJWEWB
+      WCVIZTYMVWHAYJWGVYQTUFAVFWGVYQAVFVGZWGWHZVYRVYQWHZAVYSWTZVYRXRWHZWEVYRVSV
+      TZWTVYTWUAWUBWUCWUAVYRAVYSYKZWJWUAVYRWUDUVHYNVYRUVIUVJUVOUVKUVLXFVWBAYJVY
+      QNYMZVWHUGXFVWBVEVGZWGWHZWTZAWUGWTZWUFPVJIVGTVJZWUFVSVTZIYJYOZXAZWUHAWUGW
+      UHVWBAVWBWUGUVMVWHXFVWBWUGYKYNWUIWUGWUMAWUGYKUCWUFWUJUCVGZVSVTZIYJYOZWULW
+      GPWUNWUFXAZWUOWUKIYJWUQWUNWUFWUJVSWUQXBUVNUVPUEWUKIYJUVQUVRUVSXFXFVWBVDVG
+      ZVUCWHZWTZLVGZPVJZYPWHZLWGWAZWURWGWHZWURPVJZYPWHZWUTAWVDWUTVWBAVWBWUSUVMV
+      WHXFZAWVCLWGUNUVTZXFWUTWURWUTWURXRWHZUYSWURVSVTZWURVUBVSVTZWUTWUSWVJWVKWV
+      LYFZVWBWUSYKZWUTUYSXRWHVUBXRWHWUSWVMXSWUTUYRUYHWUTUYRWUTAUYRWGWHWVHVVMXFZ
+      WJWUTUYHVWBUYHWGWHWUSVXLYQZWJZYLZWUTVUAUYHWUTVUAWUTAVUAWGWHWVHVVNXFWJWVQY
+      LUYSVUBWURUWAYGWLZYHZWUTWEUYSWURWUTAVXFWVHVXGXFZWVRWVTWUTUYSWUTUYRUYHWVOW
+      VPUWFUWBWUTWVJWVKWVLWVSYIXOWMZWVCWVGLWURWGWVAWURXAZWVBWVFYPWWCWVAWURPWWCX
+      BYEUWCUWDZYGWUTWURGVHVIZWVFVUJVKVUITVJZWURVLVIZGVHVIZVMVIZVNVIZKVOZVNVIZU
+      YCWWEWNVQVIZVNVIZWEWWEVNVIZVPVIZWEVPVIZVMVIZUYNVSVTWWQWWLVMVIZUYNVSVTWUTW
+      WRWWLWWNVMVIZUYNVSWUTWWQWWNWWLVMWUTWWQWWPWWNWEVPVIWWNWUTWWPWUTWWNWWOWUTUY
+      CWWMWUTEUYBWUTAVWGWVHVVFXFWUTGGWUTGWUTAVWJWVHUIXFZXHZWXBXJWUTUYBWUTGGWXAW
+      XAWSZWPZXIWUTWWMWUTWWEWUTWWEWUTWURGWWBWUTAVXMWVHVVKXFWRZWJUVEZWFXPZWUTWEW
+      WEWUTWEWWAWFWUTWWEWXEXHZXPXJXQWUTWWOWEWWNVPWUTWWEWXHUWEYBWUTWWNWXGXQYDZYB
+      WUTWWTWWTVRVJZUYNWUTWWTWUTWWLWWNWUTAWVEWTZWWLXRWHWUTAWVEWVHWWBYNWXKWWEWWK
+      WXKWWEWXKWURGAWVEYKZAVXMWVEVVKYQWRWJWXKWVFWWJKWXKWVDWVEWVGAWVDWVEWVIYQWXL
+      WWDYGWXKVUIWVFWHZWTZVUJWWIWXNVUJXRWHZWEVUJVSVTZWXNVUJVYQWHWXOWXPWTWXNYJVY
+      QVUINAWUEWVEWXMUGYRWXNWUJWURVSVTZIYJYOZYJVUIWXRYJUWOWXNWXQIYJUWGWIWXNVUIW
+      VFWXRWXKWXMYKWXKWVFWXRXAZWXMWXKWVEWXSWXLUCWURWUPWXRWGPWUNWURXAZWUOWXQIYJW
+      XTWUNWURWUJVSWXTXBUVNUVPUEWXQIYJUVQUVRUVSXFYQUWHUWIZUWJVUJUVIUWPXMWXNVKWW
+      HAVXIWVEWXMVVHYRWXNWWHWXNWWGGWXNWWFWURWXNYJWGVUITAYJWGTYMWVEWXMUFYRWYAUWJ
+      AWVEWXMXDUWKAVXMWVEWXMVVKYRWRWJWKYLUWLYLXFZWUTUYCWWMWUTEUYBWUTAVYOWVHUJXF
+      WUTUYBWXCWJWXDWQWXFYLZWKUWMWUTWWEWVFUXNVKUXOWURVLVIZGVHVIZVMVIZVNVIZJVOZV
+      NVIZWWNVMVIZVRVJZWXJUYNVSWUTWYJWWTVRWUTWYIWWLWWNVMWUTWYHWWKWWEVNWYHWWKXAW
+      UTWVFWYGWWJJKUXMVUIXAZUXNVUJWYFWWIVNWYLUXMVUINWYLXBZYEWYLWYEWWHVKVMWYLWYD
+      WWGGVHWYLUXOWWFWURVLWYLUXMVUITWYMYEXCXCYBYSUWNWIYBXCYEWUTVUDWUSWYKUYNVSVT
+      ZWUTVVSVUDVVQVVSVWAWUSUWQWUTVUGVVSVUDUWRVVPVUGVVSVWAWUSXKVUDBVUFUWSXFUWTW
+      VNUYOWYNVBWURVUCUXJWURXAZUYGWYKUYNVSWYOUYFWYJVRWYOUYAWYIUYEWWNVMWYOUXKWWE
+      UXTWYHVNWYOUXJWURGVHWYOXBZXCZWYOUXLWVFUXSWYGJWYOUXJWURPWYPYEWYOUXSWYGXAUX
+      MUXLWHWYOUXRWYFUXNVNWYOUXQWYEVKVMWYOUXPWYDGVHWYOUXJWURUXOVLWYPYBXCYBYBYQU
+      XAYSWYOUYDWWMUYCVNWYOUXKWWEWNVQWYQXCYBYSYEUXBUWDYGUXCZUXFYTWUTWWSWWNWWLVM
+      VIZUYNVSWUTWWQWWNWWLVMWXIXCWUTWYSWYSVRVJZUYNWUTWYSWUTWWNWWLWYCWYBWKUWMWUT
+      WYTWXJUYNVSWUTWWNWWLWXGWUTWWLWYBWFUXDWYRYTUXFYTYNUXEUXCUVTUXGUXHUVOUXIUWT
+      $.
+  $}
+
+  ${
+    $d C t x $.  $d D t x $.  $d E t x $.  $d S t x $.  $d U t x $.  $d ph x $.
+    logpowdom.c $e |- ( ph -> C e. RR ) $.
+    logpowdom.d $e |- ( ph -> D e. RR ) $.
+    logpowdom.s $e |- ( ph -> S e. RR ) $.
+    logpowdom.u $e |- ( ph -> U e. RR ) $.
+    logpowdom.e $e |- ( ph -> E e. RR+ ) $.
+    logpowdom.ds $e |- ( ph -> D < S ) $.
+    $( Any positive gap in logarithmic powers eventually absorbs a fixed real
+       coefficient relative to any prescribed positive coefficient.  The whole
+       ray may also be required to lie beyond a specified real cutoff.  Neither
+       exponent needs a sign condition.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    logpowdom $p |- ( ph -> E. t e. ( 1 (,) +oo ) A. x e. ( t [,) +oo ) ( U <_
+      x /\ ( C x. ( ( log ` x ) ^c D ) ) <_ ( E x. ( ( log ` x ) ^c S ) ) ) )
+      $=
+      ( cle wbr co c1 wcel adantr cv clog cfv ccxp cmul wa cpnf cico wral caddc
+      cabs cdiv cmin ce cioo wceq id oveq1d raleqdv clt crp 1rp a1i rpred recnd
+      abscld readdcld cc0 0red absge0d ltaddrpd lelttrd elrpd rpdivcld resubcld
+      cr posdifd mpbid rpne0d redivcld rpcxpcld rpefcld rpaddcld rexrd elioopnf
+      jca cxr wb mpbird leabsd xrltle2d ltaddrp2d lttrd xrletr2d simpr elicopnf
+      syl simprd simpld ltletrd rplogcld rpge0d lemul1ad rpcnd mulassd divcan2d
+      eqcomd eqtrd remulcld relogefd 0lt1 eqbrtrrd leidd cxpabsorbcoef lemul2ad
+      logled ralrimiva rspcedvdw ) AGBUAZOPZDXSUBUCZEUDQZUEQZHYAFUDQZUEQZOPZUFZ
+      BCUAZUGUHQZUIYGBRDUKUCZRUJQZHULQZRFEUMQZULQZUDQZUNUCZGUKUCZRUJQZUJQZUJQZU
+      GUHQZUICYTRUGUOQZYHYTUPZYGBYIUUAUUCYHYTUGUHUUCUQURUSAYTUUBSZYTVPSZRYTUTPZ
+      UFZAUUEUUFARYSARRVASAVBVCZVDZAYSAYPYRAYOAYOAYLYNAYKHAYKAYJRADADIVEZVFZUUI
+      VGZAVHYJYKAVIZUUKUULADUUJVJAYJRUUKUUHVKZVLVMZMVNZARYMUUIAFEKJVOZAYMAYMUUQ
+      AEFUTPZVHYMUTPNAEFJKVQVRVMVSVTWAVDZWBZAYRAYQRAGAGLVEZVFZUUIVGZAVHYQYRUUMU
+      VBUVCAGUVAVJAYQRUVBUUHVKZVLVMZWCZVDZVGZARYSUUIUVFVKZWFARWGSUUDUUGWHARUUIW
+      DRYTWEWQWIAYGBUUAAXSUUASZUFZXTYFUVKGYTXSAGYTOPUVJAGYRYTAGYRAGYQYRLUVBUVCA
+      GLWJUVDVLWKAYRYTAYRYSYTUVCUVGUVHAYRYPUVCUUTWLAYSRUVGUUHWLZWMWKWNTUVKXSVPS
+      ZYTXSOPZUVKUVJUVMUVNUFZAUVJWOUVKUUEUVJUVOWHAUUEUVJUVHTZYTXSWPWQVRZWRZWNUV
+      KYCYKYBUEQZYEUVKDYKYBADVPSUVJITAYKVPSUVJUULTUVKYBUVKYAEUVKXSUVKUVMUVNUVQW
+      SZUVKRYTXSARVPSUVJUUITZUVPUVTAUUFUVJUVITUVRWTZXAZAEVPSUVJJTZWAZVDZUVKYBUW
+      EXBADYKOPUVJADYKADYJYKIUUKUULADIWJUUNVLWKTXCUVKHYLYBUEQZUEQZUVSYEOUVKUWHH
+      YLUEQZYBUEQZUVSUVKUWJUWHUVKHYLYBUVKHAHVASUVJMTZXDZUVKYLAYLVASUVJUUPTZXDUV
+      KYBUWEXDXEXGUVKUWIYKYBUEUVKYKHUVKYKAYKVASUVJUUOTXDUWLUVKHUWKVSXFURXHUVKUW
+      GYDHUVKYLYBUVKYLUWMVDUWFXIZUVKYDUVKYAFUWCAFVPSUVJKTZWAVDUVKHUWKVDUVKHUWKX
+      BUVKUWGYLFEYAUWCUWMUWDUWOAUURUVJNTUVKYPUBUCZYOYAOUVKYOAYOVPSUVJUUSTXJUVKY
+      PXSOPUWPYAOPUVKYPYTXSAYPYTOPUVJAYPYTAYPYSYTAYPUUTVDZUVGUVHAYPYRUWQUVEVKUV
+      LWMWKTUVRWNUVKYPXSAYPVASUVJUUTTUVKXSUVTUVKVHRXSAVHVPSUVJUUMTUWAUVTVHRUTPU
+      VKXKVCUWBWMVMXPVRXLUVKUWGUWNXMXNXOXLWNWFXQXR $.
+  $}
+
+  ${
+    $d A b c r $.  $d A b c t u $.  $d C b c r x $.  $d D b c r x $.
+    $d E b c t u x $.  $d J b c r x $.  $d M b c t u x $.  $d Q b c r $.
+    $d Q b c t u $.  $d T b c r x $.  $d b c ph u x $.
+    slplograte.c $e |- ( ph -> C e. RR ) $.
+    slplograte.d $e |- ( ph -> D e. RR ) $.
+    slplograte.m $e |- ( ph -> M e. RR ) $.
+    slplograte.q $e |- ( ph -> Q e. RR ) $.
+    slplograte.t $e |- ( ph -> T e. RR ) $.
+    slplograte.e $e |- ( ph -> E e. RR+ ) $.
+    slplograte.j $e |- ( ph -> J e. RR+ ) $.
+    slplograte.d0 $e |- ( ph -> D < 0 ) $.
+    slplograte.dm $e |- ( ph -> D < M ) $.
+    slplograte.bd $e |- ( ph -> E. u e. ( 1 (,) +oo ) A. x e. ( u [,) +oo ) A.
+      r e. ( 0 (,] J ) A <_ ( ( T x. ( r x. ( x ^c Q ) ) ) + ( ( ( C x. ( ( ( x
+      ^c Q ) ^ 2 ) x. ( ( log ` x ) ^c ( D + D ) ) ) ) + ( C x. ( ( ( x ^c Q )
+      ^ 2 ) x. ( ( log ` x ) ^c ( D + D ) ) ) ) ) / ( r x. ( x ^c Q ) ) ) ) )
+      $.
+    $( Recover a logarithmic rate from a family of slope-error bounds with
+       terms proportional and inversely proportional to the spacing.  A
+       primitive saving of twice a logarithmic order gives that order for the
+       slope with an arbitrarily small loss of exponent.  The scale can be any
+       real power and both input coefficients may have either sign.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    slplograte $p |- ( ph -> E. t e. ( 1 (,) +oo ) A. x e. ( t [,) +oo ) A <_ (
+      ( x ^c Q ) x. ( E x. ( ( log ` x ) ^c M ) ) ) ) $=
+      ( vb vc cv ccxp co cmul c2 cexp clog cfv caddc cdiv cle wbr cc0 cioc wral
+      cpnf cico c1 cioo wrex wcel wa cr crp 1rp a1i rpred adantr 0red clt simpr
+      cxr rexrd elioopnf syl mpbid simpld logpowdom simp-4l simplr jca readdcld
+      wb wceq id oveq1d raleqdv nfv nfra1 simpllr simpl elicopnf wi rsp simp-4r
+      nfan mpd mpbird w3a simprd ltletrd rplogcld rpcxpcld rpgt0d recnd mullidd
+      rpcnd cxp0d oveq2d mulridd eqtrd breqtrd eqbrtrrd 3jca 0xr elioc2 syl2anc
+      oveq12d breq2d rspccva lttrd sqvald rpne0d cxpaddd mulcomd mulcld adddird
+      0lt1 elrpd eqcomd addcld mulassd remulcld ex rexlimdva rpmulcld rspcedvdw
+      mul4d divcan4d 3eqtrd rpge0d lemul2ad xrletr2d ralrimia ) AEIMUFZBUFZHUGU
+      HZUIUHZUIUHZFUULUJUKUHZUUKULUMZGGUNUHUGUHZUIUHZUIUHZUUSUNUHZUUMUOUHZUNUHZ
+      UPUQZMURKUSUHZUTZBCUFZVAVBUHZUTZCVCVAVDUHZVEEUULJUUPLUGUHZUIUHZUIUHZUPUQZ
+      BDUFZVAVBUHZUTZDUVIVEZUCAUVHUVQCUVIAUVFUVIVFZVGZUVHUVQUVSUVHVGZUVFUUKUPUQ
+      ZVCUUPGUGUHZUIUHZKUUPURUGUHZUIUHZUPUQZVGZBUDUFZVAVBUHZUTZUDUVIVEZUVQUVSUW
+      KUVHUVSBUDVCGURUVFKAVCVHVFZUVRAVCVCVIVFAVJVKVLZVMAGVHVFZUVROVMAURVHVFZUVR
+      AVNZVMUVSUVFVHVFZVCUVFVOUQZUVSUVRUWQUWRVGZAUVRVPUVSVCVQVFZUVRUWSWHZAUWTUV
+      RAVCUWMVRZVMVCUVFVSZVTWAWBAKVIVFZUVRTVMAGURVOUQUVRUAVMWCVMUVTUWJUVQUDUVIU
+      VTUWHUVIVFZVGZUWJUVQUXFUWJVGZUWHUUKUPUQZIFFUNUHZUNUHZUWBUIUHZUVKUPUQZVGZB
+      UEUFZVAVBUHZUTZUEUVIVEZUVQUXGAUXEVGZUXQUXGAUXEAUVRUVHUXEUWJWDZUVTUXEUWJWE
+      WFUXRBUEUXJGLUWHJAUXJVHVFZUXEAIUXIRAFFNNWGWGZVMAUWNUXEOVMALVHVFZUXEPVMUXR
+      UWHVHVFZVCUWHVOUQZUXRUXEUYCUYDVGZAUXEVPUXRUWTUXEUYEWHZAUWTUXEUXBVMVCUWHVS
+      ZVTWAWBAJVIVFZUXESVMAGLVOUQUXEUBVMWCVTUXGUXPUVQUEUVIUXGUXNUVIVFZVGZUXPUVQ
+      UYJUXPVGZUVPUVMBUXOUTDUXNUVIUVNUXNWIZUVMBUVOUXOUYLUVNUXNVAVBUYLWJWKWLUXGU
+      YIUXPWEUYKUVMBUXOUYJUXPBUXGUYIBUXFUWJBUVTUXEBUVSUVHBAUVRBABWMUVRBWMXAUVEB
+      UVGWNXAUXEBWMXAUWGBUWIWNXAUYIBWMXAUXMBUXOWNXAUYKUUKUXOVFZVGZEUULUXKUIUHZU
+      VLUYNEIUWBUULUIUHZUIUHZUUTUYPUOUHZUNUHZUYOUPUYNUVEUWBUVDVFZEUYSUPUQZUYNUU
+      KUVGVFZUVEUYNVUBUUKVHVFZUWAVGZUYNVUCUWAUYNVUCUXNUUKUPUQZUYNUYMVUCVUEVGZUY
+      KUYMVPZUYNUXNVHVFZUYMVUFWHUYNVUHVCUXNVOUQZUYNUYIVUHVUIVGZUXGUYIUXPUYMWOUY
+      NUWTUYIVUJWHUYNAUWTUYNUYKAUYKUYMWPZUYKUYJAUYJUXPWPZUYJUXGAUXGUYIWPZUXSVTV
+      TVTZUXBVTZVCUXNVSVTWAZWBZUXNUUKWQVTWAZWBZUYNUWAUWFUYNUUKUWIVFZUWGUYNVUTVU
+      CUXHVGZUYNVUCUXHVUSUYNUXHUXLUYNUYMUXMVUGUYNUXPUYMUXMWRUYJUXPUYMWEUXMBUXOW
+      SVTXBZWBWFUYNUYCVUTVVAWHUYNUYCUYDUYNUXEUYEUYNUYKUXEVUKUVTUXEUWJUYIUXPWTVT
+      UYNUWTUYFVUOUYGVTWAWBUWHUUKWQVTXCUYNUWJVUTUWGWRUXFUWJUYIUXPUYMWTUWGBUWIWS
+      VTXBZWBWFUYNUWQVUBVUDWHUYNUWQUWRUYNUVRUWSUYNUYKUVRVUKUYKUYJUVRVULUYJUXGUV
+      RVUMAUVRUVHUXEUWJWTVTVTVTUYNUWTUXAVUOUXCVTWAWBUVFUUKWQVTXCUYNUVHVUBUVEWRU
+      YNUYKUVHVUKUYKUYJUVHVULUVSUVHUXEUWJUYIWTVTVTUVEBUVGWSVTXBUYNUYTUWBVHVFZUR
+      UWBVOUQZUWBKUPUQZXDZUYNVVDVVEVVFUYNUWBUYNUUPGUYNUUKVUSUYNVCUXNUUKUYNAUWLV
+      UNUWMVTZVUQVUSUYNVUHVUIVUPXEUYNVUCVUEVURXEXFZXGZUYNAUWNVUNOVTZXHZVLZUYNUW
+      BVVLXIUYNUWCUWBKUPUYNUWBUYNUWBVVMXJZXKUYNUWCUWEKUPUYNUWAUWFVVCXEUYNUWEKVC
+      UIUHKUYNUWDVCKUIUYNUUPUYNUUPVVJXLZXMXNUYNKUYNKUYNAUXDVUNTVTZXLXOXPXQXRXSU
+      YNURVQVFZKVHVFUYTVVGWHVVQUYNXTVKUYNKVVPVLURKUWBYAYBXCUVCVUAMUWBUVDUUJUWBW
+      IZUVBUYSEUPVVRUUNUYQUVAUYRUNVVRUUMUYPIUIVVRUUJUWBUULUIVVRWJWKZXNVVRUUMUYP
+      UUTUOVVSXNYCYDYEYBUYNUYSUYQUXIUYPUIUHZUNUHZUXJUYPUIUHZUYOUYNUYRVVTUYQUNUY
+      NUYRVVTUYPUIUHZUYPUOUHVVTUYNUUTVWCUYPUOUYNUUTUXIUYPUYPUIUHZUIUHZVWCUYNUUT
+      FVWDUIUHZVWFUNUHZVWEUYNUUSVWFUUSVWFUNUYNUUSFUULUULUIUHZUWBUWBUIUHZUIUHZUI
+      UHVWFUYNUURVWJFUIUYNUUOVWHUUQVWIUIUYNUULUYNUULUYNUUKHUYNUUKVUSUYNURVCUUKU
+      YNAUWOVUNUWPVTVVHVUSURVCVOUQUYNYMVKVVIYFYNUYNAHVHVFVUNQVTXHZXLZYGUYNUUPGG
+      VVOUYNUUPVVJYHUYNGVVKXJZVWMYIYCXNUYNVWJVWDFUIUYNVWJUULUWBUIUHZVWNUIUHVWDU
+      YNUULUULUWBUWBVWLVWLVVNVVNUUCUYNVWNUYPVWNUYPUIUYNUULUWBVWLVVNYJZVWOYCXPXN
+      XPZVWPYCUYNVWEVWGUYNFFVWDUYNFUYNAFVHVFVUNNVTXJZVWQUYNUYPUYPUYNUWBUULVVNVW
+      LYKZVWRYKYLYOXPUYNVWCVWEUYNUXIUYPUYPUYNFFVWQVWQYPZVWRVWRYQYOXPWKUYNVVTUYP
+      UYNUXIUYPVWSVWRYKVWRUYNUYPUYNUWBUULVVLVWKUUAYHUUDXPXNUYNVWBVWAUYNIUXIUYPU
+      YNIUYNAIVHVFVUNRVTXJZVWSVWRYLYOUYNVWBUXKUULUIUHZUYOUYNVXAVWBUYNUXJUWBUULU
+      YNIUXIVWTVWSYPZVVNVWLYQYOUYNUXKUULUYNUXJUWBVXBVVNYKVWLYJXPUUEXQUYNUXKUVKU
+      ULUYNUXJUWBUYNAUXTVUNUYAVTVVMYRUYNJUVJUYNJUYNAUYHVUNSVTVLUYNUVJUYNUUPLVVJ
+      UYNAUYBVUNPVTXHVLYRUYNUULVWKVLUYNUULVWKUUFUYNUXHUXLVVBXEUUGUUHUUIUUBYSYTX
+      BYSYTXBYSYTXB $.
+  $}
+
+  ${
+    $d A a f n u $.  $d A f g n r $.  $d A m w $.  $d A g p s $.
+    $d A f n r t $.  $d A a f n v $.  $d A f n u x $.  $d B g p $.
+    $d B l m z $.  $d B m w z $.  $d F a f n u $.  $d F f g n r $.
+    $d F g j s $.  $d F f k $.  $d F g p s $.  $d F f n r t $.  $d F a f n v $.
+    $d F f n u x $.  $d G l m z $.  $d G p s $.  $d G m w z $.  $d H a f n u $.
+    $d H f g h n r $.  $d H l m z $.  $d H g p s $.  $d H f n r t $.
+    $d H a f n v $.  $d H m w z $.  $d H f n u x $.  $d J a f n u $.
+    $d J f g n r $.  $d J f n r t $.  $d J a f n v $.  $d J f n u x $.
+    $d J y $.  $d M a f n u $.  $d M f g n r $.  $d M m w $.  $d M g p $.
+    $d M f n r t $.  $d M a f n v $.  $d M f n u x $.  $d U g p $.
+    $d U l m z $.  $d U m w z $.  $d W b d i $.  $d W f g h n r $.
+    $d W g j s $.  $d W g p s $.  $d d h i $.  $d f g n ph r $.  $d l m ph z $.
+    $d p ph s $.  $d ph r t $.  $d ph t v $.  $d ph w z $.  $d ph y $.
+    dsregct.j $e |- J = ( b e. RR+ |-> { i e. NN | ( W ` i ) <_ b } ) $.
+    dsregct.w $e |- ( ph -> W : NN --> RR+ ) $.
+    dsregct.fi $e |- ( ( ph /\ y e. RR+ ) -> ( J ` y ) e. Fin ) $.
+    dsregct.h $e |- ( ph -> H e. RR+ ) $.
+    dsregct.f $e |- ( ph -> F : NN --> ( 0 [,) +oo ) ) $.
+    dsregct.a $e |- ( ph -> A e. RR ) $.
+    dsregct.b $e |- ( ph -> B e. RR+ ) $.
+    dsregct.u $e |- ( ph -> U e. ( 1 (,) +oo ) ) $.
+    dsregct.m $e |- ( ph -> M e. RR ) $.
+    dsregct.ser $e |- ( ( ph /\ s e. CC /\ H < ( Re ` s ) ) -> seq 1 ( + , ( j
+      e. NN |-> ( ( F ` j ) / ( ( W ` j ) ^c s ) ) ) ) ~~> ( ( G ` s ) + ( A /
+      ( s - H ) ) ) ) $.
+    dsregct.reg $e |- ( ( ph /\ l e. ( U [,) +oo ) /\ z e. CC ) -> ( ( ( Re ` z
+      ) e. ( ( H - ( 1 / ( l ^c B ) ) ) [,] ( H + 1 ) ) /\ ( abs ` z ) <_ ( exp
+      ` l ) ) -> ( z e. dom ( CC _D G ) /\ ( abs ` ( G ` z ) ) <_ ( l ^c B ) )
+      ) ) $.
+    $( A regularized Dirichlet series with a simple pole in expanding
+       continuation regions determines its positive counting measure with every
+       logarithmic saving.  The frequencies may be arbitrary locally finite
+       positive reals.  The estimate holds at the atoms themselves.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    dsregct $p |- ( ph -> E. u e. ( 1 (,) +oo ) A. x e. ( u [,) +oo ) ( abs ` (
+      sum_ k e. ( J ` x ) ( F ` k ) - ( ( A / H ) x. ( x ^c H ) ) ) ) <_ ( ( x
+      ^c H ) / ( ( log ` x ) ^c M ) ) ) $=
+      ( vn vf va vv vt vr vw vh vg vp vd vm cv cfv csu cdiv ccxp cmul cmin cabs
+      co clog cle wbr cpnf cico wral c1 wrex cneg caddc c2 crp wcel rpred recnd
+      a1i readdcld renegcld rpne0d cc0 ltaddrpd lelttrd mpbid cn crab cmpt wceq
+      clt id breq2d cbvmptv fveq2d breq1d cr wa elioopnf syl simpld 0lt1 simprd
+      lttrd elrpd cre w3a cseq cli eleq1d oveq2d oveq1d oveq12d breq12d imbi12d
+      wb cc wi breq1i sylib chvarvv cicc ce anbi12d breqtrd raleqdv simplr nfan
+      nfv ad3antrrr rpcxpcld cioo 1rp abscld rpaddcld redivcld rpdivcld absge0d
+      0red lt0neg2d leabsd ltnegd rabbidv cbvrabv mpteq2i 3eqtri rexrd 3anbi23d
+      2rp cxr mpteq2dv seqeq3d seqeq3 ax-mp cdv 3anbi3d 3anbi2d eleq2d xrltle2d
+      cdm le2addd addridd halflt1 dsregsharp slplograte nfra1 simpr rsp simpllr
+      anbi2d mpd elicopnf ltletrd rplogcld mullidd rpcnd cxpnegd divrecd eqcomd
+      eqtrd ralrimia rspcedvdw rexlimdva cbvrexvw sumeq1d rexbii cbvsumv oveq1i
+      ex cbvralvw fveq2i ralbii 3bitri ) AULVDZOVEZUMVDZLVEZUMVFZFNVGVLZUXCNVHV
+      LZVIVLZVJVLZVKVEZUXIUXCVMVEZPVHVLZVGVLZVNVOZULUNVDZVPVQVLZVRZUNVSVPUUAVLZ
+      VTZBVDZOVEZKVDZLVEZKVFZUXHUYBNVHVLZVIVLZVJVLZVKVEZUYGUYBVMVEZPVHVLZVGVLZV
+      NVOZBEVDZVPVQVLZVRZEUXTVTZAUXLUXIVSUXMPWAZVHVLZVIVLZVIVLZVNVOZULUOVDZVPVQ
+      VLZVRZUOUXTVTUYAAULUPUOUXLVSPVKVEZVSWBVLZWAZNFNNWBVLZVGVLVSVSWCVGVLZUYSUQ
+      AVSVSWDWEAUUBWHZWFZAVUHAVUGVSAPAPUIWGZUUCZVUMWIZWJZAPUIWJZANUDWFZAFVUJUFA
+      NNVUSVUSWIAVUJANNUDUDUUDWKUUEVULAVSWCVULWCWDWEAUURWHUUFZAWLVUHWTVOVUIWLWT
+      VOAWLVUGVUHAUUHZVUOVUPAPVUNUUGAVUGVSVUOVULWMZWNAVUHVUPUUIWOZAPVUHWTVOVUIU
+      YSWTVOAPVUGVUHUIVUOVUPAPUIUUJVVBWNAPVUHUIVUPUUKWOAULURUPFVUIVUIWBVLZNHUSU
+      TUMCVSLMOVUKGNVSWBVLZQVAUQVBVCOSWDIVDZQVEZSVDZVNVOZIWPWQZWRVBWDVVGVBVDZVN
+      VOZIWPWQZWRVBWDUSVDZQVEZVVKVNVOZUSWPWQZWRUASVBWDVVJVVMVVHVVKWSZVVIVVLIWPV
+      VRVVHVVKVVGVNVVRXAXBUULXCVBWDVVMVVQVVLVVPIUSWPVVFVVNWSZVVGVVOVVKVNVVSVVFV
+      VNQVVSXAXDXEUUMUUNUUOUBUEANVSVUSVUMWIUDUFAHAHXFWEZVSHWTVOZAHUXTWEZVVTVWAX
+      GZUHAVSUUSWEZVWBVWCYEAVSVUMUUPZVSHXHXIWOZXJZAWLVSHVVAVUMVWGWLVSWTVOZAXKWH
+      AVVTVWAVWFXLXMXNARVDZYFWEZNVWIXOVEZWTVOZXPZWBUTWPUTVDZLVEZVWNQVEZVWIVHVLZ
+      VGVLZWRZVSXQZVWIMVEZFVWINVJVLZVGVLZWBVLZXRVOZYGAVAVDZYFWEZNVXFXOVEZWTVOZX
+      PZWBUTWPVWOVWPVXFVHVLZVGVLZWRZVSXQZVXFMVEZFVXFNVJVLZVGVLZWBVLZXRVOZYGRVAV
+      WIVXFWSZVWMVXJVXEVXSVXTVWJVXGVWLVXIAVXTVWIVXFYFVXTXAZXSVXTVWKVXHNWTVXTVWI
+      VXFXOVYAXDXBUUQVXTVWTVXNVXDVXRXRVXTVWSVXMWBVSVXTUTWPVWRVXLVXTVWQVXKVWOVGV
+      XTVWIVXFVWPVHVYAXTXTUUTUVAVXTVXAVXOVXCVXQWBVXTVWIVXFMVYAXDVXTVXBVXPFVGVXT
+      VWIVXFNVJVYAYAXTYBYCYDVWMWBJWPJVDZLVEZVYBQVEZVWIVHVLZVGVLZWRZVSXQZVXDXRVO
+      VXEUJVYHVWTVXDXRVYGVWSWSVYHVWTWSJUTWPVYFVWRVYBVWNWSZVYCVWOVYEVWQVGVYIVYBV
+      WNLVYIXAZXDVYIVYDVWPVWIVHVYIVYBVWNQVYJXDYAYBXCWBVYGVWSVSUVBUVCYHYIYJAVCVD
+      ZHVPVQVLZWEZDVDZYFWEZXPZVYNXOVEZNVSVYKGVHVLZVGVLZVJVLZVVEYKVLZWEZVYNVKVEZ
+      VYKYLVEZVNVOZXGZVYNYFMUVDVLUVIZWEZVYNMVEZVKVEZVYRVNVOZXGZYGZYGZAVYMURVDZY
+      FWEZXPZWUOXOVEZWUAWEZWUOVKVEZWUDVNVOZXGZWUOWUGWEZWUOMVEZVKVEZVYRVNVOZXGZY
+      GZYGDURVYNWUOWSZVYPWUQWUMWVHWVIVYOWUPAVYMWVIVYNWUOYFWVIXAZXSUVEWVIWUFWVBW
+      ULWVGWVIWUBWUSWUEWVAWVIVYQWURWUAWVIVYNWUOXOWVJXDXSWVIWUCWUTWUDVNWVIVYNWUO
+      VKWVJXDXEYMWVIWUHWVCWUKWVFWVIVYNWUOWUGWVJXSWVIWUJWVEVYRVNWVIWUIWVDVKWVIVY
+      NWUOMWVJXDXDXEYMYDYDATVDZVYLWEZVYOXPZVYQNVSWVKGVHVLZVGVLZVJVLZVVEYKVLZWEZ
+      WUCWVKYLVEZVNVOZXGZWUHWUJWVNVNVOZXGZYGZYGWUNTVCWVKVYKWSZWVMVYPWWDWUMWWEWV
+      LVYMAVYOWWEWVKVYKVYLWWEXAZXSUVFWWEWWAWUFWWCWULWWEWVRWUBWVTWUEWWEWVQWUAVYQ
+      WWEWVPVYTVVEYKWWEWVOVYSNVJWWEWVNVYRVSVGWWEWVKVYKGVHWWFYAZXTXTYAUVGWWEWVSW
+      UDWUCVNWWEWVKVYKYLWWFXDXBYMWWEWWBWUKWUHWWEWVNVYRWUJVNWWGXBUVSYDYDUKYJYJUC
+      UGANVSVUSVULWMAVUIVUIVUQVUQWIVULAVVDWLWLWBVLWLVNAVUIVUIWLWLVUQVUQVVAVVAAV
+      UIWLVVCUVHZWWHUVJAWLAWLVVAWGUVKYNVUTVUKVSWTVOAUVLWHUVMUVNAVUFUYAUOUXTAVUD
+      UXTWEZXGZVUFUYAWWJVUFXGZUXSUXPULVUEVRUNVUDUXTUXQVUDWSZUXPULUXRVUEWWLUXQVU
+      DVPVQWWLXAYAYOAWWIVUFYPWWKUXPULVUEWWJVUFULAWWIULAULYRWWIULYRYQVUCULVUEUVO
+      YQWWKUXCVUEWEZXGZUXLVUBUXOVNWWNWWMVUCWWKWWMUVPZWWNVUFWWMVUCYGWWJVUFWWMYPV
+      UCULVUEUVQXIUVTWWNVUBUXIVSUXNVGVLZVIVLZUXOWWNVUAWWPUXIVIWWNVUAUYTWWPWWNUY
+      TWWNUYTWWNUYTWWNUXMUYSWWNUXCWWNUXCXFWEZVUDUXCVNVOZWWNWWMWWRWWSXGZWWOWWNVU
+      DXFWEZWWMWWTYEWWNWXAVSVUDWTVOZWWNWWIWXAWXBXGZAWWIVUFWWMUVRWWNVWDWWIWXCYEA
+      VWDWWIVUFWWMVWEYSVSVUDXHXIWOZXJZVUDUXCUWAXIWOZXJZWWNVSVUDUXCAVSXFWEWWIVUF
+      WWMVUMYSZWXEWXGWWNWXAWXBWXDXLWWNWWRWWSWXFXLUWBZUWCZAUYSXFWEWWIVUFWWMVURYS
+      YTWFWGUWDWWNUXMPWWNUXMWXJUWEWWNUXMWXJWKAPYFWEWWIVUFWWMVUNYSUWFUWIXTWWNUXO
+      WWQWWNUXIUXNWWNUXIWWNUXIWWNUXCNWWNUXCWXGWWNWLVSUXCAWLXFWEWWIVUFWWMVVAYSWX
+      HWXGVWHWWNXKWHWXIXMXNANXFWEWWIVUFWWMVUSYSYTWFWGWWNUXNWWNUXNWWNUXMPWXJAPXF
+      WEWWIVUFWWMUIYSYTZWFWGWWNUXNWXKWKUWGUWHUWIYNUWJUWKUWRUWLUVTUYAUXPULUYPVRZ
+      EUXTVTUYCUXFUMVFZUYHVJVLZVKVEZUYMVNVOZBUYPVRZEUXTVTUYRUXSWXLUNEUXTUXQUYOW
+      SZUXPULUXRUYPWXRUXQUYOVPVQWXRXAYAYOUWMWXLWXQEUXTUXPWXPULBUYPUXCUYBWSZUXLW
+      XOUXOUYMVNWXSUXKWXNVKWXSUXGWXMUXJUYHVJWXSUXDUYCUXFUMWXSUXCUYBOWXSXAZXDUWN
+      WXSUXIUYGUXHVIWXSUXCUYBNVHWXTYAZXTYBXDWXSUXIUYGUXNUYLVGWYAWXSUXMUYKPVHWXS
+      UXCUYBVMWXTXDYAYBYCUWSUWOWXQUYQEUXTWXPUYNBUYPWXOUYJUYMVNWXNUYIVKWXMUYFUYH
+      VJUYCUXFUYEUMKUXEUYDWSZUXEUYDLWYBXAXDUWPUWQUWTYHUXAUWOUXBYI $.
+  $}
+
+  ${
+    $d B x $.  $d F x $.  $d M x $.  $d Z x $.  $d ph x $.
+    dvlogbl.x $e |- ( ph -> X C_ CC ) $.
+    dvlogbl.f $e |- ( ph -> F : X --> CC ) $.
+    dvlogbl.a $e |- ( ph -> A e. CC ) $.
+    dvlogbl.r $e |- ( ph -> R e. RR* ) $.
+    dvlogbl.d $e |- ( ph -> B C_ dom ( CC _D F ) ) $.
+    dvlogbl.m $e |- ( ph -> M e. RR ) $.
+    dvlogbl.l $e |- ( ph -> A. x e. B ( abs ` ( ( CC _D F ) ` x ) ) <_ M ) $.
+    dvlogbl.y $e |- ( ph -> Y e. B ) $.
+    dvlogbl.z $e |- ( ph -> Z e. B ) $.
+    dvlogbl.h $e |- ( ph -> D e. RR+ ) $.
+    dvlogbl.g $e |- ( ph -> ( D + ( M x. ( abs ` ( Y - Z ) ) ) ) <_ ( abs ` ( F
+      ` Y ) ) ) $.
+    dvlogbl.b $e |- B = ( A ( ball ` ( abs o. - ) ) R ) $.
+    $( Transport a positive lower bound from a reference point across a complex
+       ball with bounded derivative.  The remaining margin bounds the modulus
+       from below and the logarithmic derivative from above at the target
+       point.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    dvlogbl $p |- ( ph -> ( D <_ ( abs ` ( F ` Z ) ) /\ ( F ` Z ) =/= 0 /\ (
+      abs ` ( ( ( CC _D F ) ` Z ) / ( F ` Z ) ) ) <_ ( M / D ) ) ) $=
+      ( cfv cabs cle wbr cc0 wne cc cdv co cdiv cmin cmul caddc wcel cdm sseldd
+      wa dvptcl syl simprd abs2difd jca cv simpr wral wi adantr rsp mpd dvlipcn
+      mpdan xrletr2d abscld simpld subcld remulcld lesubaddd mpbid recnd mulcld
+      addcomd breqtrd rpred leadd1d mpbird clt rpgt0d wb absgt0 dvfcn ffvelcdmd
+      rpgecld wf absdivd absge0d lediv2ad wceq id fveq2d breq1d rspccva syl2anc
+      a1i lediv1dd eqbrtrd 3jca ) AEKGUDZUEUDZUFUGZXJUHUIZKUJGUKULZUDZXJUMULUEU
+      DZHEUMULZUFUGAXLEHJKUNULZUEUDZUOULZUPULZXKXTUPULZUFUGAYAJGUDZUEUDZYBUBAYD
+      XTXKUPULZYBUFAYDXKUNULZXTUFUGYDYEUFUGAYFYCXJUNULUEUDZXTAYCXJAJUJUQZYCUJUQ
+      ZAJXNURZUQYHYIUTADYJJPSUSUJGJVAVBZVCZAKUJUQZXJUJUQZAKYJUQYMYNUTADYJKPTUSZ
+      UJGKVAVBZVCZVDAJDUQZKDUQZUTYGXTUFUGAYRYSSTVEABCDFGHIJKLMNOUCPQABVFZDUQZUT
+      ZUUAYTXNUDZUEUDZHUFUGZAUUAVGUUBUUEBDVHZUUAUUEVIAUUFUUARVJUUEBDVKVBVLVMVNV
+      OAYDXKXTAYCYLVPAXJYQVPZAHXSQAXRAJKAYHYIYKVQAYMYNYPVQVRVPZVSZVTWAAXTXKAHXS
+      AHQWBAXSUUHWBWCAXKUUGWBWDWEVOAEXKXTAEUAWFUUGUUIWGWHZAXMUHXKWIUGZAXKAXKEUU
+      GUAUUJWOZWJAYNXMUUKWKYQXJWLVBWHZAXPXOUEUDZXKUMULZXQUFAXOXJAYJUJKXNYJUJXNW
+      PAGWMXFYOWNZYQUUMWQAUUOUUNEUMULXQAEXKUUNUAUULAXOUUPVPZAXOUUPWRUUJWSAUUNHE
+      UUQQUAAUUFYSUUNHUFUGZRTUUEUURBKDYTKWTZUUDUUNHUFUUSUUCXOUEUUSYTKXNUUSXAXBX
+      BXCXDXEXGVOXHXI $.
+  $}
+
+  ${
+    $d D k $.  $d I k $.  $d U k $.  $d k ph $.
+    dsfsumshift.i $e |- ( ph -> I e. Fin ) $.
+    dsfsumshift.u $e |- ( ph -> U e. RR+ ) $.
+    dsfsumshift.d $e |- ( ph -> D e. RR ) $.
+    dsfsumshift.d0 $e |- ( ph -> 0 <_ D ) $.
+    dsfsumshift.h $e |- ( ph -> H e. RR ) $.
+    dsfsumshift.s $e |- ( ph -> S e. CC ) $.
+    dsfsumshift.re $e |- ( ph -> ( H - D ) <_ ( Re ` S ) ) $.
+    dsfsumshift.w $e |- ( ( ph /\ k e. I ) -> W e. ( 1 [,] U ) ) $.
+    dsfsumshift.a $e |- ( ( ph /\ k e. I ) -> A e. CC ) $.
+    dsfsumshift.b $e |- ( ( ph /\ k e. I ) -> B e. RR ) $.
+    dsfsumshift.l $e |- ( ( ph /\ k e. I ) -> ( abs ` A ) <_ B ) $.
+    $( Shift a finite Dirichlet polynomial to the left of a reference abscissa.
+       For frequencies between one and U and any nonnegative shift D, its
+       modulus on the whole shifted half-plane costs at most the factor U to
+       the power D against the absolute majorant at the reference abscissa.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    dsfsumshift $p |- ( ph -> ( abs ` sum_ k e. I ( A / ( W ^c S ) ) ) <_ ( ( U
+      ^c D ) x. sum_ k e. I ( B / ( W ^c H ) ) ) ) $=
+      ( ccxp co cdiv rpcxpcld rpred cv wcel wa c1 cr cle wbr w3a wb crp 1rp a1i
+      adantr elicc2 syl2anc mpbid simp1d simp2d rpgecld rpcnd cc cxpcld cxpne0d
+      cicc rpne0d divcld redivcld cabs cfv cmul cmin absdivd wceq abscxp oveq2d
+      cre eqtrd abscld recld lediv1dd resubcld absge0d xrletr2d cxplead eqbrtrd
+      cc0 lediv2ad recnd cxpsubd divdiv2d divassd div12d breqtrd divge0d rpge0d
+      simp3d cxple2ad lemul1ad fsumabsdom ) ABJEUBUCZUDUCZCJHUBUCZUDUCZFDUBUCZG
+      IKAXJAFDLMUEUFZAGUGIUHZUIZBXFSXMJEXMJXMJUJXMJUKUHZUJJULUMZJFULUMZXMJUJFVJ
+      UCUHZXNXOXPUNZRXMUJUKUHFUKUHXQXRUOXMUJAUJUPUHZXLXSAUQURUSZUFXMFAFUPUHXLLU
+      SUFZUJFJUTVAVBZVCZXTXMXNXOXPYBVDZVEZVFZAEVGUHZXLPUSZVHZXMJEYFXMJYEVKZYHVI
+      ZVLXMCXHTXMXHXMJHYEAHUKUHXLOUSZUEZUFZXMXHYMVKZVMZXMXGVNVOZJDUBUCZXIVPUCZX
+      JXIVPUCXMYQCJHDVQUCZUBUCZUDUCZYSULXMYQBVNVOZJEWBVOZUBUCZUDUCZUUBULXMYQUUC
+      XFVNVOZUDUCUUFXMBXFSYIYKVRXMUUGUUEUUCUDXMJUPUHYGUUGUUEVSYEYHJEVTVAWAWCXMU
+      UFCUUEUDUCUUBXMUUCCUUEXMBSWDTXMJUUDYEAUUDUKUHXLAEPWEUSZUEZUAWFXMUUAUUECXM
+      JYTYEXMHDYLADUKUHXLMUSZWGZUEUUITXMWLUUCCXMBSWHUAWIZXMJYTUUDYCYDUUKUUHAYTU
+      UDULUMXLQUSWJWMWIWKXMUUBCYRVPUCXHUDUCZYSXMUUBCXHYRUDUCZUDUCUUMXMUUAUUNCUD
+      XMJHDYFYJXMHYLWNXMDUUJWNWOWAXMCXHYRXMCTWNZXMXHYNWNZXMYRXMYRXMJDYEUUJUEZUF
+      ZWNZYOXMYRUUQVKWPWCXMUUMCYRXHUDUCVPUCYSXMCYRXHUUOUUSUUPYOWQXMCYRXHUUOUUSU
+      UPYOWRWCWCWSXMYRXJXIUURAXJUKUHXLXKUSYPXMCXHTYMUULWTXMJFDYCXMJYEXAYAUUJAWL
+      DULUMXLNUSXMXNXOXPYBXBXCXDWIXE $.
+  $}
+
+  ${
+    $d C x $.  $d M x $.  $d U x $.  $d ph x $.
+    itgefrayub.c $e |- ( ph -> C e. RR+ ) $.
+    itgefrayub.m $e |- ( ph -> M e. RR ) $.
+    itgefrayub.u $e |- ( ph -> U e. RR ) $.
+    itgefrayub.mb $e |- ( ph -> ( x e. ( U [,) +oo ) |-> A ) e. MblFn ) $.
+    itgefrayub.a $e |- ( ( ph /\ x e. ( U [,) +oo ) ) -> A e. V ) $.
+    itgefrayub.l $e |- ( ( ph /\ x e. ( U [,) +oo ) ) -> ( abs ` A ) <_ ( M x.
+      ( exp ` ( -u C x. x ) ) ) ) $.
+    $( A measurable integrand dominated by a decaying exponential on a real ray
+       is integrable there.  Its absolute integral bound retains both the decay
+       rate and the position of the cutoff, which may be any real number.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    itgefrayub $p |- ( ph -> ( ( x e. ( U [,) +oo ) |-> A ) e. L^1 /\ ( abs `
+      S. ( U [,) +oo ) A _d x ) <_ ( M x. ( ( exp ` ( -u C x. U ) ) / C ) ) ) )
+      $=
+      ( co wcel citg cfv cmul cr cc0 cpnf cico cmpt cibl cabs cneg cdiv cle wbr
+      ce cv wa rpred renegcld adantr simpr wb elicopnf syl mpbid simpld rpefcld
+      remulcld cif iftrued mpteq2dva cvv cxr wss pnfxr a1i icossre syl2anc cvol
+      simprd cdm icombl fvex cc 0cn elexi ifcld wceq rpcnd cre clt rpgt0d rered
+      breqtrrd itgefnegr iblss eqeltrrd rpge0d absidd oveq2d itgeq2dv biantrurd
+      itgabsdomc itgss2 bitr4d ifbid 3eqtrd eqtrd breqtrd jca ) ABEUAUBNZCUCUDO
+      ZBXFCPUEQZFDUFZERNUJQDUGNZRNZUHUIAXGXHFBXFXIBUKZRNZUJQZUEQZPZRNZUHUIZABCX
+      NFGSXFLKAXLXFOZULZXNXTXMXTXIXLAXISOXSADADHUMZUNUOXTXLSOZEXLUHUIZXTXSYBYCU
+      LZAXSUPXTESOZXSYDUQZAYEXSJUOEXLURZUSUTZVAVCVBZUMZABXFYCXNTVDZUCBXFXNUCUDA
+      BXFYKXNXTYCXNTXTYBYCYHVOVEVFABXFSYKVGAYEUAVHOZXFSVIZJYLAVJVKZEUAVLVMZAYEY
+      LXFVNVPOJYNEUAVQVMAYBULZYCXNTVGXNVGOYPXMUJVRVKTVGOYPTVSVTWAVKWBABSYKUCUDO
+      ZBSYKPZXJWCZABEDADHWDATDDWEQWFADHWGADYAWHWIJWJZVAWKWLIXTCUEQFXNRNFXORNUHM
+      XTXOXNFRXTXNYJXTXNYIWMWNZWOWIWRZVAAXHXQXKUHAXGXRUUBVOAXPXJFRAXPBXFXNPZXJA
+      BXFXOXNUUAWPAUUCBSXSXNTVDZPZYRXJAYMUUCUUEWCYOBXFSXNWSUSABSUUDYKYPXSYCXNTY
+      PXSYDYCYPYEYFAYEYBJUOYGUSYPYBYCAYBUPWQWTXAWPAYQYSYTVOXBXCWOXDXE $.
+  $}
+
+  ${
+    $d F x $.  $d H x $.  $d M x $.  $d S x $.  $d U x $.  $d ph x $.
+    laplraybnd.h $e |- ( ph -> H e. RR ) $.
+    laplraybnd.u $e |- ( ph -> U e. RR ) $.
+    laplraybnd.m $e |- ( ph -> M e. RR ) $.
+    laplraybnd.s $e |- ( ph -> S e. CC ) $.
+    laplraybnd.r $e |- ( ph -> H < ( Re ` S ) ) $.
+    laplraybnd.mb $e |- ( ph -> F e. MblFn ) $.
+    laplraybnd.f $e |- ( ph -> F : ( U [,) +oo ) --> CC ) $.
+    laplraybnd.l $e |- ( ( ph /\ x e. ( U [,) +oo ) ) -> ( abs ` ( F ` x ) ) <_
+      ( M x. ( exp ` ( H x. x ) ) ) ) $.
+    $( The Laplace transform on a right ray of a measurable coefficient of
+       exponential growth converges to the right of its growth exponent.  The
+       transform is bounded by the exponential tail at the cutoff divided by
+       the gap between the real part and the growth exponent.  (Contributed by
+       Zhi Wang, 4-Dec-2026.) $)
+    laplraybnd $p |- ( ph -> ( ( x e. ( U [,) +oo ) |-> ( ( F ` x ) x. ( exp `
+      ( -u S x. x ) ) ) ) e. L^1 /\ ( abs ` S. ( U [,) +oo ) ( ( F ` x ) x. (
+      exp ` ( -u S x. x ) ) ) _d x ) <_ ( M x. ( ( exp ` ( -u ( ( Re ` S ) - H
+      ) x. U ) ) / ( ( Re ` S ) - H ) ) ) ) ) $=
+      ( cfv cmul co cc wcel cv cneg cre cmin recld resubcld clt wbr cc0 posdifd
+      ce mpbid elrpd cpnf cico ccncf efcn a1i wss cmpt negcld cxr pnfxr icossre
+      syl2anc ax-resscn sstrdi ssid cncfmptc syl3anc cncfmptid mulcncf mbfmulcn
+      cr cncfmpt1f wa ffvelcdmda adantr cle simpr wb elicopnf syl simpld mulcld
+      recnd efcld cabs absmuld absef mulcomd fveq2d remul2d eqtrd renegd oveq2d
+      wceq renegcld abscld remulcld rpefcld rpred rpge0d lemul1ad eqbrtrd rpcnd
+      mulassd caddc eqcomd adddird negsubd negsubdi2d oveq1d breqtrd itgefrayub
+      efadd ) ABBUAZEPZCUBZXQQRZUKPZQRZCUCPZFUDRZDGSAYDAYCFACKUEZHUFAFYCUGUHUIY
+      DUGUHLAFYCHYEUJULUMJIABDUNUORZYAENMABXTUKYFUKSSUPRTAUQURABXSXQYFAXSSTZYFS
+      USZSSUSZBYFXSUTYFSUPRZTACKVAZAYFVNSADVNTZUNVBTZYFVNUSIYMAVCURDUNVDVEVFVGZ
+      YIASVHURZBXSYFSVIVJAYHYIBYFXQUTYJTYNYOBYFSVKVEVLVOVMAXQYFTZVPZXRYAAYFSXQE
+      NVQZYQXTYQXSXQAYGYPYKVRZYQXQYQXQVNTZDXQVSUHZYQYPYTUUAVPZAYPVTYQYLYPUUBWAA
+      YLYPIVRDXQWBWCULWDZWFZWEZWGZWEYQYBWHPZGFXQQRZUKPZQRZYCUBZXQQRZUKPZQRZGYDU
+      BZXQQRZUKPZQRZVSYQUUGXRWHPZUUMQRZUUNVSYQUUGUUSYAWHPZQRUUTYQXRYAYRUUFWIYQU
+      VAUUMUUSQYQUVAXTUCPZUKPZUUMYQXTSTUVAUVCWQUUEXTWJWCYQUVBUULUKYQUVBXQXSUCPZ
+      QRZUULYQUVBXQXSQRZUCPUVEYQXTUVFUCYQXSXQYSUUDWKWLYQXQXSUUCYSWMWNYQUVEXQUUK
+      QRUULYQUVDUUKXQQYQCACSTYPKVRWOWPYQXQUUKUUDYQUUKAUUKVNTYPAYCYEWRVRZWFZWKWN
+      WNWLWNWPWNYQUUSUUJUUMYQXRYRWSYQGUUIAGVNTYPJVRZYQUUIYQUUHYQFXQAFVNTYPHVRZU
+      UCWTXAZXBWTYQUUMYQUULYQUUKXQUVGUUCWTXAZXBYQUUMUVLXCOXDXEYQUUNGUUIUUMQRZQR
+      UURYQGUUIUUMYQGUVIWFYQUUIUVKXFYQUUMUVLXFXGYQUVMUUQGQYQUVMUUHUULXHRZUKPZUU
+      QYQUVOUVMYQUUHSTUULSTUVOUVMWQYQFXQYQFUVJWFZUUDWEYQUUKXQUVHUUDWEUUHUULXPVE
+      XIYQUVNUUPUKYQUVNFUUKXHRZXQQRZUUPYQUVRUVNYQFUUKXQUVPUVHUUDXJXIYQUVQUUOXQQ
+      YQUVQFYCUDRZUUOYQFYCUVPYQYCAYCVNTYPYEVRWFZXKYQUUOUVSYQYCFUVTUVPXLXIWNXMWN
+      WLWNWPWNXNXO $.
+  $}
+
+  ${
+    $d F s x y $.  $d H s x $.  $d M x $.  $d U s x y $.  $d ph s x $.
+    laplrayhol.h $e |- ( ph -> H e. RR ) $.
+    laplrayhol.u $e |- ( ph -> U e. RR ) $.
+    laplrayhol.m $e |- ( ph -> M e. RR ) $.
+    laplrayhol.mb $e |- ( ph -> F e. MblFn ) $.
+    laplrayhol.f $e |- ( ph -> F : ( U [,) +oo ) --> CC ) $.
+    laplrayhol.l $e |- ( ( ph /\ x e. ( U [,) +oo ) ) -> ( abs ` ( F ` x ) ) <_
+      ( M x. ( exp ` ( H x. x ) ) ) ) $.
+    $( An exponential growth bound for a measurable complex function on any
+       right ray makes its Laplace transform holomorphic on the full half-plane
+       to the right of the growth exponent.  No hypothesis on an extension of
+       the coefficient outside the ray is needed.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    laplrayhol $p |- ( ph -> ( ( s e. ( `' Re " ( H (,) +oo ) ) |-> S. ( U [,)
+      +oo ) ( ( F ` x ) x. ( exp ` ( -u s x. x ) ) ) _d x ) : ( `' Re " ( H (,)
+      +oo ) ) --> CC /\ dom ( CC _D ( s e. ( `' Re " ( H (,) +oo ) ) |-> S. ( U
+      [,) +oo ) ( ( F ` x ) x. ( exp ` ( -u s x. x ) ) ) _d x ) ) = ( `' Re " (
+      H (,) +oo ) ) ) ) $=
+      ( co cc cfv cmul wcel cc0 cr vy cre ccnv cpnf cioo cima cico cv cneg citg
+      ce cmpt wf cdv cdm wceq cif cxr wss pnfxr a1i icossre syl2anc ccnfld eqid
+      ctopn repreimaioopn wa id eleq1d ifbid fveq2d ifeq1d eqtrd cbvmptv fveq1i
+      eqidd simpll jca ffvelcdmda syl wn 0cn ifclda fvmpt2d cibl iftrued oveq1d
+      simpr mpteq2dva cabs cmin cdiv cle wbr adantr clt elrepreimaioopnf simpld
+      sylib simprd cmbf laplraybnd laplsubhol itgeq2dv feq1d mpbid oveq2d dmeqd
+      eqeltrd eqtr3d ) AUBUCEUDUENUFZOGXLBCUDUGNZBUHZDPZGUHZUIXNQNUKPZQNZUJZULZ
+      UMZOXTUNNZUOZXLUPAXLOGXLBXMXNXMRZXOSUQZXQQNZUJZULZUMZYAAYIOYHUNNZUOZXLUPZ
+      ABXMYEXLUATUAUHZXMRZYMDPZSUQZULZGACTRZUDURRZXMTUSIYSAUTVACUDVBVCXLVDVFPZR
+      AEUDYTYTVEVGVAAXNTRZVHZXNYQPZXNBTYEULZPZYEUUCUUEUPUUBXNYQUUDUABTYPYEYMXNU
+      PZYPYDYOSUQYEUUFYNYDYOSUUFYMXNXMUUFVIZVJVKUUFYDYOXOSUUFYMXNDUUGVLVMVNVOVP
+      VAABTYEUUDOAUUDVQUUBYDXOSOUUBYDVHZAYDVHZXOORUUHAYDAUUAYDVRUUBYDWIVSAXMOXN
+      DLVTWASORUUBYDWBVHWCVAWDZWEVNUUJAXPXLRZVHZBXMYFULBXMXRULZWFUULBXMYFXRUULY
+      DVHZYEXOXQQUUNYDXOSUULYDWIZWGWHZWJUULUUMWFRXSWKPFXPUBPZEWLNZUICQNUKPUURWM
+      NQNWNWOUULBXPCDEFAETRUUKHWPAYRUUKIWPAFTRUUKJWPUULXPORZEUUQWQWOZUULUUKUUSU
+      UTVHAUUKWIEXPWRWTZWSUULUUSUUTUVAXAADXBRUUKKWPAXMODUMUUKLWPUUNUUIXOWKPFEXN
+      QNUKPQNWNWOUUNAYDAUUKYDVRUUOVSMWAXCWSXJXDZWSAXLOYHXTAGXLYGXSUULBXMYFXRUUP
+      XEWJZXFXGAYKYCXLAYJYBAYHXTOUNUVCXHXIAYIYLUVBXAXKVS $.
+  $}
+
+  ${
+    $d A x $.  $d B x $.  $d I k x $.  $d S k x $.  $d T x $.  $d k ph x $.
+    laplfsumexp.i $e |- ( ph -> I e. Fin ) $.
+    laplfsumexp.s $e |- ( ph -> S e. CC ) $.
+    laplfsumexp.a $e |- ( ( ph /\ k e. I ) -> A e. CC ) $.
+    laplfsumexp.b $e |- ( ( ph /\ k e. I ) -> B e. CC ) $.
+    laplfsumexp.t $e |- ( ( ph /\ k e. I ) -> T e. RR ) $.
+    laplfsumexp.re $e |- ( ( ph /\ k e. I ) -> ( Re ` B ) < ( Re ` S ) ) $.
+    $( The Laplace transform of a finite sum of exponentials switched on at
+       independent real times is a sum of simple fractions with the
+       corresponding time shifts.  Both weights and growth exponents may be
+       complex.  Taking zero growth gives a transform of jumps, and coincident
+       start times give the transform of an exponential polynomial.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    laplfsumexp $p |- ( ph -> ( ( x e. RR |-> ( sum_ k e. I ( A x. if ( T <_ x
+      , ( exp ` ( B x. x ) ) , 0 ) ) x. ( exp ` ( -u S x. x ) ) ) ) e. L^1 /\
+      S. RR ( sum_ k e. I ( A x. if ( T <_ x , ( exp ` ( B x. x ) ) , 0 ) ) x.
+      ( exp ` ( -u S x. x ) ) ) _d x = sum_ k e. I ( A x. ( ( exp ` ( -u ( S -
+      B ) x. T ) ) / ( S - B ) ) ) ) ) $=
+      ( cr cmul co cc0 wcel cc cv cle wbr cfv cif cneg cmpt cibl citg cmin cdiv
+      ce csu wceq wa cfn adantr negcld simpr recnd mulcld efcld ifcld fsummulc1
+      0cnd an32s mulassd iftrued oveq1d caddc syl2anc eqcomd adddird negsubdi2d
+      efadd negsubd fveq2d eqtr4d wn iffalsed mul02d pm2.61dan oveq2d mpteq2dva
+      eqtrd sumeq2dv cdm rembl a1i subcld anasss cre recld posdifd mpbid resubd
+      cvol breqtrrd itgefnegr simpld iblmulc2 itgfsum eqeltrd itgeq2dv itgmulc2
+      clt simprd eqtr3d 3eqtrd jca ) ABOHCFBUAZUBUCZDXKPQZULUDZRUEZPQZGUMEUFZXK
+      PQZULUDZPQZUGZUHSBOXTUIZHCEDUJQZUFZFPQULUDYCUKQZPQZGUMZUNAYABOHCXLYDXKPQZ
+      ULUDZRUEZPQZGUMZUGZUHABOXTYLAXKOSZUOZXTHXPXSPQZGUMYLYOHXPXSGAHUPSYNIUQYOX
+      RYOXQXKAXQTSZYNAEJURZUQYOXKAYNUSUTVAVBAGUAHSZYNXPTSAYSUOZYNUOZCXOYTCTSYNK
+      UQZUUAXLXNRTUUAXMUUADXKYTDTSYNLUQZUUAXKYTYNUSUTZVAZVBUUAVEZVCZVAVFVDYOHYP
+      YKGAYSYNYPYKUNUUAYPCXOXSPQZPQYKUUACXOXSUUBUUGUUAXRUUAXQXKYTYQYNAYQYSYRUQU
+      QZUUDVAZVBZVGUUAUUHYJCPUUAXLUUHYJUNUUAXLUOZUUHYIYJUULUUHXNXSPQZYIUULXOXNX
+      SPUULXLXNRUUAXLUSZVHVIUUAUUMYIUNXLUUAUUMXMXRVJQZULUDZYIUUAUUPUUMUUAXMTSXR
+      TSUUPUUMUNUUEUUJXMXRVOVKVLUUAUUOYHULUUAUUODXQVJQZXKPQZYHUUAUURUUOUUADXQXK
+      UUCUUIUUDVMVLUUAUUQYDXKPUUAUUQDEUJQZYDUUADEUUCYTETSZYNAUUTYSJUQZUQZVPUUAY
+      DUUSUUAEDUVBUUCVNVLWEVIWEVQWEUQWEUULXLYIRUUNVHVRUUAXLVSZUOZUUHRYJUVDUUHRX
+      SPQRUVDXORXSPUVDXLXNRUUAUVCUSZVTVIUVDXSUUAXSTSUVCUUKUQWAWEUVDXLYIRUVEVTVR
+      WBWCWEVFWFWEZWDAYMUHSZBOYLUIZHBOYKUIZGUMZUNZABOHYKGTOWQWGSAWHWIIAYNYSYKTS
+      ZAYSYNUVLUUACYJUUBUUAXLYIRTUUAYHUUAYDXKYTYDTSYNYTYCYTEDUVALWJZURUQUUDVAVB
+      UUFVCZVAVFWKYTBOYJCTKUVNYTBOYJUGUHSZBOYJUIZYEUNZYTBFYCUVMYTREWLUDZDWLUDZU
+      JQZYCWLUDXFYTUVSUVRXFUCRUVTXFUCNYTUVSUVRYTDLWMAUVROSYSAEJWMUQWNWOYTEDUVAL
+      WPWRMWSZWTZXAXBZWTXCAYBUVHUVJYGABOXTYLUVFXDAUVGUVKUWCXGAHUVIYFGYTCUVPPQUV
+      IYFYTBOYJCTKUVNUWBXEYTUVPYECPYTUVOUVQUWAXGWCXHWFXIXJ $.
+  $}
+
+  ${
+    $d A x $.  $d B x $.  $d C v x $.  $d F j k x $.  $d F k v x $.
+    $d H s x $.  $d I i x $.  $d K v x $.  $d M x $.  $d R s x $.  $d S i x $.
+    $d S j k x $.  $d S s x $.  $d S k v x $.  $d T x $.  $d U s x $.
+    $d i ph x $.  $d k ph v x $.  $d ph s x $.
+    dsabelmod.g $e |- G = ( s e. ( `' Re " ( H (,) +oo ) ) |-> S. ( U [,) +oo )
+      ( ( R ` x ) x. ( exp ` ( -u s x. x ) ) ) _d x ) $.
+    dsabelmod.f $e |- ( ph -> F : NN --> CC ) $.
+    dsabelmod.k $e |- ( ph -> K e. RR ) $.
+    dsabelmod.c0 $e |- ( ph -> 0 <_ C ) $.
+    dsabelmod.i $e |- ( ph -> I e. Fin ) $.
+    dsabelmod.s $e |- ( ph -> S e. CC ) $.
+    dsabelmod.cs $e |- ( ph -> C < ( Re ` S ) ) $.
+    dsabelmod.u $e |- ( ph -> U e. RR ) $.
+    dsabelmod.h $e |- ( ph -> H e. RR ) $.
+    dsabelmod.m $e |- ( ph -> M e. RR ) $.
+    dsabelmod.r $e |- ( ph -> R : ( U [,) +oo ) --> CC ) $.
+    dsabelmod.mb $e |- ( ph -> R e. MblFn ) $.
+    dsabelmod.hs $e |- ( ph -> H < ( Re ` S ) ) $.
+    dsabelmod.abs $e |- ( ( ph /\ v e. ( 0 [,) +oo ) ) -> sum_ k e. ( 1 ... (
+      |_ ` ( exp ` v ) ) ) ( abs ` ( F ` k ) ) <_ ( K x. ( exp ` ( C x. v ) ) )
+      ) $.
+    dsabelmod.a $e |- ( ( ph /\ i e. I ) -> A e. CC ) $.
+    dsabelmod.b $e |- ( ( ph /\ i e. I ) -> B e. CC ) $.
+    dsabelmod.t $e |- ( ( ph /\ i e. I ) -> T e. RR ) $.
+    dsabelmod.bs $e |- ( ( ph /\ i e. I ) -> ( Re ` B ) < ( Re ` S ) ) $.
+    dsabelmod.val $e |- ( ( ph /\ x e. RR ) -> if ( 0 <_ x , sum_ k e. ( 1 ...
+      ( |_ ` ( exp ` x ) ) ) ( F ` k ) , 0 ) = ( sum_ i e. I ( A x. if ( T <_ x
+      , ( exp ` ( B x. x ) ) , 0 ) ) + if ( x e. ( U [,) +oo ) , ( R ` x ) , 0
+      ) ) ) $.
+    dsabelmod.bd $e |- ( ( ph /\ x e. ( U [,) +oo ) ) -> ( abs ` ( R ` x ) ) <_
+      ( M x. ( exp ` ( H x. x ) ) ) ) $.
+    $( A finite expansion of cumulative Dirichlet coefficients into delayed
+       exponentials gives an explicit sum of pole terms.  A measurable
+       remainder on any ray that grows at a smaller exponential rate
+       contributes a Laplace transform holomorphic on its own half-plane.
+       Start times, growth exponents and complex weights are independent.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    dsabelmod $p |- ( ph -> ( ( G : ( `' Re " ( H (,) +oo ) ) --> CC /\ dom (
+      CC _D G ) = ( `' Re " ( H (,) +oo ) ) ) /\ seq 1 ( + , ( j e. NN |-> ( (
+      F ` j ) / ( j ^c S ) ) ) ) ~~> ( S x. ( sum_ i e. I ( A x. ( ( exp ` ( -u
+      ( S - B ) x. T ) ) / ( S - B ) ) ) + ( G ` S ) ) ) ) ) $=
+      ( cre ccnv cpnf cioo co cima cc wf cdv cdm wceq wa caddc cn cfv ccxp cdiv
+      cv cmpt c1 cseq cmin cneg cmul ce csu cli wbr cico citg laplrayhol simpld
+      feq1i sylibr oveq2i dmeqi a1i simprd jca cr cc0 cle cfl cfz cif cibl wcel
+      eqtrd laplabel ovif negcld adantr simpr recnd mulcld mul02d ifeq2d eqcomd
+      efcld oveq1d cfn an32s simplr 0cnd fsumcl simpll ffvelcdmda syl wn ifclda
+      ifcld adddird itgeq2dv laplfsumexp cxr wss pnfxr icossre syl2anc oveq2d
+      cvol rembl cabs laplraybnd itgmulzext itgadd oveq12d clt elrepreimaioopnf
+      3eqtrd simpl negeqd fveq2d itgex fvmpt eqtr4d breqtrd ) AVAVBPVCVDVEVFZVG
+      OVHZVGOVIVEZVJZUURVKZVLVMLVNLVRZNVOUVCHVPVEVQVEVSVTWAZHQDHEWBVEZWCIWDVEWE
+      VOUVEVQVEWDVEKWFZHOVOZVMVEZWDVEZWGWHAUUSUVBAUURVGTUURBJVCWIVEZBVRZGVOZTVR
+      ZWCZUVKWDVEZWEVOZWDVEZWJZVSZVHZUUSAUVTVGUVSVIVEZVJZUURVKZABJGPSTUIUHUJULU
+      KUTWKZWLUURVGOUVSUAWMWNAUVAUWBUURUVAUWBVKAUUTUWAOUVSVGVIUAWOWPWQAUVTUWCUW
+      DWRXHWSAUVDHBWTXAUVKXBWHZVTUVKWEVOXCVOXDVEMVRNVOMWFZHWCZUVKWDVEZWEVOZWDVE
+      ZXAXEZWJZWDVEZUVIWGABWTUWKVSXFXGUVDUWMWGWHABCFHLMNRUBUCUDUNUFUGXIWRAUWLUV
+      HHWDAUWLUVFBUVJUVLUWIWDVEZWJZVMVEZUVHAUWLBWTQDIUVKXBWHZEUVKWDVEZWEVOZXAXE
+      ZWDVEZKWFZUWIWDVEZUVKUVJXGZUVLXAXEZUWIWDVEZVMVEZWJBWTUXCWJZBWTUXFWJZVMVEU
+      WPABWTUWKUXGAUVKWTXGZVLZUWKUWEUWFXAXEZUWIWDVEZUXGUXKUXMUWKUXKUXMUWEUWJXAU
+      WIWDVEZXEZUWKUXMUXOVKUXKUWEUWFXAUWIWDXJWQUXKUWEUXNXAUWJUXKUWIUXKUWHUXKUWG
+      UVKAUWGVGXGUXJAHUFXKXLUXKUVKAUXJXMXNXOXSZXPXQXHXRUXKUXMUXBUXEVMVEZUWIWDVE
+      UXGUXKUXLUXQUWIWDUSXTUXKUXBUXEUWIUXKQUXAKAQYAXGUXJUEXLUXKKVRQXGZVLZDUWTAU
+      XRUXJDVGXGZAUXRVLZUXTUXJUOXLYBUXSUWQUWSXAVGUXSUWRUXSEUVKAUXRUXJEVGXGZUYAU
+      YBUXJUPXLYBUXSUVKAUXJUXRYCXNXOXSUXSYDYKXOYEZUXKUXDUVLXAVGUXKUXDVLZAUXDVLU
+      VLVGXGUYDAUXDAUXJUXDYFUXKUXDXMWSAUVJVGUVKGUKYGYHUXKUXDYIVLYDYJZUXPYLXHXHY
+      MABWTUXCUXFVGUXKUXBUWIUYCUXPXOABWTUXCVSXFXGZUXHUVFVKZABDEHIKQUEUFUOUPUQUR
+      YNZWLUXKUXEUWIUYEUXPXOABWTUXFVSXFXGZUXIUWOVKZABUVJUVLUWIWTAJWTXGVCYOXGZUV
+      JWTYPUHUYKAYQWQJVCYRYSWTUUAVJXGAUUBWQUXPABUVJUWNVSXFXGUWOUUCVOSHVAVOZPWBV
+      EZWCJWDVEWEVOUYMVQVEWDVEXBWHABHJGPSUIUHUJUFUMULUKUTUUDWLUUEZWLUUFAUXHUVFU
+      XIUWOVMAUYFUYGUYHWRAUYIUYJUYNWRUUGUUJAUVGUWOUVFVMAHUURXGZUVGUWOVKAHVGXGZP
+      UYLUUHWHZVLUYOAUYPUYQUFUMWSPHUUIWNTHUVRUWOUUROUVMHVKZBUVJUVQUWNUYRUXDVLZU
+      VPUWIUVLWDUYSUVOUWHWEUYSUVNUWGUVKWDUYSUVMHUYRUXDUUKUULXTUUMYTYMUABUVJUWNU
+      UNUUOYHYTUUPYTUUQWS $.
+  $}
+
+  ${
+    $d A x $.  $d B x $.  $d C x $.  $d N x $.
+    hashdvdserr.a $e |- ( ph -> A e. RR ) $.
+    hashdvdserr.b $e |- ( ph -> B e. RR ) $.
+    hashdvdserr.ab $e |- ( ph -> A <_ B ) $.
+    hashdvdserr.n $e |- ( ph -> N e. NN ) $.
+    hashdvdserr.c $e |- ( ph -> C e. ZZ ) $.
+    $( The number of integers in one residue class between two real cutoffs,
+       excluding the lower cutoff and including the upper, differs from the
+       interval length divided by the modulus by less than one.  The residue
+       representative is unrestricted.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    hashdvdserr $p |- ( ph -> ( abs ` ( ( # ` { x e. ( ( ( |_ ` A ) + 1 ) ... (
+      |_ ` B ) ) | N || ( x - C ) } ) - ( ( B - A ) / N ) ) ) < 1 ) $=
+      ( cmin co wbr cfl cfv c1 cdiv clt wcel cv cdvds caddc cfz crab chash cabs
+      cr flcld peano2zd cuz eqid cz zred recnd crp 1rp a1i rpcnd pncand eqeltrd
+      cle flle syl xrletr2d wb flge syl2anc mpbid eqbrtrd eluzd hashdvds oveq1d
+      fveq2d oveq2d eqtrd cneg negsubd eqcomd znegcld fladdz 3eqtrd cn resubcld
+      wceq fldiv oveq12d nnrpd rpne0d redivcld subcld divcld abssubd divsubdird
+      rpred nnncan2d sub4d wa cc0 0red fraclt1 addlidd ltsubaddd mpbird fracge0
+      breqtrrd ltletrd readdcld addge02d jca absdifltd ) AFBUAELMUBNBCOPZQUCMZD
+      OPZUDMUEUFPZDCLMZFRMZLMUGPZDELMZFRMZXTOPZLMZCELMZFRMZYDOPZLMZLMZUGPZQSAXR
+      XQXOLMZUGPYHAXOXQAXOAXOYAYELMZUHAXOXNELMZFRMZOPZXLELMZFRMZOPZLMZYJAXOYMXM
+      QLMZELMZFRMZOPZLMYQABXMXNEFJAXLACGUIZUJAYRXNYRUKPZUUCULAYRXLUMAXLQAXLAXLU
+      UBUNUOZAQQUPTAUQURZUSZUTZUUBVAADHUIZAYRXLXNVBUUGAXLDVBNZXLXNVBNZAXLCDACUH
+      TZXLCVBNGCVCVDIVEADUHTZXLUMTUUIUUJVFHUUBDXLVGVHVIVJVKKVLAUUAYPYMLAYTYOOAY
+      SYNFRAYRXLELUUGVMVMVNVOVPAYMYAYPYELAYMXSOPZFRMZOPZYAAYLUUNOAYKUUMFRAUUMYK
+      AUUMDEVQZUCMZOPZXNUUPUCMZYKAUURUUMAUUQXSOADEADHUOZAEAEKUNZUOZVRVNVSAUULUU
+      PUMTZUURUUSWEHAEKVTZDUUPWAVHAXNEAXNAXNUUHUNUOUVBVRWBVSVMVNAXSUHTFWCTZUUOY
+      AWEADEHUVAWDZJXSFWFVHVPAYPYCOPZFRMZOPZYEAYOUVHOAYNUVGFRAUVGYNAUVGCUUPUCMZ
+      OPZXLUUPUCMZYNAUVKUVGAUVJYCOACEACGUOZUVBVRVNVSAUUKUVCUVKUVLWEGUVDCUUPWAVH
+      AXLEUUDUVBVRWBVSVMVNAYCUHTUVEUVIYEWEACEGUVAWDZJYCFWFVHVPWGVPZAYAYEAYAAXTA
+      XSFUVFAFAFJWHZWOZAFUVPWIZWJZUIUNZAYEAYDAYCFUVNUVQUVRWJZUIUNZWDVAUOAXPFADC
+      UUTUVMWKAFUVPUSZUVRWLWMAYIYGUGAYIXTYDLMZYJLMYGAXQUWDXOYJLAUWDXQAUWDXSYCLM
+      ZFRMZXQAUWFUWDAXSYCFADEUUTUVBWKZACEUVMUVBWKZUWCUVRWNVSAUWEXPFRADCEUUTUVMU
+      VBWPVMVPVSUVOWGAXTYDYAYEAXSFUWGUWCUVRWLAYCFUWHUWCUVRWLAYAUVTUOAYEUWBUOWQV
+      PVNVPAYHQSNYFQLMZYBSNZYBYFQUCMZSNZWRAUWJUWLAUWIWSYBAYFQAYDYEUWAUWBWDZAQUU
+      EWOZWDAWTZAXTYAUVSUVTWDZAUWIWSSNYFWSQUCMZSNAYFQUWQSAYDUHTZYFQSNUWAYDXAVDA
+      QUUFXBXFAYFQWSUWMUWNUWOXCXDAXTUHTZWSYBVBNUVSXTXEVDXGAYBQUWKUWPUWNAYFQUWMU
+      WNXHAUWSYBQSNUVSXTXAVDAWSYFVBNZQUWKVBNAUWRUWTUWAYDXEVDAQYFUWNUWMXIVIXGXJA
+      YBYFQUWPUWMUWNXKXDVJ $.
+  $}
+
+  ${
+    $d D y $.  $d F x y $.  $d G x y $.  $d ph x y $.
+    fsumfiberr.a $e |- ( ph -> A e. Fin ) $.
+    fsumfiberr.d $e |- ( ph -> D e. Fin ) $.
+    fsumfiberr.g $e |- ( ph -> G : A --> D ) $.
+    fsumfiberr.f $e |- ( ( ph /\ y e. D ) -> ( F ` y ) e. CC ) $.
+    fsumfiberr.b $e |- ( ( ph /\ y e. D ) -> B e. CC ) $.
+    fsumfiberr.e $e |- ( ( ph /\ y e. D ) -> E e. RR ) $.
+    fsumfiberr.l $e |- ( ( ph /\ y e. D ) -> ( abs ` ( ( # ` ( `' G " { y } ) )
+      - B ) ) <_ E ) $.
+    $( Compare a finite sample with prescribed masses on a finite codomain.
+       The error of a weighted sum is bounded by the sum of the individual
+       fiber discrepancies times the moduli of the weights.  Empty fibers are
+       included.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    fsumfiberr $p |- ( ph -> ( abs ` ( sum_ x e. A ( F ` ( G ` x ) ) - sum_ y
+      e. D ( B x. ( F ` y ) ) ) ) <_ sum_ y e. D ( E x. ( abs ` ( F ` y ) ) ) )
+      $=
+      ( cfv co csu wcel ccnv cv csn cima chash cmin cmul cabs cle wa cc cfn cn0
+      cdm wss cnvimass a1i fdmd sseqtrd hashcl syl nn0cnd adantr mulcld fsumsub
+      ssfid subdird sumeq2dv crn ffnd frnd sselda syldan fsumfibercnt cc0 c0 wn
+      simpr eldifn df-rn eleq2i sylnib ndmima fveq2d hash0 eqtrdi oveq1d eldifi
+      sylan2 mul02d eqtrd fsumss 3eqtr4d subcld fsumabs abscld remulcld absmuld
+      cdif wceq absge0d lemul1ad eqbrtrd fsumle xrletr2d eqbrtrrd ) AFIUAZCUBZU
+      CZUDZUEQZEUFRZXHHQZUGRZCSZUHQZDBUBIQHQBSZFEXMUGRZCSZUFRZUHQFGXMUHQZUGRZCS
+      ZUIAXOXTUHAFXKXMUGRZXRUFRZCSFYDCSZXSUFRXOXTAFYDXRCKAXHFTZUJZXKXMAXKUKTZYG
+      AXKAXJULTXKUMTADXJJAXJIUNZDXJYJUOAIXIUPUQADFILURUSVFXJUTVAVBZVCZMVDYHEXMN
+      MVDVEAFXNYECYHXKEXMYLNMVGVHAXQYFXSUFAXQIVIZYDCSYFABCDHIJADFILVJAXHYMTZYGX
+      MUKTZAYMFXHADFILVKZVLMVMZVNAYMFYDCYPAYNUJXKXMAYIYNYKVCYQVDAXHFYMWSTZUJZYD
+      VOXMUGRVOYSXKVOXMUGYSXKVPUEQVOYSXJVPUEYSXHXGUNZTZVQXJVPWTYSYNUUAYSYRYNVQA
+      YRVRXHFYMVSVAYMYTXHIVTWAWBXHXGWCVAWDWEWFWGYSXMYRAYGYOXHFYMWHMWIWJWKKWLWKW
+      GWMWDAXPFXNUHQZCSYCAFXNCKYHXLXMYHXKEYLNWNZMVDZWOAFUUBYBCKYHXNUUDWPYHGYAOY
+      HXMMWPZWQYHUUBXLUHQZYAUGRYBUIYHXLXMUUCMWRYHUUFGYAYHXLUUCWPOUUEYHXMMXAPXBX
+      CXDXEXF $.
+  $}
+
+  ${
+    $d A k x y $.  $d A u x y $.  $d B k x y $.  $d B u x y $.  $d F x y $.
+    $d N k x y $.  $d N u x y $.  $d ph u x y $.
+    fsummoderr.a $e |- ( ph -> A e. RR ) $.
+    fsummoderr.b $e |- ( ph -> B e. RR ) $.
+    fsummoderr.ab $e |- ( ph -> A <_ B ) $.
+    fsummoderr.n $e |- ( ph -> N e. NN ) $.
+    fsummoderr.f $e |- ( ( ph /\ y e. ( 0 ..^ N ) ) -> ( F ` y ) e. CC ) $.
+    $( Over any real interval open at the left and closed at the right, a
+       complex periodic weight differs from its period mean times the interval
+       length by at most the sum of the absolute weights in one period.  This
+       includes incomplete periods at both ends.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    fsummoderr $p |- ( ph -> ( abs ` ( sum_ x e. ( ( ( |_ ` A ) + 1 ) ... ( |_
+      ` B ) ) ( F ` ( x mod N ) ) - ( ( ( B - A ) / N ) x. sum_ y e. ( 0 ..^ N
+      ) ( F ` y ) ) ) ) <_ sum_ y e. ( 0 ..^ N ) ( abs ` ( F ` y ) ) ) $=
+      ( cfv c1 co cmin cabs wcel syl adantr vu vk cfl caddc cfz cv cmo csu cdiv
+      cc0 cfzo cmul cle cmpt wceq simpr oveq1 eqid fvmpt fveq2d sumeq2dv eqcomd
+      wa cfn fzofi a1i recnd subcld nnrpd rpcnd rpne0d divcld fsummulc2 oveq12d
+      ovex fzfi cz cn elfzelz zmodfzo syl2anc fmpttd cc 1re ccnv csn cima chash
+      cr cdvds crab wb fvex elsn zmodidfzoimp eqeq12d ad2antrr elfzoelz moddvds
+      wbr syl3anc 3bitrd pm5.32da wfn ffnd elpreima breq2d elrab 3bitr4d oveq1d
+      eqrdv cn0 rabfi hashcl nn0cnd abscld hashdvdserr ltled eqbrtrd fsumfiberr
+      mullidd breqtrd ) ADUCMNUDOZEUCMZUEOZBUFZGUGOZFMZBUHZEDPOZGUIOZUJGUKOZCUF
+      ZFMZCUHULOZPOZQMZYLNYNQMZULOZCUHZYLYRCUHUMAYQYEYFUAYEUAUFZGUGOZUNZMZFMZBU
+      HZYLYKYNULOCUHZPOZQMYTUMAYPUUHQAYIUUFYOUUGPAUUFYIAYEUUEYHBAYFYERZVCZUUDYG
+      FUUJUUIUUDYGUOZAUUIUPUAYFUUBYGYEUUCUUAYFGUGUQUUCURYFGUGVOUSZSUTVAVBAYLYNY
+      KCYLVDRAUJGVEVFZAYJGAEDAEIVGADHVGVHAGAGKVIZVJAGUUNVKVLZLVMVNUTABCYEYKYLNF
+      UUCYEVDRZAYCYDVPVFZUUMAUAYEUUBYLAUUAYERZVCZUUAVQRZGVRRZUUBYLRUUSUURUUTAUU
+      RUPUUAYCYDVSSAUVAUURKTUUAGVTWAWBZLAYKWCRYMYLRZUUOTZNWIRAUVCVCZWDVFZUVEUUC
+      WEYMWFZWGZWHMZYKPOZQMGUBUFZYMPOZWJWTZUBYEWKZWHMZYKPOZQMZNUMUVEUVJUVPQUVEU
+      VIUVOYKPUVEUVHUVNWHUVEBUVHUVNUVEUUIUUDUVGRZVCZUUIGYFYMPOZWJWTZVCZYFUVHRZY
+      FUVNRZUVEUUIUVRUWAUVEUUIVCZUVRUUDYMUOZYGYMGUGOZUOZUWAUVRUWFWLUWEUUDYMYFUU
+      CWMWNVFUWEUUDYGYMUWGUWEUUIUUKUVEUUIUPZUULSUWEUWGYMUVEUWGYMUOZUUIUVEUVCUWJ
+      AUVCUPZYMGWOSTVBWPUWEUVAYFVQRZYMVQRZUWHUWAWLAUVAUVCUUIKWQUWEUUIUWLUWIYFYC
+      YDVSSUVEUWMUUIUVEUVCUWMUWKYMUJGWRSZTYFYMGWSXAXBXCUVEUUCYEXDZUWCUVSWLAUWOU
+      VCAYEYLUUCUVBXETYEYFUVGUUCXFSUWDUWBWLUVEUVMUWAUBYFYEUVKYFUOUVLUVTGWJUVKYF
+      YMPUQXGXHVFXIXKUTXJUTUVEUVQNUVEUVPUVEUVOYKUVEUVOUVEUVNVDRZUVOXLRUVEUUPUWP
+      AUUPUVCUUQTUVMUBYEXMSUVNXNSXOUVDVHXPUVFUVEUBDEYMGADWIRUVCHTAEWIRUVCITADEU
+      MWTUVCJTAUVAUVCKTUWNXQXRXSXTXSAYLYSYRCUVEYRUVEYRUVEYNLXPVGYAVAYB $.
+  $}
+
+  ${
+    $d A x y $.  $d B x y $.  $d F x y $.  $d N u y $.  $d N x y $.
+    $d X u y $.  $d ph u y $.  $d ph x y $.
+    dchrintcterr.d $e |- D = ( Base ` ( DChr ` N ) ) $.
+    dchrintcterr.f $e |- F = ( X o. ( ZRHom ` ( Z/nZ ` N ) ) ) $.
+    dchrintcterr.x $e |- ( ph -> X e. D ) $.
+    dchrintcterr.a $e |- ( ph -> A e. RR ) $.
+    dchrintcterr.b $e |- ( ph -> B e. RR ) $.
+    dchrintcterr.ab $e |- ( ph -> A <_ B ) $.
+    $( A Dirichlet character summed on any real interval open at the left and
+       closed at the right has discrepancy at most the number of invertible
+       residues.  The mean is the density of units for the principal character
+       and zero for every other character.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    dchrintcterr $p |- ( ph -> ( abs ` ( sum_ x e. ( ( ( |_ ` A ) + 1 ) ... (
+      |_ ` B ) ) ( F ` x ) - ( ( B - A ) x. ( if ( X = ( 0g ` ( DChr ` N ) ) ,
+      ( phi ` N ) , 0 ) / N ) ) ) ) <_ ( phi ` N ) ) $=
+      ( vy cfv c1 co cc0 wcel vu cfl caddc cfz cmo csu cmin cdiv cfzo cmul cabs
+      cv cdchr c0g wceq cphi cif cle wa cn0 cn eqid dchrrcl nnnn0d adantr simpr
+      syl cz elfzelz zmodfzo syl2anc elfzoelz cdvds wbr zmodidfzoimp wb moddvds
+      syl3anc mpbid dchrintcong sumeq2dv czn czrh dchrintval cbs cres fveq2 cfn
+      fzofi a1i wf1o znf1o reseq1i wne nnne0d ifnefalse reseq2d eqtr3id f1oeq1d
+      f1oeq2d fvres adantl cc wf dchrf id ffvelcdmd fsumf1o eqtr3d eqtrd oveq2d
+      dchrsum recnd subcld nnrpd rpcnd dchrintcl fsumcl eqeltrrd rpne0d oveq12d
+      div32d fveq2d fsummoderr abscld cgcd cr dchr1int simprd 1re ifcld eqeltrd
+      0re dchrintabs iftrued breqtrrd wn dchrintn0 biimpd necon1bd abs0 eqbrtrd
+      imp eqtrdi iffalsed pm2.61dan fsumle 0zd simpld breqtrd xrletr2d eqbrtrrd
+      0le0 eqidd ) ACUBPQUCRZDUBPZUDRZBULZGUERZFPZBUFZDCUGRZGUHRZSGUIRZOULZFPZO
+      UFZUJRZUGRZUKPZUUQUURFPZBUFZUVBHGUMPZUNPZUOGUPPZSUQZGUHRUJRZUGRZUKPUVOURA
+      UVIUVRUKAUVAUVLUVHUVQUGAUUQUUTUVKBAUURUUQTZUSZUUSUURFGHJAGUTTZUVSAGAHETZG
+      VATZKEUVMGHUVMVBZIVCVGZVDZVEUVTUUSUVDTZUUSVHTZUVTUURVHTZUWCUWGUVTUVSUWIAU
+      VSVFUURUUOUUPVIVGZAUWCUVSUWEVEZUURGVJVKZUUSSGVLVGZUWJUVTUUSGUERUUSUOZGUUS
+      UURUGRVMVNZUVTUWGUWNUWLUUSGVOVGUVTUWCUWHUWIUWNUWOVPUWKUWMUWJUUSUURGVQVRVS
+      VTWAAUVHUVCUVPUJRUVQAUVGUVPUVCUJAUVGUVDUVEGWBPZWCPZPZHPZOUFZUVPAUVDUVFUWS
+      OAUVEUVDTZUSZUVEFGHJAUWAUXAUWFVEUXBUXAUVEVHTAUXAVFUVESGVLVGZWDWAAUWPWEPZU
+      AULZHPZUAUFUWTUVPAUXDUXFUVDUWSUAOUWQUVDWFZUWRUXEUWRHWGUVDWHTASGWIWJZAGSUO
+      VHUVDUQZUXDUXGWKZUVDUXDUXGWKZAUXIUXDUWQUXIWFZWKZUXJAUWAUXMUWFUXDUXLGUXIUW
+      PUWPVBZUXDVBZUXLVBUXIVBWLZVGAUXIUXDUXLUXGAUXLUXLUXGUWQUWQUXIUWQVBWMZAUXIU
+      VDUWQAGSWNZUXIUVDUOZAGUWEWOGSVHUVDWPZVGZWQWRWSVSAUXIUVDUXDUXGUYAWTVSUXAUV
+      EUXGPUWRUOAUVEUVDUWQXAXBZAUXEUXDTZUSZUXDXCUXEHAUXDXCHXDUYCAUXDEUVMGHUWPUW
+      DUXNIUXOKXEVEUYCUYCAUYCXFXBZXGXHAUXDEUVNUVMGHUWPUAUWDUXNIUVNVBZKUXOXLXIXJ
+      ZXKAUVBGUVPADCADMXMACLXMXNAGAGUWEXOZXPAUVGUVPXCUYGAUVDUVFOUXHUXBUVEEFGHIJ
+      AUWBUXAKVEZUXCXQZXRXSAGUYHXTYBXJYAYCAUVJUVDUVFUKPZOUFZUVOABOCDFGLMNUWEUYJ
+      YDAUYLUVDUWRUVNPZOUFZUVOURAUVDUYKUYMOUXHUXBUVFUYJYEUXBUYMUVEGYFRQUOZQSUQZ
+      YGUXBUVNUVMWEPZTZUYMUYPUOZUXBUVEGAUWCUXAUWEVEUXCYHYIZUXBUYOQSYGQYGTUXBYJW
+      JSYGTUXBYMWJYKYLUXBUYOUYKUYMURVNUXBUYOUSZUYKQUYMURUXBUYKQURVNUYOUXBUVEEFG
+      HIJUYIUXCYNVEVUAUYMUYPQUXBUYSUYOUYTVEVUAUYOQSUXBUYOVFYOXJYPUXBUYOYQZUSZUY
+      KSUYMURVUCUYKSSURVUCUYKSUKPSVUCUVFSUKUXBVUBUVFSUOUXBUYOUVFSUXBUVFSWNUYOUX
+      BUVEEFGHIJUYIUXCYRYSYTUUCYCUUAUUDSSURVNVUCUUMWJUUBVUCUYMUYPSUXBUYSVUBUYTV
+      EVUCUYOQSUXBVUBVFUUEXJYPUUFUUGAUYNUVNUVNUOZUVOSUQZUVOAUXDUXEUVNPZUAUFUYNV
+      UEAUXDVUFUVDUYMUAOUXGUWRUXEUWRUVNWGUXHAUXJUXKAUXMUXJAUWAUXMAGAUYRUWCAUYRS
+      UWQPUVNPSGYFRQUOQSUQUOASGUWEAUUHYHUUIZUYQUVMGUVNUWDUYQVBZVCVGZVDUXPVGAUXI
+      UXDUXLUXGAUXLUXLUXGUXQAUXIUVDUWQAUXRUXSAGVUIWOUXTVGZWQWRWSVSAUXIUVDUXDUXG
+      VUJWTVSUYBUYDUXDXCUXEUVNAUXDXCUVNXDUYCAUXDUYQUVMGUVNUWPUWDUXNVUHUXOVUGXEV
+      EUYEXGXHAUXDUYQUVNUVMGUVNUWPUAUWDUXNVUHUYFVUGUXOXLXIAVUDUVOSAUVNUUNYOXJUU
+      JUUKUUL $.
+  $}
+
+  ${
+    $d F j x $.  $d j k ph x $.
+    mbfdsct.f $e |- ( ph -> F : NN --> CC ) $.
+    $( The cumulative sum of an arbitrary complex sequence up to the
+       exponential of a real cutoff is Lebesgue measurable on the whole line.
+       Each damped finite sum is integrable, the sequence stabilizes pointwise,
+       and the continuous nonzero damping factor can then be canceled.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    mbfdsct $p |- ( ph -> ( x e. RR |-> sum_ k e. ( 1 ... ( |_ ` ( exp ` x ) )
+      ) ( F ` k ) ) e. MblFn ) $=
+      ( c1 cfv co cmul cr wcel wa cn cc simpr cmpt cc0 wbr clt adantr vj cv cfl
+      ce cfz csu cneg fzfid ad2antrr elfznn syl ffvelcdmd fsumcl wss ccncf 1cnd
+      negcld ax-resscn ssid cncfmptc syl3anc cncfmptid syl2anc mulcncf efcncfn0
+      wf a1i cle cif cmbf wceq iftrued eqcomd wn simplr reefcld flcld zred 1red
+      c0 flle 0red ltnled mpbird wb eflt mpbid ef0 breqtrdi lelttrd cz 1zzd fzn
+      sumeq1d eqtrdi oveq1d recnd mulcld efcld mul02d iffalsed eqtr4d pm2.61dan
+      sum0 eqtrd mpteq2dva clog cvv nnuz fsumlogflc cibl citg ccxp cdiv cre re1
+      breqtrrd nnnn0d laplfsum simpld iblmbf sumex mbflim eqeltrd mbfmulcan
+      0lt1 ) ABFBUBZUDGZUCGZUEHZCUBZDGZCUFZFUGZYGIHZUDGZJAYGJKZLZYJYLCYRFYIUHYR
+      YKYJKZLZMNYKDAMNDVFZYQYSEUIYTYSYKMKYRYSOYKYIUJUKULUMABYOJABYNYGJAYNNKZJNU
+      NZNNUNZBJYNPJNUOHZKAFAUPZUQZUUCAURVGZUUDANUSVGZBYNJNUTVAAUUCUUDBJYGPUUEKU
+      UHUUIBJNVBVCVDVEABJYMYPIHZPBJQYGVHRZUUJQVIZPVJABJUUJUULYRUUKUUJUULVKYRUUK
+      LZUULUUJUUMUUKUUJQYRUUKOVLVMYRUUKVNZLZUUJQUULUUOUUJQYPIHQUUOYMQYPIUUOYMVT
+      YLCUFQUUOYJVTYLCUUOYIFSRZYJVTVKZUUOYIYHFUUOYIUUOYHUUOYGAYQUUNVOZVPZVQZVRU
+      USUUOVSUUOYHJKYIYHVHRUUSYHWAUKUUOYHQUDGZFSUUOYGQSRZYHUVASRZUUOUVBUUNYRUUN
+      OZUUOYGQUURUUOWBZWCWDUUOYQQJKUVBUVCWEUURUVEYGQWFVCWGWHWIWJUUOFWKKYIWKKUUP
+      UUQWEUUOWLUUTFYIWMVCWGWNYLCXDWOWPUUOYPYRYPNKUUNYRYOYRYNYGAUUBYQUUGTYRYGAY
+      QOZWQWRWSZTWTXEUUOUUKUUJQUVDXAXBXCXFABJFUAUBZUEHZYLYKXGGYGVHRYPQVIIHZCUFZ
+      UULUAFXHMXIAWLYRUACYPDYGAUUAYQETUVGUVFXJAUVHMKZLZBJUVKPZXKKZUVNVJKUVMUVOB
+      JUVKXLUVIYLYKFXMHXNHCUFFXNHVKUVMBFCDUVHAUUAUVLETAFNKUVLUUFTAQFXOGZSRUVLAQ
+      FUVPSQFSRAYFVGUVPFVKAXPVGXQTUVMUVHAUVLOXRXSXTUVNYAUKUVKXHKAUVLYQLLUVIUVJC
+      YBVGYCYDYE $.
+  $}
+
+  ${
+    $d B v x $.  $d F j k x $.  $d F k v x $.  $d K v x $.  $d S j k x $.
+    $d S k v x $.  $d U k x $.  $d k ph v x $.
+    dsabelcut.f $e |- ( ph -> F : NN --> CC ) $.
+    dsabelcut.k $e |- ( ph -> K e. RR ) $.
+    dsabelcut.b0 $e |- ( ph -> 0 <_ B ) $.
+    dsabelcut.s $e |- ( ph -> S e. CC ) $.
+    dsabelcut.bs $e |- ( ph -> B < ( Re ` S ) ) $.
+    dsabelcut.u $e |- ( ph -> U e. RR ) $.
+    dsabelcut.abs $e |- ( ( ph /\ v e. ( 0 [,) +oo ) ) -> sum_ k e. ( 1 ... (
+      |_ ` ( exp ` v ) ) ) ( abs ` ( F ` k ) ) <_ ( K x. ( exp ` ( B x. v ) ) )
+      ) $.
+    $( Restart Abel summation for a complex Dirichlet series at any real
+       logarithmic cutoff.  The series separates into its finite Dirichlet
+       polynomial and the Laplace integral of the cumulative increments after
+       that same cutoff.  The tail is absolutely integrable; cutoffs below the
+       first frequency and cutoffs at an atom are both allowed.  (Contributed
+       by Zhi Wang, 4-Dec-2026.) $)
+    dsabelcut $p |- ( ph -> ( ( x e. ( U [,) +oo ) |-> ( ( sum_ k e. ( 1 ... (
+      |_ ` ( exp ` x ) ) ) ( F ` k ) - sum_ k e. ( 1 ... ( |_ ` ( exp ` U ) ) )
+      ( F ` k ) ) x. ( exp ` ( -u S x. x ) ) ) ) e. L^1 /\ seq 1 ( + , ( j e.
+      NN |-> ( ( F ` j ) / ( j ^c S ) ) ) ) ~~> ( sum_ k e. ( 1 ... ( |_ ` (
+      exp ` U ) ) ) ( ( F ` k ) / ( k ^c S ) ) + ( S x. S. ( U [,) +oo ) ( (
+      sum_ k e. ( 1 ... ( |_ ` ( exp ` x ) ) ) ( F ` k ) - sum_ k e. ( 1 ... (
+      |_ ` ( exp ` U ) ) ) ( F ` k ) ) x. ( exp ` ( -u S x. x ) ) ) _d x ) ) )
+      ) $=
+      ( co wcel cc0 cpnf cico c1 cv ce cfv cfl cfz csu cmin cneg cmul cmpt cibl
+      caddc cn ccxp cdiv cseq citg cli wbr cle clog wa wceq simpr iftrued cc wf
+      cif adantr negcld cr elicopnf syl mpbid simpld recnd mulcld efcld reefcld
+      wb cn0 0red clt efgt0 ltled flge0nn0 syl2anc fsumlogfl flle efle xrletr2d
+      simprd cz flcld oveq2d sumeq1d oveq1d ifeq1d eqtrd oveq12d fzfid ad2antrr
+      flge elfznn ffvelcdmd fsumcl subdird eqtr4d wn 0cnd subidd c0 nn0red 1red
+      iffalsed ltnled mpbird eflt ef0 breqtrdi lelttrd 1zzd sum0 eqtrdi 3eqtr4d
+      fzn mul02d pm2.61dan cvv a1i ovex ifcld cre eqcomd jca itgcl wne cxr cvol
+      mpteq2dva wss pnfxr icossre icombl1 elexd laplabel sumex leltred laplfsum
+      recld iblsub iblss eqeltrrd itgsub cdif eldifi eldifn mtbid mtand letri3d
+      itgss itgeq2dv eqtr3d subaddd adddid cxpcld nnne0d cxpne0d divcld gt0ne0d
+      cdm nncnd fveq2 re0 necon3i divcan2d 3eqtrd breqtrd ) ABFUAUBRZUCBUDZUEUF
+      ZUGUFZUHRZHUDZIUFZHUIZUCFUEUFZUGUFZUHRZUWHHUIZUJRZEUKZUWCULRZUEUFZULRZUMZ
+      UNSUOGUPGUDZIUFUWTEUQRURRUMUCUSZUWLUWHUWGEUQRZURRZHUIZEBUWBUWRUTZULRZUORZ
+      VAVBABUWBTUWCVCVBZUWIUWQULRZTVKZUWLUWHUWGVDUFUWCVCVBUWQTVKULRZHUIZUJRZUMU
+      WSUNABUWBUXMUWRAUWCUWBSZVEZUXHUXMUWRVFUXOUXHVEZUXMUXIUWMUWQULRZUJRZUWRUXP
+      UXJUXIUXLUXQUJUXPUXHUXITUXOUXHVGZVHUXPUXLUXHUXQTVKZUXQUXOUXLUXTVFZUXHUXOU
+      XLUXHUCUWKUWEVCVBZUWKUWEVKZUHRZUWHHUIZUWQULRZTVKZUXTUXOHUWQIUWKUWCAUPVIIV
+      JZUXNKVLUXOUWPUXOUWOUWCAUWOVISZUXNAENVMZVLUXOUWCUXOUWCVNSZFUWCVCVBZUXOUXN
+      UYKUYLVEZAUXNVGUXOFVNSZUXNUYMWCZAUYNUXNPVLZFUWCVOZVPVQZVRZVSVTWAZUYSAUWKW
+      DSZUXNAUWJVNSZTUWJVCVBZVUAAFPWBZATUWJAWEZVUDAUYNTUWJWFVBZPFWGZVPWHUWJWIZW
+      JZVLWKUXOUXHUYFUXQTUXOUYEUWMUWQULUXOUYDUWLUWHHUXOUYCUWKUCUHUXOUYBUWKUWEUX
+      OUWKUWDVCVBZUYBUXOUWKUWJUWDUXOVUBUWKUWJVCVBZUXOFUYPWBZUWJWLZVPUXOUYLUWJUW
+      DVCVBZUXOUYKUYLUYRWOZUXOUYNUYKUYLVUNWCUYPUYSFUWCWMWJVQWNUXOUWDVNSZUWKWPSZ
+      VUJUYBWCUXOUWCUYSWBUXOUWJVULWQUWDUWKXFWJVQVHWRWSWTXAXBZVLUXPUXHUXQTUXSVHX
+      BXCUXOUWRUXRVFUXHUXOUWIUWMUWQUXOUWFUWHHUXOUCUWEXDUXOUWGUWFSZVEZUPVIUWGIAU
+      YHUXNVUSKXEVUTVUSUWGUPSZUXOVUSVGUWGUWEXGZVPXHXIUXOUWLUWHHUXOUCUWKXDUXOUWG
+      UWLSZVEZUPVIUWGIAUYHUXNVVCKXEVVDVVCVVAUXOVVCVGUWGUWKXGZVPXHXIUYTXJVLXKUXO
+      UXHXLZVEZTTUJRZTUXMUWRVVGTVVGXMXNZVVGUXJTUXLTUJVVGUXHUXITUXOVVFVGZXRVVGUX
+      LUXTTUXOUYAVVFVURVLVVGUXHUXQTVVJXRXBXCVVGUWRTUWQULRTVVGUWNTUWQULVVGUWNVVH
+      TVVGUWITUWMTUJVVGUWIXOUWHHUIZTVVGUWFXOUWHHVVGUWEUCWFVBZUWFXOVFZVVGUWEUWDU
+      CVVGUWEVVGVUPTUWDVCVBZUWEWDSZVVGUWCUXOUYKVVFUYSVLZWBZVVGTUWDATVNSZUXNVVFV
+      UEXEZVVQVVGUYKTUWDWFVBZVVPUWCWGZVPWHUWDWIZWJXPVVQAUCVNSUXNVVFAXQXEZVVGVUP
+      UWEUWDVCVBZVVQUWDWLZVPVVGUWDTUEUFZUCWFVVGUWCTWFVBZUWDVWFWFVBZVVGVWGVVFVVJ
+      VVGUWCTVVPVVSXSXTZVVGUYKVVRVWGVWHWCVVPVVSUWCTYAWJVQYBYCYDVVGUCWPSZUWEWPSZ
+      VVLVVMWCVVGYEZVVGUWDVVQWQUCUWEYIWJVQWSUWHHYFZYGVVGUWMVVKTVVGUWLXOUWHHVVGU
+      WKUCWFVBZUWLXOVFZVVGUWKUWJUCVVGUWKVVGVUBVUCVUAVVGFAUYNUXNVVFPXEZWBZVVGTUW
+      JVVSVWQVVGUYNVUFVWPVUGVPWHVUHWJXPVWQVWCVVGVUBVUKVWQVUMVPVVGUWJVWFUCWFVVGF
+      TWFVBZUWJVWFWFVBZVVGFUWCTVWPVVPVVSUXOUYLVVFVUOVLVWIYDVVGUYNVVRVWRVWSWCVWP
+      VVSFTYAWJVQYBYCYDVVGVWJVUQVWNVWOWCVWLVVGUWJVWQWQUCUWKYIWJVQWSVWMYGXCVVIXB
+      WTVVGUWQUXOUWQVISVVFUYTVLYJXBYHYKZUUCABUWBVNUXMYLAUYNUAUUASZUWBVNUUDPVXAA
+      UUEYMFUAUUFWJZAUYNUWBUUBUVNSPFUUGVPUXMYLSAUYKVEZUXJUXLUJYNYMABVNUXJUXLYLV
+      XCUXJVIVXCUXHUXITVIVXCUWIUWQVXCUWFUWHHVXCUCUWEXDVXCVUSVEZUPVIUWGIAUYHUYKV
+      USKXEVXDVUSVVAVXCVUSVGVVBVPXHXIVXCUWPVXCUWOUWCAUYIUYKUYJVLVXCUWCAUYKVGVSV
+      TWAVTVXCXMYOUUHZABVNUXJUMUNSZUXAEBVNUXJUTZULRZVAVBZABCDEGHIJKLMQNOUUIZVRZ
+      UXLYLSVXCUWLUXKHUUJYMZABVNUXLUMUNSZBVNUXLUTZUXDEURRZVFZABEHIUWKKNATDEYPUF
+      ZVUEATDVXQVUEMOUUKAENUUMMOYDZVUIUULZVRZUUNUUOUUPZAUXAVXHUXGVAAVXFVXIVXJWO
+      AVXHEVXNUXEUORZULREVXNULRZUXFUORUXGAVXGVYBEULAVYBVXGAVXGVXNUJRZUXEVFVYBVX
+      GVFAVYDBVNUXMUTZUXEAVYEVYDABVNUXJUXLYLVXEVXKVXLVXTUUQYQABUWBUXMUTVYEUXEAB
+      UWBVNUXMVXBAUWCVNUWBUURSZVEZUXMUXJUXJUJRTVYGUXLUXJUXJUJVYGUXLUYGUXJVYGHUW
+      QIUWKUWCAUYHVYFKVLVYGUWPVYGUWOUWCAUYIVYFUYJVLVYGUWCVYGVYFUYKAVYFVGZUWCVNU
+      WBUUSVPZVSVTWAZVYIAVUAVYFVUIVLWKVYGUXHUYFUXITVYGUYEUWIUWQULVYGUYDUWFUWHHV
+      YGUYCUWEUCUHVYGUYBUYCUWEVFVYGUYBVEZUYCUWKUWEVYKUYBUWKUWEVYGUYBVGZVHVYKUWK
+      UWEVFUYBUWEUWKVCVBZVEVYKUYBVYMVYLVYGVYMUYBVYGUWEUWJVCVBZVYMVYGUWEUWDUWJVY
+      GVUPVWDVYGUWCVYIWBZVWEVPVYGUWCFVCVBZUWDUWJVCVBZVYGUWCFVYIAUYNVYFPVLZVYGUW
+      CFWFVBUYLXLVYGUYLUYMVYGUXNUYMVYGVYFUXNXLVYHUWCVNUWBUUTVPVYGUYNUYOVYRUYQVP
+      UVAVYGUYLVEUYKUYLVYGUYKUYLVYIVLVYGUYLVGYRUVBVYGUWCFVYIVYRXSXTWHVYGUYKUYNV
+      YPVYQWCVYIVYRUWCFWMWJVQWNVYGVUBVWKVYNVYMWCVYGFVYRWBVYGUWDVYOWQUWJUWEXFWJV
+      QVLYRVYKUWKUWEAUWKVNSVYFUYBAUWKVUIXPXEVYGUWEVNSUYBVYGUWEVYGVUPVVNVVOVYOVY
+      GTUWDAVVRVYFVUEVLVYOVYGUYKVVTVYIVWAVPWHVWBWJXPVLUVCXTXBVYGUYBXLZVEUYBUWKU
+      WEVYGVYSVGXRYKWRWSWTXAXBWRVYGUXJVYGUXHUXITVIVYGUWIUWQVYGUWFUWHHVYGUCUWEXD
+      VYGVUSVEZUPVIUWGIAUYHVYFVUSKXEVYTVUSVVAVYGVUSVGVVBVPXHXIVYJVTVYGXMYOXNXBU
+      VDABUWBUXMUWRVWTUVEUVFXBAVXGVXNUXEABVNUXJYLVXEVXKYSABVNUXLYLVXLVXTYSZABUW
+      BUWRYLUWRYLSUXOUWNUWQULYNYMVYAYSZUVGVQYQWRAEVXNUXENWUAWUBUVHAVYCUXDUXFUOA
+      VYCEVXOULRUXDAVXNVXOEULAVXMVXPVXSWOWRAUXDEAUWLUXCHAUCUWKXDAVVCVEZUWHUXBWU
+      CUPVIUWGIAUYHVVCKVLWUCVVCVVAAVVCVGVVEVPZXHWUCUWGEWUCUWGWUDUVOZAEVISVVCNVL
+      ZUVIWUCUWGEWUEWUCUWGWUDUVJWUFUVKUVLXINAVXQTYTETYTAVXQVXRUVMETVXQTETVFVXQT
+      YPUFTETYPUVPUVQYGUVRVPUVSXBWTUVTUWAYR $.
+  $}
+
+  ${
+    $d B x $.  $d C x $.  $d S x $.  $d U x $.  $d ph x $.
+    laplraydif.b $e |- ( ph -> B e. CC ) $.
+    laplraydif.c $e |- ( ph -> C e. CC ) $.
+    laplraydif.u $e |- ( ph -> U e. RR ) $.
+    laplraydif.s $e |- ( ph -> S e. CC ) $.
+    laplraydif.br $e |- ( ph -> ( Re ` B ) < ( Re ` S ) ) $.
+    laplraydif.cr $e |- ( ph -> ( Re ` C ) < ( Re ` S ) ) $.
+    $( The Laplace transform of two exponentials that agree at the left
+       endpoint of a ray has the difference of the rates in its numerator and
+       one resolvent factor for each rate in its denominator.  The start may be
+       any real number and the rates may coincide.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    laplraydif $p |- ( ph -> ( ( x e. ( U [,) +oo ) |-> ( ( ( exp ` ( B x. x )
+      ) - ( ( exp ` ( ( B - C ) x. U ) ) x. ( exp ` ( C x. x ) ) ) ) x. ( exp `
+      ( -u S x. x ) ) ) ) e. L^1 /\ S. ( U [,) +oo ) ( ( ( exp ` ( B x. x ) ) -
+      ( ( exp ` ( ( B - C ) x. U ) ) x. ( exp ` ( C x. x ) ) ) ) x. ( exp ` (
+      -u S x. x ) ) ) _d x = ( ( exp ` ( -u ( S - B ) x. U ) ) x. ( ( B - C ) /
+      ( ( S - B ) x. ( S - C ) ) ) ) ) ) $=
+      ( co cmul ce cfv cmin wcel cc cc0 cpnf cico cneg cmpt cibl citg cdiv wceq
+      cv wa adantr cr cle wbr simpr wb elicopnf mpbid simpld recnd mulcld efcld
+      syl subcld negcld subdird caddc syl2anc eqcomd adddird negsubd negsubdi2d
+      efadd eqtrd oveq1d fveq2d mulassd oveq2d oveq12d mpteq2dva simprd iftrued
+      cif cvv cxr wss pnfxr a1i icossre cvol cdm icombl1 fvex elexd ifcld recld
+      0cnd cre posdifd resubd breqtrrd itgefnegr iblss eqeltrrd iblmulc2 iblsub
+      clt eqeltrd itgeq2dv itgsub itgss2 biantrurd bitr4d ifbid 3eqtrd itgmulc2
+      c1 eqtr3d wne gt0ne0d re0 eqtrdi necon3i divrecd divassd nnncan2d 3eqtr4d
+      fveq2 1cnd divcld subdid subrecd nnncan1d jca ) ABFUAUBMZCBUIZNMZOPZCDQMZ
+      FNMZOPZDYPNMZOPZNMZQMEUCZYPNMZOPZNMZUDZUERBYOUUHUFZECQMZUCZFNMZOPZYSUUKED
+      QMZNMZUGMZNMZUHAUUIBYOUULYPNMZOPZUUAUUOUCZYPNMZOPZNMZQMZUDUEABYOUUHUVEAYP
+      YORZUJZUUHYRUUGNMZUUDUUGNMZQMUVEUVGYRUUDUUGUVGYQUVGCYPACSRUVFGUKZUVGYPUVG
+      YPULRZFYPUMUNZUVGUVFUVKUVLUJZAUVFUOUVGFULRZUVFUVMUPZAUVNUVFIUKFYPUQZVCURZ
+      USUTZVAZVBUVGUUAUUCAUUASRUVFAYTAYSFACDGHVDZAFIUTZVAZVBZUKZUVGUUBUVGDYPADS
+      RUVFHUKZUVRVAZVBZVAUVGUUFUVGUUEYPAUUESRUVFAEJVEUKZUVRVAZVBZVFUVGUVHUUTUVI
+      UVDQUVGUVHYQUUFVGMZOPZUUTUVGUWLUVHUVGYQSRUUFSRZUWLUVHUHUVSUWIYQUUFVMVHVIU
+      VGUWKUUSOUVGUWKCUUEVGMZYPNMZUUSUVGUWOUWKUVGCUUEYPUVJUWHUVRVJVIUVGUWNUULYP
+      NUVGUWNCEQMZUULUVGCEUVJAESRUVFJUKZVKUVGUULUWPUVGECUWQUVJVLVIVNVOVNVPVNUVG
+      UVIUUAUUCUUGNMZNMUVDUVGUUAUUCUUGUWDUWGUWJVQUVGUWRUVCUUANUVGUWRUUBUUFVGMZO
+      PZUVCUVGUWTUWRUVGUUBSRUWMUWTUWRUHUWFUWIUUBUUFVMVHVIUVGUWSUVBOUVGUWSDUUEVG
+      MZYPNMZUVBUVGUXBUWSUVGDUUEYPUWEUWHUVRVJVIUVGUXAUVAYPNUVGUXADEQMZUVAUVGDEU
+      WEUWQVKUVGUVAUXCUVGEDUWQUWEVLVIVNVOVNVPVNVRVNVSVNZVTABYOUUTUVDSUVGUUSUVGU
+      ULYPAUULSRUVFAUUKAECJGVDZVEZUKUVRVAVBZABYOUVLUUTTWCZUDBYOUUTUDUEABYOUXHUU
+      TUVGUVLUUTTUVGUVKUVLUVQWAZWBVTABYOULUXHWDAUVNUAWERZYOULWFZIUXJAWGWHFUAWIV
+      HZAUVNYOWJWKRIFWLVCZAUVKUJZUVLUUTTWDUUTWDRUXNUUSOWMWHUXNTSUXNWQWNZWOABULU
+      XHUDUERZBULUXHUFZUUNUUKUGMZUHZABFUUKUXEATEWRPZCWRPZQMZUUKWRPZXGAUYAUXTXGU
+      NTUYBXGUNKAUYAUXTACGWPAEJWPZWSURAECJGWTXAZIXBZUSXCXDZUVGUUAUVCUWDUVGUVBUV
+      GUVAYPAUVASRUVFAUUOAEDJHVDZVEZUKUVRVAVBZVAZABYOUVCUUASUWCUYJABYOUVLUVCTWC
+      ZUDBYOUVCUDUEABYOUYLUVCUVGUVLUVCTUXIWBVTABYOULUYLWDUXLUXMUXNUVLUVCTWDUVCW
+      DRUXNUVBOWMWHUXOWOABULUYLUDUERZBULUYLUFZUVAFNMZOPZUUOUGMZUHZABFUUOUYHATUX
+      TDWRPZQMZUUOWRPZXGAUYSUXTXGUNTUYTXGUNLAUYSUXTADHWPUYDWSURAEDJHWTXAZIXBZUS
+      XCXDZXEZXFXHAUUJUXRUUAUYQNMZQMZUUNXQUUKUGMZXQUUOUGMZQMZNMZUURAUUJBYOUVEUF
+      BYOUUTUFZBYOUVDUFZQMVUGABYOUUHUVEUXDXIABYOUUTUVDSUXGUYGUYKVUEXJAVULUXRVUM
+      VUFQAVULBULUVFUUTTWCZUFZUXQUXRAUXKVULVUOUHUXLBYOULUUTXKVCABULVUNUXHUXNUVF
+      UVLUUTTUXNUVFUVMUVLUXNUVNUVOAUVNUVKIUKUVPVCUXNUVKUVLAUVKUOXLXMZXNXIAUXPUX
+      SUYFWAXOAUUABYOUVCUFZNMVUMVUFABYOUVCUUASUWCUYJVUDXPAVUQUYQUUANAVUQBULUVFU
+      VCTWCZUFZUYNUYQAUXKVUQVUSUHUXLBYOULUVCXKVCABULVURUYLUXNUVFUVLUVCTVUPXNXIA
+      UYMUYRVUCWAXOVRXRVSXOAVUGUUNVUHNMZUUNVUINMZQMZVUKAUXRVUTVUFVVAQAUUNUUKAUU
+      MAUULFUXFUWAVAVBZUXEAUYCTXSUUKTXSAUYCUYEXTUUKTUYCTUUKTUHUYCTWRPZTUUKTWRYH
+      YAYBYCVCZYDAVUFUUNUUOUGMZVVAAVUFUUAUYPNMZUUOUGMZVVFAVVHVUFAUUAUYPUUOUWCAU
+      YOAUVAFUYIUWAVAZVBUYHAVUATXSUUOTXSAVUAVUBXTUUOTVUATUUOTUHVUAVVDTUUOTWRYHY
+      AYBYCVCZYEVIAVVGUUNUUOUGAVVGYTUYOVGMZOPZUUNAVVLVVGAYTSRUYOSRVVLVVGUHUWBVV
+      IYTUYOVMVHVIAVVKUUMOAVVKYSUVAVGMZFNMZUUMAVVNVVKAYSUVAFUVTUYIUWAVJVIAVVMUU
+      LFNAYSUUOQMUWPVVMUULACEDGJHYFAYSUUOUVTUYHVKAECJGVLYGVOVNVPVNVOVNAUUNUUOVV
+      CUYHVVJYDVNVSAVUKVVBAUUNVUHVUIVVCAXQUUKAYIZUXEVVEYJAXQUUOVVOUYHVVJYJYKVIV
+      NAVUJUUQUUNNAVUJUUOUUKQMZUUPUGMUUQAUUKUUOUXEUYHVVEVVJYLAVVPYSUUPUGAEDCJHG
+      YMVOVNVRXOYN $.
+  $}
+
+  ${
+    $d A x $.  $d B x $.  $d C x $.  $d D v x $.  $d F j k x $.  $d F k v x $.
+    $d H s x $.  $d I i x $.  $d K v x $.  $d M x $.  $d R s x $.  $d S i x $.
+    $d S j k x $.  $d S s x $.  $d S k v x $.  $d U i x $.  $d U k x $.
+    $d U s x $.  $d Z s x $.  $d i ph x $.  $d k ph v x $.  $d ph s x $.
+    dsabelfpcut.g $e |- G = ( s e. ( `' Re " ( H (,) +oo ) ) |-> S. ( U [,) +oo
+      ) ( ( R ` x ) x. ( exp ` ( -u s x. x ) ) ) _d x ) $.
+    dsabelfpcut.f $e |- ( ph -> F : NN --> CC ) $.
+    dsabelfpcut.k $e |- ( ph -> K e. RR ) $.
+    dsabelfpcut.d $e |- ( ph -> 0 <_ D ) $.
+    dsabelfpcut.u $e |- ( ph -> U e. RR ) $.
+    dsabelfpcut.s $e |- ( ph -> S e. CC ) $.
+    dsabelfpcut.ds $e |- ( ph -> D < ( Re ` S ) ) $.
+    dsabelfpcut.i $e |- ( ph -> I e. Fin ) $.
+    dsabelfpcut.h $e |- ( ph -> H e. RR ) $.
+    dsabelfpcut.m $e |- ( ph -> M e. RR ) $.
+    dsabelfpcut.hs $e |- ( ph -> H < ( Re ` S ) ) $.
+    dsabelfpcut.z $e |- ( ph -> Z e. CC ) $.
+    dsabelfpcut.hz $e |- ( ph -> H < ( Re ` Z ) ) $.
+    dsabelfpcut.r $e |- ( ph -> R : ( U [,) +oo ) --> CC ) $.
+    dsabelfpcut.abs $e |- ( ( ph /\ v e. ( 0 [,) +oo ) ) -> sum_ k e. ( 1 ... (
+      |_ ` ( exp ` v ) ) ) ( abs ` ( F ` k ) ) <_ ( K x. ( exp ` ( D x. v ) ) )
+      ) $.
+    dsabelfpcut.a $e |- ( ( ph /\ i e. I ) -> A e. CC ) $.
+    dsabelfpcut.b $e |- ( ( ph /\ i e. I ) -> B e. CC ) $.
+    dsabelfpcut.c $e |- ( ( ph /\ i e. I ) -> C e. CC ) $.
+    dsabelfpcut.bs $e |- ( ( ph /\ i e. I ) -> ( Re ` B ) < ( Re ` S ) ) $.
+    dsabelfpcut.cs $e |- ( ( ph /\ i e. I ) -> ( Re ` C ) < ( Re ` S ) ) $.
+    dsabelfpcut.val $e |- ( ( ph /\ x e. ( U [,) +oo ) ) -> ( R ` x ) = ( (
+      sum_ k e. ( 1 ... ( |_ ` ( exp ` x ) ) ) ( F ` k ) - sum_ k e. ( 1 ... (
+      |_ ` ( exp ` U ) ) ) ( F ` k ) ) - sum_ i e. I ( A x. ( ( exp ` ( B x. x
+      ) ) - ( ( exp ` ( ( B - C ) x. U ) ) x. ( exp ` ( C x. x ) ) ) ) ) ) ) $.
+    dsabelfpcut.bd $e |- ( ( ph /\ x e. ( U [,) +oo ) ) -> ( abs ` ( R ` x ) )
+      <_ ( M x. ( exp ` ( H x. x ) ) ) ) $.
+    $( Continue a truncated Dirichlet series by subtracting a finite
+       exponential model of its cumulative increments at the cutoff.  The
+       finite polynomial and the pole terms are explicit.  The remainder
+       transform is holomorphic on its full half-plane and has a bound there at
+       an independent evaluation point.  Its measurability follows from
+       integrability at the original argument.  (Contributed by Zhi Wang,
+       4-Dec-2026.) $)
+    dsabelfpcut $p |- ( ph -> ( ( G : ( `' Re " ( H (,) +oo ) ) --> CC /\ dom (
+      CC _D G ) = ( `' Re " ( H (,) +oo ) ) ) /\ ( abs ` ( G ` Z ) ) <_ ( M x.
+      ( ( exp ` ( -u ( ( Re ` Z ) - H ) x. U ) ) / ( ( Re ` Z ) - H ) ) ) /\
+      seq 1 ( + , ( j e. NN |-> ( ( F ` j ) / ( j ^c S ) ) ) ) ~~> ( sum_ k e.
+      ( 1 ... ( |_ ` ( exp ` U ) ) ) ( ( F ` k ) / ( k ^c S ) ) + ( S x. ( sum_
+      i e. I ( A x. ( ( exp ` ( -u ( S - B ) x. U ) ) x. ( ( B - C ) / ( ( S -
+      B ) x. ( S - C ) ) ) ) ) + ( G ` S ) ) ) ) ) ) $=
+      ( cre ccnv cpnf cioo co cima cc wf cdv cdm wceq wa cabs cmin cneg cmul ce
+      cfv cdiv cle wbr caddc cn cv ccxp cmpt c1 cseq cfl cfz csu cico citg cmbf
+      cli feqmptd wcel wss cr a1i syl2anc cibl oveq1d fzfid ad2antrr elfznn syl
+      simpr ffvelcdmd fsumcl subcld adantr mpbid simpld recnd efcld an32s eqtrd
+      mulcld mpteq2dva sumeq2dv sylibr simprd jca elrepreimaioopnf simpl negeqd
+      eqeltrd clt fveq2d oveq2d itgeq2dv itgex fvmpt eqcomd itgcl eqtr3d negcld
+      ffvelcdmda ccncf cxr pnfxr icossre ax-resscn sstrdi ssid cncfmptc syl3anc
+      cncfmptid mulcncf efcncfn0 cfn wb elicopnf subdird dsabelcut mulassd cvol
+      fsummulc1 icombl1 anasss laplraydif iblmulc2 itgfsum mbfmulcan laplrayhol
+      iblsub iblmbf feq1i oveq2i dmeqi eqtrid laplraybnd eqbrtrd itgsub subaddd
+      itgmulc2 3eqtrd oveq12d breqtrd 3jca ) AVDVEPVFVGVHVIZVJOVKZVJOVLVHZVMZUW
+      EVNZVOTOWAZVPWAZSTVDWAZPVQVHZVRJVSVHVTWAUWMWBVHVSVHZWCWDWELWFLWGZNWAUWOIW
+      HVHWBVHWIWJWKZWJJVTWAWLWAZWMVHZMWGZNWAZUWSIWHVHWBVHMWNZIQDIEVQVHZVRJVSVHV
+      TWAEFVQVHZUXBIFVQVHVSVHWBVHVSVHZVSVHZKWNZIOWAZWEVHZVSVHZWEVHZWRWDAUWFUWIA
+      UWEVJUAUWEBJVFWOVHZBWGZHWAZUAWGZVRZUXLVSVHZVTWAZVSVHZWPZWIZVKZUWFAUYAVJUX
+      TVLVHZVMZUWEVNZABJHPSUAUJUFUKAHBUXKUXMWIWQABUXKVJHUOWSABUXMIVRZUXLVSVHZVT
+      WAZUXKAUXKVJUXLHUOUUBZABUYFUXKABUYEUXLUXKAUYEVJWTZUXKVJXAZVJVJXAZBUXKUYEW
+      IUXKVJUUCVHZWTAIUGUUAZAUXKXBVJAJXBWTZVFUUDWTZUXKXBXAUFUYOAUUEXCJVFUUFXDUU
+      GUUHZUYKAVJUUIXCZBUYEUXKVJUUJUUKAUYJUYKBUXKUXLWIUYLWTUYPUYQBUXKVJUULXDUUM
+      UUNABUXKUXMUYGVSVHZWIZXEWTUYSWQWTAUYSBUXKWJUXLVTWAWLWAZWMVHZUWTMWNZUWRUWT
+      MWNZVQVHZUYGVSVHZQDEUXLVSVHZVTWAZUXCJVSVHZVTWAZFUXLVSVHZVTWAZVSVHZVQVHZVS
+      VHZKWNZUYGVSVHZVQVHZWIXEABUXKUYRVUQAUXLUXKWTZVOZUYRVUDVUOVQVHZUYGVSVHVUQV
+      USUXMVUTUYGVSVBXFVUSVUDVUOUYGVUSVUBVUCVUSVUAUWTMVUSWJUYTXGVUSUWSVUAWTZVOZ
+      WFVJUWSNAWFVJNVKZVURVVAUCXHVVBVVAUWSWFWTZVUSVVAXKUWSUYTXIXJXLXMVUSUWRUWTM
+      VUSWJUWQXGVUSUWSUWRWTZVOZWFVJUWSNAVVCVURVVEUCXHVVFVVEVVDVUSVVEXKUWSUWQXIX
+      JXLXMXNZVUSQVUNKAQUUOWTVURUIXOZAKWGQWTZVURVUNVJWTAVVIVOZVURVOZDVUMVVJDVJW
+      TVURUQXOZVVKVUGVULVVKVUFVVKEUXLVVJEVJWTVURURXOZVVKUXLVVKUXLXBWTZJUXLWCWDZ
+      VVKVURVVNVVOVOZVVJVURXKVVKUYNVURVVPUUPZAUYNVVIVURUFXHZJUXLUUQZXJXPXQXRZYB
+      XSVVKVUIVUKVVKVUHVVKUXCJVVKEFVVMVVJFVJWTVURUSXOZXNVVKJVVRXRYBXSVVKVUJVVKF
+      UXLVWAVVTYBXSYBXNZYBXTZXMZVUSUYFVUSUYEUXLAUYIVURUYMXOVUSUXLVUSVVNVVOVUSVU
+      RVVPAVURXKVUSUYNVVQAUYNVURUFXOVVSXJXPXQXRYBXSZUURYAZYCABUXKVUEVUPVJVUSVUD
+      UYGVVGVWEYBZABUXKVUEWIXEWTZUWPUXAIBUXKVUEWPZVSVHZWEVHZWRWDZABCGIJLMNRUCUD
+      UEUGUHUFUPUUSZXQZVUSVUOUYGVWDVWEYBZABUXKVUPWIBUXKQDVUMUYGVSVHZVSVHZKWNZWI
+      ZXEABUXKVUPVWRVUSVUPQVUNUYGVSVHZKWNVWRVUSQVUNUYGKVVHVWEVWCUVBVUSQVWTVWQKA
+      VVIVURVWTVWQVNVVKDVUMUYGVVLVWBVVKUYFVVKUYEUXLAUYIVVIVURUYMXHVVTYBXSZUUTXT
+      YDYAZYCAVWSXEWTZBUXKVWRWPZQBUXKVWQWPZKWNZVNZABUXKQVWQKVJAUYNUXKUVAVMWTUFJ
+      UVCXJUIAVURVVIVWQVJWTZAVVIVURVXHVVKDVWPVVLVVKVUMUYGVWBVXAYBZYBXTUVDVVJBUX
+      KVWPDVJUQVXIVVJBUXKVWPWIXEWTZBUXKVWPWPZUXDVNZVVJBEFIJURUSAUYNVVIUFXOAIVJW
+      TZVVIUGXOUTVAUVEZXQZUVFUVGZXQYKZUVJYKZUYSUVKXJUVHYKZUOVCUVIZXQUWEVJOUXTUB
+      UVLYEAUWHUYCUWEUWGUYBOUXTVJVLUBUVMUVNAUYAUYDVXTYFUVOYGAUWKBUXKUXMTVRZUXLV
+      SVHZVTWAZVSVHZWPZVPWAZUWNWCAUWJVYEVPATUWEWTZUWJVYEVNATVJWTZPUWLYLWDZVOVYG
+      AVYHVYIUMUNYGPTYHYEUATUXSVYEUWEOUXNTVNZBUXKUXRVYDVYJVURVOZUXQVYCUXMVSVYKU
+      XPVYBVTVYKUXOVYAUXLVSVYKUXNTVYJVURYIYJXFYMYNYOUBBUXKVYDYPYQXJYMABUXKVYDWI
+      XEWTVYFUWNWCWDABTJHPSUJUFUKUMUNVXSUOVCUVPYFUVQAUWPVWKUXJWRAVWHVWLVWMYFAVW
+      JUXIUXAWEAVWIUXHIVSABUXKVUPWPZBUXKUYRWPZWEVHZVWIUXHAVWIVYLVQVHZVYMVNVYNVW
+      IVNAVYMVYOAVYMBUXKVUQWPVYOABUXKUYRVUQVWFYOABUXKVUEVUPVJVWGVWNVWOVXQUVRYAY
+      RAVWIVYLVYMABUXKVUEVJVWGVWNYSABUXKVUPVJVWOVXQYSABUXKUYRVJVUSUXMUYGUYHVWEY
+      BVXRYSUVSXPAVYLUXFVYMUXGWEAVYLVXDVXFUXFABUXKVUPVWRVXBYOAVXCVXGVXPYFAQVXEU
+      XEKVVJDVXKVSVHVXEUXEVVJBUXKVWPDVJUQVXIVXOUVTVVJVXKUXDDVSVVJVXJVXLVXNYFYNY
+      TYDUWAAUXGVYMAIUWEWTZUXGVYMVNAVXMPIVDWAYLWDZVOVYPAVXMVYQUGULYGPIYHYEUAIUX
+      SVYMUWEOUXNIVNZBUXKUXRUYRVYRVURVOZUXQUYGUXMVSVYSUXPUYFVTVYSUXOUYEUXLVSVYS
+      UXNIVYRVURYIYJXFYMYNYOUBBUXKUYRYPYQXJYRUWBYTYNYNUWCUWD $.
+  $}
+
+  ${
+    $d A z $.  $d I i z $.  $d T i z $.  $d W z $.  $d i ph z $.
+    dvdsfsum.t $e |- ( ph -> T e. ( TopOpen ` CCfld ) ) $.
+    dvdsfsum.i $e |- ( ph -> I e. Fin ) $.
+    dvdsfsum.a $e |- ( ( ph /\ i e. I ) -> A e. CC ) $.
+    dvdsfsum.w $e |- ( ( ph /\ i e. I ) -> W e. CC ) $.
+    dvdsfsum.n $e |- ( ( ph /\ i e. I ) -> W =/= 0 ) $.
+    $( A finite Dirichlet polynomial with arbitrary nonzero complex bases is
+       holomorphic on every open complex domain.  Differentiation multiplies
+       each coefficient by minus the fixed logarithm of its base.  No order,
+       positivity or distinctness of the bases is required.  (Contributed by
+       Zhi Wang, 4-Dec-2026.) $)
+    dvdsfsum $p |- ( ph -> ( ( z e. T |-> sum_ i e. I ( A / ( W ^c z ) ) ) : T
+      --> CC /\ ( CC _D ( z e. T |-> sum_ i e. I ( A / ( W ^c z ) ) ) ) = ( z
+      e. T |-> sum_ i e. I ( -u ( A x. ( log ` W ) ) / ( W ^c z ) ) ) ) ) $=
+      ( cc co cdiv cmpt cfv cmul wcel adantr cv ccxp csu cdv clog cneg wceq cfn
+      wf wa simpll simpr jca ccnfld ctopn ctopon wss cnfldtopon toponss syl2anc
+      eqid a1i sselda syl cxpcld cc0 wne divcld an32s fsumcl fmpttd toponrestid
+      cxpne0d cr cnex prid2 3impa logcld mulcld negcld cmin ce c1 divrecd efneg
+      subid1d oveq2d mulneg1d mulcomd negeqd eqtrd fveq2d cxpefd 3eqtr4d eqtr4d
+      cpr mpteq2dva 0cnd subcld efcld 0cn dvmptefaff dvmptcmul mulassd mulneg2d
+      eqcomd oveq12d 3eqtrd dvmptres dvmptfsum ) ADMBDFCGBUAZUBNZONZEUCZPZUIMXO
+      UDNBDFCGUEQZRNZUFZXLONZEUCPUGABDXNMAXKDSZUJZFXMEAFUHSXTITAEUAFSZXTXMMSZAY
+      BUJZXTUJZCXLYDCMSZXTJTZYEGXKYDGMSZXTKTZYEYAXKMSZYEAXTAYBXTUKYDXTULUMADMXK
+      AUNUOQZMUPQSZDYKSZDMUQZYLAYKYKVAZURZVBHDYKMUSUTZVCVDZVEZYEGXKYIYDGVFVGZXT
+      LTYRVMZVHZVIVJVKABXMXSMEFYKYKDYKMYPVLZYOMVNMWPSZAVNMVOVPVBZHIAYBXTYCUUBVQ
+      AYBXTXSMSYEXRXLYEXQYECXPYGYDXPMSZXTYDGKLVRZTVSVTYSUUAVHVQYDBXMXSMYKYKMMDA
+      UUDYBUUETZYDYJUJZCXLYDYFYJJTZUUIGXKYDYHYJKTZYDYJULZVEZUUIGXKUUKYDYTYJLTZU
+      ULVMZVHUUIXRXLUUIXQUUICXPUUJYDUUFYJUUGTZVSVTZUUMUUOVHYDMBMXMPZUDNMBMCXPUF
+      ZXKVFWANZRNZWBQZRNZPZUDNBMCUUSUVBRNZRNZPBMXSPYDUURUVDMUDYDBMXMUVCUUIXMCWC
+      XLONZRNUVCUUICXLUUJUUMUUOWDUUIUVBUVGCRUUIXKXPRNZUFZWBQZWCUVHWBQZONZUVBUVG
+      UUIUVHMSUVJUVLUGUUIXKXPUULUUPVSUVHWEVDUUIUVAUVIWBUUIUVAUUSXKRNZUVIUUIUUTX
+      KUUSRUUIXKUULWFWGUUIUVMXPXKRNZUFUVIUUIXPXKUUPUULWHUUIUVNUVHUUIXPXKUUPUULW
+      IWJWKWKWLUUIXLUVKWCOUUIGXKUUKUUNUULWMWGWNZWGWOWQWGYDBUVBUVECMMMUUHUUIUVAU
+      UIUUSUUTYDUUSMSYJYDXPUUGVTZTZUUIXKVFUULUUIWRWSVSWTZUUIUUSUVBUVQUVRVSYDBUU
+      SVFUVPVFMSYDXAVBXBJXCYDBMUVFXSUUIUVFCUUSRNZUVBRNZXSUUIUVTUVFUUICUUSUVBUUJ
+      UVQUVRXDXFUUIUVTXRUVGRNXSUUIUVSXRUVBUVGRUUICXPUUJUUPXEUVOXGUUIXRXLUUQUUMU
+      UOWDWOWKWQXHAYNYBYQTUUCYOAYMYBHTXIXJUM $.
+  $}
+
+  ${
+    $d A i x $.  $d B i x $.  $d D v x $.  $d F j k x $.  $d F k v x $.
+    $d H s x $.  $d K v x $.  $d M x $.  $d R s x $.  $d S i x $.
+    $d S j k x $.  $d S s x $.  $d S k v x $.  $d U i x $.  $d U k x $.
+    $d U s x $.  $d Z s x $.  $d i ph x $.  $d k ph v x $.  $d ph s x $.
+    dsabelpole.g $e |- G = ( s e. ( `' Re " ( H (,) +oo ) ) |-> S. ( U [,) +oo
+      ) ( ( R ` x ) x. ( exp ` ( -u s x. x ) ) ) _d x ) $.
+    dsabelpole.f $e |- ( ph -> F : NN --> CC ) $.
+    dsabelpole.k $e |- ( ph -> K e. RR ) $.
+    dsabelpole.d $e |- ( ph -> 0 <_ D ) $.
+    dsabelpole.u $e |- ( ph -> U e. RR ) $.
+    dsabelpole.s $e |- ( ph -> S e. CC ) $.
+    dsabelpole.ds $e |- ( ph -> D < ( Re ` S ) ) $.
+    dsabelpole.a $e |- ( ph -> A e. CC ) $.
+    dsabelpole.b $e |- ( ph -> B e. CC ) $.
+    dsabelpole.bs $e |- ( ph -> ( Re ` B ) < ( Re ` S ) ) $.
+    dsabelpole.h $e |- ( ph -> H e. RR ) $.
+    dsabelpole.m $e |- ( ph -> M e. RR ) $.
+    dsabelpole.hs $e |- ( ph -> H < ( Re ` S ) ) $.
+    dsabelpole.z $e |- ( ph -> Z e. CC ) $.
+    dsabelpole.hz $e |- ( ph -> H < ( Re ` Z ) ) $.
+    dsabelpole.r $e |- ( ph -> R : ( U [,) +oo ) --> CC ) $.
+    dsabelpole.abs $e |- ( ( ph /\ v e. ( 0 [,) +oo ) ) -> sum_ k e. ( 1 ... (
+      |_ ` ( exp ` v ) ) ) ( abs ` ( F ` k ) ) <_ ( K x. ( exp ` ( D x. v ) ) )
+      ) $.
+    dsabelpole.val $e |- ( ( ph /\ x e. ( U [,) +oo ) ) -> ( R ` x ) = ( ( sum_
+      k e. ( 1 ... ( |_ ` ( exp ` x ) ) ) ( F ` k ) - sum_ k e. ( 1 ... ( |_ `
+      ( exp ` U ) ) ) ( F ` k ) ) - ( A x. ( ( exp ` ( B x. x ) ) - ( exp ` ( B
+      x. U ) ) ) ) ) ) $.
+    dsabelpole.bd $e |- ( ( ph /\ x e. ( U [,) +oo ) ) -> ( abs ` ( R ` x ) )
+      <_ ( M x. ( exp ` ( H x. x ) ) ) ) $.
+    $( A power main term of cumulative Dirichlet coefficients gives an explicit
+       moving-cutoff pole term.  Its pole is at the growth exponent B and its
+       residue is the main coefficient times B. The remainder is holomorphic
+       and quantitatively bounded throughout its own half-plane, including
+       independently of the original series argument.  (Contributed by Zhi
+       Wang, 4-Dec-2026.) $)
+    dsabelpole $p |- ( ph -> ( ( G : ( `' Re " ( H (,) +oo ) ) --> CC /\ dom (
+      CC _D G ) = ( `' Re " ( H (,) +oo ) ) ) /\ ( abs ` ( G ` Z ) ) <_ ( M x.
+      ( ( exp ` ( -u ( ( Re ` Z ) - H ) x. U ) ) / ( ( Re ` Z ) - H ) ) ) /\
+      seq 1 ( + , ( j e. NN |-> ( ( F ` j ) / ( j ^c S ) ) ) ) ~~> ( sum_ k e.
+      ( 1 ... ( |_ ` ( exp ` U ) ) ) ( ( F ` k ) / ( k ^c S ) ) + ( ( ( ( A x.
+      B ) x. ( exp ` ( -u ( S - B ) x. U ) ) ) / ( S - B ) ) + ( S x. ( G ` S )
+      ) ) ) ) ) $=
+      ( vi cre ccnv cpnf cioo co cima cc wf cdv cdm wceq wa cabs cmin cneg cmul
+      cfv ce cdiv cle wbr caddc cn cv ccxp cmpt c1 cseq cfl cfz csu cli cc0 csn
+      cfn wcel snfi a1i adantr 0cnd clt 0red leltred recld lelttrd eqbrtrd cico
+      re0 cvv elexi cr simpr wb elicopnf mpbid simpld recnd mulcld efcld subcld
+      0cn syl eqidd sumsn syl2anc subid1d oveq1d fveq2d mul02d ef0 eqtrd oveq2d
+      oveq12d mulridd wne gt0ne0d fveq2 eqtrdi necon3i mulne0d divcld eqcomd
+      eqtr4d dsabelfpcut simp1d simp2d simp3d negcld posdifd resubd eqnetrd jca
+      breqtrrd eqeltrd elrepreimaioopnf sylibr ffvelcdmd adddid mulassd divassd
+      divdiv1d mul32d divcan2d breqtrd 3jca ) AUSUTNVAVBVCVDZVEMVFZVEMVGVCVHUVD
+      VIZVJZQMVOVKVOPQUSVONVLVCZVMIVNVCVPVOUVHVQVCVNVCVRVSZVTJWAJWBZLVOUVJHWCVC
+      VQVCWDWEWFZWEIVPVOWGVOWHVCZKWBZLVOZUVMHWCVCVQVCKWIZDEVNVCZHEVLVCZVMZIVNVC
+      ZVPVOZVNVCZUVQVQVCZHHMVOZVNVCZVTVCZVTVCZWJVSAUVGUVIUVKUVOHWKWLZDUVTEWKVLV
+      CZUVQHWKVLVCZVNVCZVQVCZVNVCZVNVCZURWIZUWCVTVCVNVCZVTVCZWJVSZABCDEWKFGHIUR
+      JKLMNUWGOPQRSTUAUBUCUDUEUWGWMWNAWKWOWPUIUJUKULUMUNUOADVEWNZURWBZUWGWNZUFW
+      QAEVEWNZUWTUGWQAUWTVJWRAEUSVOZHUSVOZWSVSZUWTUHWQAWKUSVOZUXCWSVSUWTAUXEWKU
+      XCWSUXEWKVIAXFWPAWKFUXCAWTZAWKFUXCUXFUBUEXAAHUDXBZUBUEXCZXDWQABWBZIVAXEVC
+      WNZVJZUXIGVOWEUXIVPVOWGVOWHVCUVNKWIUVLUVNKWIVLVCZDEUXIVNVCZVPVOZEIVNVCZVP
+      VOZVLVCZVNVCZVLVCUXLUWGDUXNUWHIVNVCZVPVOZWKUXIVNVCZVPVOZVNVCZVLVCZVNVCZUR
+      WIZVLVCUPUXKUYFUXRUXLVLUXKUYFUYEUXRUXKWKXGWNZUYEVEWNUYFUYEVIUYGUXKWKVEXSX
+      HZWPUXKDUYDAUWRUXJUFWQUXKUXNUYCUXKUXMUXKEUXIAUXAUXJUGWQZUXKUXIUXKUXIXIWNZ
+      IUXIVRVSZUXKUXJUYJUYKVJZAUXJXJUXKIXIWNZUXJUYLXKAUYMUXJUCWQZIUXIXLXTXMXNXO
+      ZXPXQUXKUXTUYBUXKUXSUXKUWHIUXKEWKUYIUXKWKAWKXIWNUXJUXFWQXOZXRUXKIUYNXOZXP
+      XQUXKUYAUXKWKUXIUYPUYOXPXQXPXRXPUYEUYEURWKXGUWSWKVIZUYEYAYBYCUXKUYDUXQDVN
+      UXKUYCUXPUXNVLUXKUYCUXPWEVNVCUXPUXKUXTUXPUYBWEVNUXKUXSUXOVPUXKUWHEIVNAUWH
+      EVIUXJAEUGYDZWQYEYFUXKUYBWKVPVOZWEUXKUYAWKVPUXKUXIUYOYGYFUYTWEVIUXKYHWPYI
+      YKUXKUXPUXKUXOUXKEIUYIUYQXPXQYLYIYJYJYIYJUUAUQUUBZUUCZAUVGUVIUWQVUAUUDAUV
+      KUWPUWFWJAUVGUVIUWQVUAUUEAUWOUWEUVOVTAUWOHUWNVNVCZUWDVTVCUWEAHUWNUWCUDAUW
+      NUWMVEAUYGUWMVEWNUWNUWMVIUYGAUYHWPADUWLUFAUVTUWKAUVSAUVRIAUVQAHEUDUGXRZUU
+      FAIUCXOXPXQZAUWHUWJAEWKUGAWKUXFXOZXRAUVQUWIVUDAHWKUDVUFXRZXPAUVQUWIVUDVUG
+      AUVQUSVOZWKYMUVQWKYMAVUHAWKUXCUXBVLVCZVUHWSAUXDWKVUIWSVSUHAUXBUXCAEUGXBUX
+      GUUGXMAHEUDUGUUHUUKYNUVQWKVUHWKUVQWKVIVUHUXEWKUVQWKUSYOXFYPYQXTZAUWIHWKAH
+      UDYDZAUXCWKYMHWKYMAUXCUXHYNHWKUXCWKHWKVIUXCUXEWKHWKUSYOXFYPYQXTZUUIYRYSXP
+      XPZUWMUWMURWKXGUYRUWMYAYBYCZVUMUULAUVDVEHMAUVEUVFVUBXNAHVEWNZNUXCWSVSZVJH
+      UVDWNAVUOVUPUDUKUUJNHUUMUUNUUOUUPAVUCUWBUWDVTAVUCHUWBHVQVCZVNVCUWBAUWNVUQ
+      HVNAUWNDUVTEUVQHVNVCZVQVCZVNVCZVNVCZVUQAUWNUWMVVAVUNAUWLVUTDVNAUWKVUSUVTV
+      NAUWHEUWJVURVQUYSAUWIHUVQVNVUKYJYKYJYJYIAVVADUVTVNVCZEVNVCZUVQVQVCZHVQVCZ
+      VUQAVVAVVCVURVQVCZVVEAVVAVVBVUSVNVCZVVFAVVGVVAADUVTVUSUFVUEAEVURUGAUVQHVU
+      DUDXPZAUVQHVUDUDVUJVULYRZYSUUQYTAVVFVVGAVVBEVURADUVTUFVUEXPZUGVVHVVIUURYT
+      YIAVVEVVFAVVCUVQHAVVBEVVJUGXPVUDUDVUJVULUUSYTYIAVVDUWBHVQAVVCUWAUVQVQADUV
+      TEUFVUEUGUUTYEYEYIYIYJAUWBHAUWAUVQAUVPUVTADEUFUGXPVUEXPVUDVUJYSUDVULUVAYI
+      YEYIYJUVBUVC $.
+  $}
+
+  ${
+    $d A t $.  $d A x $.  $d B t $.  $d B x $.  $d D v x $.  $d F j k x $.
+    $d F k t $.  $d F k v x $.  $d G t $.  $d H k t $.  $d H s x $.
+    $d K v x $.  $d M x $.  $d R s x $.  $d S j k x $.  $d S s x $.
+    $d S k t $.  $d S k v x $.  $d U k t $.  $d U s x $.  $d Z k t $.
+    $d Z s x $.  $d k ph t $.  $d ph s x $.  $d ph v x $.
+    dsabelreg.g $e |- G = ( s e. ( `' Re " ( H (,) +oo ) ) |-> S. ( U [,) +oo )
+      ( ( R ` x ) x. ( exp ` ( -u s x. x ) ) ) _d x ) $.
+    dsabelreg.f $e |- ( ph -> F : NN --> CC ) $.
+    dsabelreg.k $e |- ( ph -> K e. RR ) $.
+    dsabelreg.d $e |- ( ph -> 0 <_ D ) $.
+    dsabelreg.u $e |- ( ph -> U e. RR ) $.
+    dsabelreg.s $e |- ( ph -> S e. CC ) $.
+    dsabelreg.ds $e |- ( ph -> D < ( Re ` S ) ) $.
+    dsabelreg.a $e |- ( ph -> A e. CC ) $.
+    dsabelreg.b $e |- ( ph -> B e. CC ) $.
+    dsabelreg.bs $e |- ( ph -> ( Re ` B ) < ( Re ` S ) ) $.
+    dsabelreg.h $e |- ( ph -> H e. RR ) $.
+    dsabelreg.m $e |- ( ph -> M e. RR ) $.
+    dsabelreg.hs $e |- ( ph -> H < ( Re ` S ) ) $.
+    dsabelreg.z $e |- ( ph -> Z e. CC ) $.
+    dsabelreg.hz $e |- ( ph -> H < ( Re ` Z ) ) $.
+    dsabelreg.r $e |- ( ph -> R : ( U [,) +oo ) --> CC ) $.
+    dsabelreg.abs $e |- ( ( ph /\ v e. ( 0 [,) +oo ) ) -> sum_ k e. ( 1 ... (
+      |_ ` ( exp ` v ) ) ) ( abs ` ( F ` k ) ) <_ ( K x. ( exp ` ( D x. v ) ) )
+      ) $.
+    dsabelreg.val $e |- ( ( ph /\ x e. ( U [,) +oo ) ) -> ( R ` x ) = ( ( sum_
+      k e. ( 1 ... ( |_ ` ( exp ` x ) ) ) ( F ` k ) - sum_ k e. ( 1 ... ( |_ `
+      ( exp ` U ) ) ) ( F ` k ) ) - ( A x. ( ( exp ` ( B x. x ) ) - ( exp ` ( B
+      x. U ) ) ) ) ) ) $.
+    dsabelreg.bd $e |- ( ( ph /\ x e. ( U [,) +oo ) ) -> ( abs ` ( R ` x ) ) <_
+      ( M x. ( exp ` ( H x. x ) ) ) ) $.
+    dsabelreg.q $e |- Q = ( t e. ( `' Re " ( H (,) +oo ) ) |-> ( ( ( ( t - B )
+      x. sum_ k e. ( 1 ... ( |_ ` ( exp ` U ) ) ) ( ( F ` k ) / ( k ^c t ) ) )
+      + ( ( A x. B ) x. ( exp ` ( -u U x. ( t - B ) ) ) ) ) + ( ( ( t - B ) x.
+      t ) x. ( G ` t ) ) ) ) $.
+    $( Clearing a single pole gives a holomorphic continuation of a Dirichlet
+       series on the whole half-plane controlled by its cumulative discrepancy.
+       At every point the regularized error from the finite polynomial and the
+       moving main term is bounded by the Laplace tail times the modulus of the
+       two linear factors.  The bound includes the pole itself.  (Contributed
+       by Zhi Wang, 4-Dec-2026.) $)
+    dsabelreg $p |- ( ph -> ( ( Q : ( `' Re " ( H (,) +oo ) ) --> CC /\ dom (
+      CC _D Q ) = ( `' Re " ( H (,) +oo ) ) ) /\ ( abs ` ( ( Q ` Z ) - ( ( ( Z
+      - B ) x. sum_ k e. ( 1 ... ( |_ ` ( exp ` U ) ) ) ( ( F ` k ) / ( k ^c Z
+      ) ) ) + ( ( A x. B ) x. ( exp ` ( -u U x. ( Z - B ) ) ) ) ) ) ) <_ ( (
+      abs ` ( ( Z - B ) x. Z ) ) x. ( M x. ( ( exp ` ( -u ( ( Re ` Z ) - H ) x.
+      U ) ) / ( ( Re ` Z ) - H ) ) ) ) /\ seq 1 ( + , ( j e. NN |-> ( ( F ` j )
+      / ( j ^c S ) ) ) ) ~~> ( ( Q ` S ) / ( S - B ) ) ) ) $=
+      ( cre ccnv cpnf cioo co cima cc wf cdv cdm wceq wa cfv cmin c1 ce cfl cfz
+      ccxp cdiv csu cmul cneg caddc cabs cle wbr cmpt cli wcel elrepreimaioopnf
+      cv clt simpr simpld adantr subcld cvv sumex a1i eqid ffvelcdmd ffvelcdmda
+      cn syl mulcld efcld addcld sylibr holmptc dmeqd eqtrd holmptmul holmptadd
+      simprd oveq2d eqtr3d jca oveq1d simpl sumeq2dv oveq12d fveq2d ovex cxpcld
+      id fvmpt cxpne0d divcld fsumcl abscld recld remulcld cc0 posdifd mulneg1d
+      mpbid wne adddid eqcomd cseq sylib eqidd fvmpt2d clog ctopn repreimaioopn
+      ccnfld fzfid elfznn nncnd nnne0d dvdsfsum negcld dsabelpole simp1d fmpttd
+      eqeltrrd recnd feq1i oveq2i dmeqi holmptid dmmptd feqmptd pncan2d absmuld
+      holmptsub holmptef resubcld renegcld rpefcld rpred elrpd redivcld absge0d
+      rpne0d simp2d lemul2ad eqbrtrd simp3d mulcomd negeqd 3eqtr4d resubd fveq2
+      eqeltrd breqtrrd gt0ne0d eqtrdi necon3i divcan3d divcan2d mulassd addassd
+      re0 eqtr4d breqtrd 3jca ) AVAVBPVCVDVEVFZVGHVHZVGHVIVEZVJZUWTVKZVLSHVMZSF
+      VNVEZVOKVPVMVQVMZVRVEZMWLZNVMZUXISVSVEZVTVEZMWAZWBVEZEFWBVEZKWCZUXFWBVEZV
+      PVMZWBVEZWDVEZVNVEZWEVMZUXFSWBVEZWEVMZRSVAVMZPVNVEZWCZKWBVEZVPVMZUYFVTVEZ
+      WBVEZWBVEZWFWGWDLXDLWLZNVMUYMJVSVEVTVEWHVOUUAZJHVMZJFVNVEZVTVEZWIWGAUXAUX
+      DAUWTVGDUWTDWLZFVNVEZUXHUXJUXIUYRVSVEZVTVEZMWAZWBVEZUXOUXPUYSWBVEZVPVMZWB
+      VEZWDVEZUYSUYRWBVEZUYROVMZWBVEZWDVEZWHZVHZUXAADUWTVUKVGAUYRUWTWJZVLZVUGVU
+      JVUOVUCVUFVUOUYSVUBVUOUYRFVUOUYRVGWJZPUYRVAVMWMWGZVUOVUNVUPVUQVLAVUNWNPUY
+      RWKUUBWOZAFVGWJVUNUIWPZWQZVUOUYRDUWTVUBWHZVMVUBVGADUWTVUBVVAWRAVVAUUCVUBW
+      RWJVUOUXHVUAMWSWTUUDAUWTVGUYRVVAAUWTVGVVAVHZVGVVAVIVEZDUWTUXHUXJUXIUUEVMW
+      BVEWCUYTVTVEZMWAZWHZVKZADUXJUWTMUXHUXIUWTUUHUUFVMZWJAPVCVVHVVHXAZUUGWTZAV
+      OUXGUUIZAUXIUXHWJZVLZXDVGUXINAXDVGNVHVVLUBWPVVMVVLUXIXDWJAVVLWNUXIUXGUUJX
+      EZXBZVVMUXIVVNUUKZVVMUXIVVNUULZUUMZWOXCUURZXFZVUOUXOVUEVUOEFAEVGWJVUNUHWP
+      VUSXFZVUOVUDVUOUXPUYSAUXPVGWJVUNAKAKUEUUSZUUNZWPZVUTXFZXGZXFZXHZVUOVUHVUI
+      VUOUYSUYRVUTVURXFZAUWTVGUYROAUWTVGOVHZVGOVIVEZVJZUWTVKZAVWJVWMVLZSOVMZWEV
+      MZUYKWFWGZUYNUXHUXJUXIJVSVEZVTVEZMWAZUXOUYPWCKWBVEZVPVMZWBVEZUYPVTVEZJJOV
+      MZWBVEZWDVEZWDVEZWIWGZABCEFGIJKLMNOPQRSTUAUBUCUDUEUFUGUHUIUJUKULUMUNUOUPU
+      QURUSUUOZUUPZWOZXCZXFZXHUUQUWTVGHVULUTUUTXIAUXCVGVULVIVEZVJZUWTUXCVXPVKAU
+      XBVXOHVULVGVIUTUVAUVBWTAVUMVXPUWTVKADVUGVUJUWTVWHAUWTVGDUWTVUGWHZVHVGVXQV
+      IVEVJUWTVKADVUCVUFUWTVVTAUWTVGDUWTVUCWHZVHVGVXRVIVEVJUWTVKADUYSVUBUWTVUTA
+      UWTVGDUWTUYSWHZVHVGVXSVIVEVJUWTVKADUYRFUWTVURAUWTVGDUWTUYRWHZVHVGVXTVIVEV
+      JUWTVKADVVHUWTVVIVVJUVCXOZVUSAUWTVGDUWTFWHZVHVGVYBVIVEVJUWTVKADFVVHUWTVVI
+      VVJUIXJXOUVHXOZVVSAVVCVJVVFVJUWTAVVCVVFAVVBVVGVVRXOXKADVVFUWTVVEWRVVFXAVV
+      EWRWJVUOUXHVVDMWSWTUVDXLXMXOVWGAUWTVGDUWTVUFWHZVHVGVYDVIVEVJUWTVKADUXOVUE
+      UWTVWAAUWTVGDUWTUXOWHZVHVGVYEVIVEVJUWTVKADUXOVVHUWTVVIVVJAEFUHUIXFZXJXOVW
+      FAUWTVGDUWTVUEWHZVHVGVYGVIVEVJUWTVKADVUDUWTVWEAUWTVGDUWTVUDWHZVHVGVYHVIVE
+      VJUWTVKADUXPUYSUWTVWDAUWTVGDUWTUXPWHZVHVGVYIVIVEVJUWTVKADUXPVVHUWTVVIVVJV
+      WCXJXOVUTVYCXMXOUVIXOXMXOXNXOVXNAUWTVGDUWTVUJWHZVHVGVYJVIVEVJUWTVKADVUHVU
+      IUWTVWIAUWTVGDUWTVUHWHZVHVGVYKVIVEVJUWTVKADUYSUYRUWTVUTVYCVURVYAXMXOVXMAV
+      WLVGDUWTVUIWHZVIVEZVJUWTAVWKVYMAOVYLVGVIADUWTVGOVXLUVEXPXKAVWJVWMVXKXOXQX
+      MXOXNXOXLXRAUYBUYDVWPWBVEZUYLWFAUYBUYCVWOWBVEZWEVMVYNAUYAVYOWEAUYAUXTVYOW
+      DVEZUXTVNVEVYOAUXEVYPUXTVNASUWTWJZUXEVYPVKASVGWJZPUYEWMWGZVLVYQAVYRVYSUNU
+      OXRPSWKXIZDSVUKVYPUWTHUYRSVKZVUGUXTVUJVYOWDWUAVUCUXNVUFUXSWDWUAUYSUXFVUBU
+      XMWBWUAUYRSFVNWUAYFZXSZWUAUXHVUAUXLMWUAVVLVLZUYTUXKUXJVTWUDUYRSUXIVSWUAVV
+      LXTXPXPYAYBWUAVUEUXRUXOWBWUAVUDUXQVPWUAUYSUXFUXPWBWUCXPYCXPYBWUAVUHUYCVUI
+      VWOWBWUAUYSUXFUYRSWBWUCWUBYBWUAUYRSOWUBYCYBYBUTUXTVYOWDYDYGXEXSAUXTVYOAUX
+      NUXSAUXFUXMASFUNUIWQZAUXHUXLMVVKVVMUXJUXKVVOVVMUXISVVPAVYRVVLUNWPZYEVVMUX
+      ISVVPVVQWUFYHYIYJXFAUXOUXRVYFAUXQAUXPUXFVWCWUEXFXGXFXHAUYCVWOAUXFSWUEUNXF
+      ZAUWTVGSOVXLVYTXBZXFUVFXLYCAUYCVWOWUGWUHUVGXLAVWPUYKUYDAVWOWUHYKARUYJULAU
+      YIUYFAUYIAUYHAUYGKAUYFAUYEPASUNYLZUKUVJZUVKUEYMUVLUVMWUJAUYFAUYFWUJAVYSYN
+      UYFWMWGUOAPUYEUKWUIYOYQUVNUVQUVOYMAUYCWUGYKAUYCWUGUVPAVWNVWQVXIVXJUVRUVSU
+      VTAUYNVXHUYQWIAVWNVWQVXIVXJUWAAUYPVXHWBVEZUYPVTVEVXHUYQAVXHUYPAVWTVXGAUXH
+      VWSMVVKVVMUXJVWRVVOVVMUXIJVVPAJVGWJZVVLUFWPZYEVVMUXIJVVPVVQWUMYHYIYJZAVXD
+      VXFAVXCUYPAUXOVXBVYFAVXBUXPUYPWBVEZVPVMZVGAVXAWUOVPAUYPKWBVEZWCKUYPWBVEZW
+      CVXAWUOAWUQWURAUYPKAJFUFUIWQZVWBUWBUWCAUYPKWUSVWBYPAKUYPVWBWUSYPUWDYCZAWU
+      OAUXPUYPVWCWUSXFXGZUWGXFZWUSAUYPVAVMZYNYRUYPYNYRAWVCAYNJVAVMZFVAVMZVNVEZW
+      VCWMAWVEWVDWMWGYNWVFWMWGUJAWVEWVDAFUIYLAJUFYLYOYQAJFUFUIUWEUWHUWIUYPYNWVC
+      YNUYPYNVKWVCYNVAVMYNUYPYNVAUWFUWPUWJUWKXEZYIZAJVXEUFAUWTVGJOVXLAWULPWVDWM
+      WGZVLJUWTWJZAWULWVIUFUMXRPJWKXIZXBZXFZXHZXHWUSWVGUWLAWUKUYOUYPVTAWUKUYPVW
+      TWBVEZUXOWUPWBVEZWDVEZUYPJWBVEZVXEWBVEZWDVEZUYOAWUKWVOUYPVXDWBVEZUYPVXFWB
+      VEZWDVEZWDVEZWVTAWUKWVOUYPVXGWBVEZWDVEWWDAUYPVWTVXGWUSWUNWVNYSAWWEWWCWVOW
+      DAUYPVXDVXFWUSWVHWVMYSXPXLAWWDWVOWVPWVSWDVEZWDVEZWVTAWWCWWFWVOWDAWWAWVPWW
+      BWVSWDAWWAVXCWVPAVXCUYPWVBWUSWVGUWMAVXBWUPUXOWBWUTXPXLAWVSWWBAUYPJVXEWUSU
+      FWVLUWNYTYBXPAWVTWWGAWVOWVPWVSAUYPVWTWUSWUNXFAUXOWUPVYFWVAXFAWVRVXEAUYPJW
+      USUFXFWVLXFUWOYTXLXLAWVJUYOWVTVKWVKDJVUKWVTUWTHUYRJVKZVUGWVQVUJWVSWDWWHVU
+      CWVOVUFWVPWDWWHUYSUYPVUBVWTWBWWHUYRJFVNWWHYFZXSZWWHUXHVUAVWSMWWHVVLVLZUYT
+      VWRUXJVTWWKUYRJUXIVSWWHVVLXTXPXPYAYBWWHVUEWUPUXOWBWWHVUDWUOVPWWHUYSUYPUXP
+      WBWWJXPYCXPYBWWHVUHWVRVUIVXEWBWWHUYSUYPUYRJWBWWJWWIYBWWHUYRJOWWIYCYBYBUTW
+      VQWVSWDYDYGXEUWQXSXQUWRUWS $.
+  $}
+
+  ${
+    $d D k $.  $d K k $.  $d X k $.  $d k ph $.
+    dsfsumlog.x $e |- ( ph -> X e. RR ) $.
+    dsfsumlog.x1 $e |- ( ph -> 1 <_ X ) $.
+    dsfsumlog.k $e |- ( ph -> K e. RR ) $.
+    dsfsumlog.k0 $e |- ( ph -> 0 <_ K ) $.
+    dsfsumlog.b $e |- ( ph -> B e. RR ) $.
+    dsfsumlog.d $e |- ( ph -> D e. RR ) $.
+    dsfsumlog.d0 $e |- ( ph -> 0 <_ D ) $.
+    dsfsumlog.s $e |- ( ph -> S e. CC ) $.
+    dsfsumlog.re $e |- ( ph -> ( ( B + 1 ) - D ) <_ ( Re ` S ) ) $.
+    dsfsumlog.a $e |- ( ( ph /\ k e. ( 1 ... ( |_ ` X ) ) ) -> A e. CC ) $.
+    dsfsumlog.bd $e |- ( ( ph /\ k e. ( 1 ... ( |_ ` X ) ) ) -> ( abs ` A ) <_
+      ( K x. ( k ^c B ) ) ) $.
+    $( A finite Dirichlet polynomial whose coefficients are bounded by K times
+       a real power has at most harmonic growth at the corresponding abscissa.
+       An arbitrary left shift D costs at most the cutoff to the power D. The
+       bound is uniform in the imaginary part and only uses coefficients
+       through the specified cutoff.  (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    dsfsumlog $p |- ( ph -> ( abs ` sum_ k e. ( 1 ... ( |_ ` X ) ) ( A / ( k ^c
+      S ) ) ) <_ ( ( ( X ^c D ) x. K ) x. ( ( log ` X ) + 1 ) ) ) $=
+      ( co c1 cfl cfv cfz ccxp cdiv csu cabs cmul clog caddc cle fzfid crp wcel
+      cv 1rp a1i rpgecld rpred readdcld wa cr wbr w3a cn simpr elfznn syl nnrpd
+      cicc elfzle1 elfzle2 flle adantr xrletr2d 3jca wb elicc2 syl2anc rpcxpcld
+      mpbird remulcld dsfsumshift recnd rpcnd mulcomd rpne0d cxp1d oveq2d eqtrd
+      cxpaddd oveq12d divcan5d divrecd 3eqtrd sumeq2dv divcld fsummulc2 breqtrd
+      eqtr4d redivcld fsumrecl mulassd eqcomd relogcld rpge0d mulge0d lemul2ad
+      harmonicubnd ) AUAHUBUCZUDTZBFUPZEUETUFTFUGUHUCZHDUETZGUITZXLUAXMUFTZFUGZ
+      UITZXPHUJUCZUAUKTZUITAXNXOGXRUITZUITZXSULAXNXOXLGXMCUETZUITZXMCUAUKTZUETZ
+      UFTZFUGZUITYCULABYEDEHFYFXLXMAUAXKUMZAHUAIUAUNUOZAUQURZJUSZNOACUAMAUAYLUT
+      ZVAPQAXMXLUOZVBZXMUAHVKTUOZXMVCUOZUAXMULVDZXMHULVDZVEZYPYRYSYTYPXMYPXMYPY
+      OXMVFUOAYOVGZXMXKVHVIVJZUTZYPYOYSUUBXMUAXKVLVIYPXMXKHYPYOXMXKULVDUUBXMUAX
+      KVMVIAXKHULVDZYOAHVCUOZUUEIHVNVIVOVPVQYPUAVCUOUUFYQUUAVRYPUAAYKYOYLVOZUTZ
+      AUUFYOIVOUAHXMVSVTWBRYPGYDAGVCUOYOKVOZYPYDYPXMCUUCACVCUOYOMVOZWAZUTWCSWDA
+      YIYBXOUIAYIXLGXQUITZFUGYBAXLYHUULFYPYHYDGUITZYDXMUITZUFTGXMUFTUULYPYEUUMY
+      GUUNUFYPGYDYPGUUIWEZYPYDUUKWFZWGYPYGYDXMUAUETZUITUUNYPXMCUAYPXMUUCWFZYPXM
+      UUCWHZYPCUUJWEYPUAUUGWFZWLYPUUQXMYDUIYPXMUURWIWJWKWMYPGXMYDUUOUURUUPUUSYP
+      YDUUKWHWNYPGXMUUOUURUUSWOWPWQAXLXQGFYJAGKWEZYPUAXMUUTUURUUSWRWSXAWJWTAXSY
+      CAXOGXRAXOAXOAHDYMNWAZUTZWEUVAAXRAXLXQFYJYPUAXMUUHUUDUUSXBXCZWEXDXEWTAXRY
+      AXPUVDAXTUAAHYMXFYNVAAXOGUVCKWCAXOGUVCKAXOUVBXGLXHAUUFUAHULVDXRYAULVDIJHF
+      XJVTXIVP $.
+  $}
+
+  ${
+    $d A s t x y z $.  $d B s t x y z $.  $d D j k s x $.  $d D k s t x z $.
+    $d D k s v x $.  $d E s $.  $d F j k s x $.  $d F k s t x y z $.
+    $d F k s v x $.  $d H k s t x z $.  $d K v x $.  $d M x $.
+    $d U k s t x y z $.  $d Z k t x z $.  $d k ph s t x y z $.  $d ph s v x $.
+    dsregcutbd.f $e |- ( ph -> F : NN --> CC ) $.
+    dsregcutbd.k $e |- ( ph -> K e. RR ) $.
+    dsregcutbd.d $e |- ( ph -> D e. RR ) $.
+    dsregcutbd.d0 $e |- ( ph -> 0 <_ D ) $.
+    dsregcutbd.u $e |- ( ph -> U e. RR ) $.
+    dsregcutbd.a $e |- ( ph -> A e. CC ) $.
+    dsregcutbd.b $e |- ( ph -> B e. CC ) $.
+    dsregcutbd.bt $e |- ( ph -> ( Re ` B ) <_ D ) $.
+    dsregcutbd.h $e |- ( ph -> H e. RR ) $.
+    dsregcutbd.ht $e |- ( ph -> H <_ D ) $.
+    dsregcutbd.m $e |- ( ph -> M e. RR ) $.
+    dsregcutbd.z $e |- ( ph -> Z e. CC ) $.
+    dsregcutbd.hz $e |- ( ph -> H < ( Re ` Z ) ) $.
+    dsregcutbd.e $e |- ( ph -> ( E : ( `' Re " ( H (,) +oo ) ) --> CC /\ dom (
+      CC _D E ) = ( `' Re " ( H (,) +oo ) ) ) ) $.
+    dsregcutbd.abs $e |- ( ( ph /\ v e. ( 0 [,) +oo ) ) -> sum_ k e. ( 1 ... (
+      |_ ` ( exp ` v ) ) ) ( abs ` ( F ` k ) ) <_ ( K x. ( exp ` ( D x. v ) ) )
+      ) $.
+    dsregcutbd.bd $e |- ( ( ph /\ x e. ( U [,) +oo ) ) -> ( abs ` ( ( sum_ k e.
+      ( 1 ... ( |_ ` ( exp ` x ) ) ) ( F ` k ) - sum_ k e. ( 1 ... ( |_ ` ( exp
+      ` U ) ) ) ( F ` k ) ) - ( A x. ( ( exp ` ( B x. x ) ) - ( exp ` ( B x. U
+      ) ) ) ) ) ) <_ ( M x. ( exp ` ( H x. x ) ) ) ) $.
+    dsregcutbd.lim $e |- ( ( ph /\ ( s e. CC /\ D < ( Re ` s ) ) ) -> seq 1 ( +
+      , ( j e. NN |-> ( ( F ` j ) / ( j ^c s ) ) ) ) ~~> ( ( E ` s ) / ( s - B
+      ) ) ) $.
+    $( A bound on the centered cumulative coefficients controls any known
+       holomorphic regularization of the series, throughout the half-plane of
+       the discrepancy estimate.  Only the normalized series values to the
+       right are required to identify the regularization.  The resulting
+       pointwise error bound uses the finite Dirichlet polynomial at the chosen
+       cutoff, with no transform or unknown continuation in the hypotheses.
+       (Contributed by Zhi Wang, 4-Dec-2026.) $)
+    dsregcutbd $p |- ( ph -> ( abs ` ( ( E ` Z ) - ( ( ( Z - B ) x. sum_ k e. (
+      1 ... ( |_ ` ( exp ` U ) ) ) ( ( F ` k ) / ( k ^c Z ) ) ) + ( ( A x. B )
+      x. ( exp ` ( -u U x. ( Z - B ) ) ) ) ) ) ) <_ ( ( abs ` ( ( Z - B ) x. Z
+      ) ) x. ( M x. ( ( exp ` ( -u ( ( Re ` Z ) - H ) x. U ) ) / ( ( Re ` Z ) -
+      H ) ) ) ) ) $=
+      ( vt vz vy cfv cmin co c1 ce cfl cfz cv ccxp cdiv csu cmul cneg caddc cre
+      cabs ccnv cpnf cioo cima cico cmpt citg cle cc wf cdv wceq simpld feqmptd
+      cdm feq1d mpbid oveq2d dmeqd simprd eqtr3d jca wa wbr cseq cli eqid recnd
+      cn 1red addcld clt ltp1d readdcld rered breqtrrd recld lelttrd wcel fzfid
+      ad2antrr simpr elfznn ffvelcdmd fsumcl subcld adantr cr wb elicopnf efcld
+      syl mulcld fmpttd id fveq2d sumeq1d oveq1d oveq12d ovex eqbrtrd dsabelreg
+      fvmpt simp1d cc0 simpll wne divcan2d simprl simprr simp3d climuni syl2anc
+      elrepreimaioopnf sylibr posdifd resubd gt0ne0d re0 eqtrdi necon3i 3eqtr3d
+      fveq2 holidmptre 3eqtr4d fveq1d simp2d ) AOJUQZOEURUSZUTGVAUQVBUQZVCUSZIV
+      DZKUQZUVDOVEUSVFUSIVGVHUSDEVHUSZGVIZUVAVHUSVAUQVHUSVJUSZURUSZVLUQOUNVKVML
+      VNVOUSVPZUNVDZEURUSZUVCUVEUVDUVKVEUSVFUSIVGVHUSUVFUVGUVLVHUSVAUQVHUSVJUSU
+      VLUVKVHUSUVKUOUVJBGVNVQUSZBVDZUPUVMUTUPVDZVAUQZVBUQZVCUSZUVEIVGZUVCUVEIVG
+      ZURUSZDEUVOVHUSZVAUQZEGVHUSZVAUQZURUSZVHUSZURUSZVRZUQZUOVDVIUVNVHUSVAUQVH
+      USVSVRZUQVHUSVJUSVRZUQZUVHURUSZVLUQZUVAOVHUSVLUQNOVKUQZLURUSZVIGVHUSVAUQU
+      WQVFUSVHUSVHUSZVTAUVIUWNVLAUUTUWMUVHURAOJUWLAPUVJPVDZJUQZVRZPUVJUWSUWLUQZ
+      VRZJUWLALUWTUXBFPUESUFAUVJWAUXAWBZWAUXAWCUSZWGZUVJWDAUVJWAJWBZUXDAUXGWAJW
+      CUSZWGZUVJWDZUJWEZAUVJWAJUXAAPUVJWAJUXKWFZWHWIAUXIUXFUVJAUXHUXEAJUXAWAWCU
+      XLWJWKAUXGUXJUJWLWMWNAUVJWAUXCWBZWAUXCWCUSZWGZUVJWDAUVJWAUWLWBZUXMAUXPWAU
+      WLWCUSZWGZUVJWDZAUXPUXSWOZUWOUWRVTWPZVJHXAHVDZKUQZUYBFUTVJUSZVEUSVFUSVRUT
+      WQUYDUWLUQUYDEURUSVFUSWRWPZABCUNDEFUWLUWIUYDGHIKUWKLMNOUOUWKWSZQRTUAAFUTA
+      FSWTAUTAXBZWTXCZAFUYDUYDVKUQZXDAFSXEAUYDAFUTSUYGXFXGXHZUBUCAEVKUQZFUYIAEU
+      CXIZSAUYDUYHXIZUDUYJXJUEUGALFUYIUESUYMUFUYJXJUHUIAUPUVMUWHWAAUVOUVMXKZWOZ
+      UWAUWGUYOUVSUVTUYOUVRUVEIUYOUTUVQXLUYOUVDUVRXKZWOZXAWAUVDKAXAWAKWBZUYNUYP
+      QXMUYQUYPUVDXAXKZUYOUYPXNUVDUVQXOYDXPXQUYOUVCUVEIUYOUTUVBXLUYOUVDUVCXKZWO
+      ZXAWAUVDKAUYRUYNUYTQXMVUAUYTUYSUYOUYTXNUVDUVBXOYDXPXQXRUYODUWFADWAXKZUYNU
+      BXSUYOUWCUWEUYOUWBUYOEUVOAEWAXKZUYNUCXSZUYOUVOUYOUVOXTXKZGUVOVTWPZUYOUYNV
+      UEVUFWOZAUYNXNUYOGXTXKZUYNVUGYAAVUHUYNUAXSZGUVOYBYDWIWEWTYEYCUYOUWDUYOEGV
+      UDUYOGVUIWTYEYCXRYEXRYFZUKAUVNUVMXKZWOZVUKUWJUTUVNVAUQZVBUQZVCUSZUVEIVGZU
+      VTURUSZDEUVNVHUSZVAUQZUWEURUSZVHUSZURUSZWDZAVUKXNUPUVNUWHVVBUVMUWIUVOUVNW
+      DZUWAVUQUWGVVAURVVDUVSVUPUVTURVVDUVRVUOUVEIVVDUVQVUNUTVCVVDUVPVUMVBVVDUVO
+      UVNVAVVDYGZYHYHWJYIYJVVDUWFVUTDVHVVDUWCVUSUWEURVVDUWBVURVAVVDUVOUVNEVHVVE
+      WJYHYJWJYKUWIWSVUQVVAURYLYOYDZVULUWJVLUQZVVBVLUQNLUVNVHUSVAUQVHUSZVTVULUW
+      JVVBVLVVFYHULYMZUWLWSZYNZYPZWEZAUVJWAUWLUXCAPUVJWAUWLVVMWFZWHWIAUXRUXOUVJ
+      AUXQUXNAUWLUXCWAWCVVNWJWKAUXPUXSVVLWLWMWNAUWSWAXKZFUWSVKUQZXDWPZWOZWOZUWS
+      EURUSZUWTVVTVFUSZVHUSVVTUXBVVTVFUSZVHUSUWTUXBVVSVWAVWBVVTVHVVSVJHXAUYCUYB
+      UWSVEUSVFUSVRUTWQZVWAWRWPVWCVWBWRWPZVWAVWBWDUMVVSUXTUYAVWDVVSBCUNDEFUWLUW
+      IUWSGHIKUWKLMNOUOUYFAUYRVVRQXSAMXTXKVVRRXSAYQFVTWPVVRTXSAVUHVVRUAXSAVVOVV
+      QUUAZAVVOVVQUUBZAVUBVVRUBXSAVUCVVRUCXSZVVSUYKFVVPAUYKXTXKVVRUYLXSZAFXTXKV
+      VRSXSZVVSUWSVWEXIZAUYKFVTWPVVRUDXSVWFXJZALXTXKVVRUEXSZANXTXKVVRUGXSVVSLFV
+      VPVWLVWIVWJALFVTWPVVRUFXSVWFXJZAOWAXKVVRUHXSALUWPXDWPVVRUIXSAUVMWAUWIWBVV
+      RVUJXSVVSCVDZYQVNVQUSXKZWOZAVWOWOUTVWNVAUQVBUQVCUSUVEVLUQIVGMFVWNVHUSVAUQ
+      VHUSVTWPVWPAVWOAVVRVWOYRVVSVWOXNWNUKYDVVSVUKWOZVULVVCVWQAVUKAVVRVUKYRVVSV
+      UKXNWNZVVFYDVWQVULVVGVVHVTWPVWRVVIYDVVJYNUUCVWAVWBVWCUUDUUEWJVVSUWTVVTVVS
+      UVJWAUWSJAUXGVVRUXKXSVVSVVOLVVPXDWPZWOUWSUVJXKVVSVVOVWSVWEVWMWNLUWSUUFUUG
+      ZXPVVSUWSEVWEVWGXRZVVSVVTVKUQZYQYSVVTYQYSVVSVXBVVSYQVVPUYKURUSZVXBXDVVSUY
+      KVVPXDWPYQVXCXDWPVWKVVSUYKVVPVWHVWJUUHWIVVSUWSEVWEVWGUUIXHUUJVVTYQVXBYQVV
+      TYQWDVXBYQVKUQYQVVTYQVKUUOUUKUULUUMYDZYTVVSUXBVVTVVSUVJWAUWSUWLAUXPVVRVVM
+      XSVWTXPVXAVXDYTUUNUUPUXLVVNUUQUURYJYHAUXTUYAUYEVVKUUSYM $.
+  $}
+
 $( (End of Zhi Wang's mathbox.) $)
 $( End $[ set-mbox-zw.mm $] $)
 
