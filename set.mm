@@ -981011,6 +981011,623 @@ $)
       HWPXJZXKXULXVFXVGXVIXMUYCUYDUYGUYEUYFUYEXJUYH $.
   $}
 
+  ${
+    cmpcancel.n $e |- ( ph -> N e. RR ) $.
+    cmpcancel.d $e |- ( ph -> D e. RR ) $.
+    cmpcancel.a $e |- ( ph -> A e. RR ) $.
+    cmpcancel.l $e |- ( ph -> L e. RR ) $.
+    cmpcancel.x $e |- ( ph -> X e. RR ) $.
+    cmpcancel.i $e |- ( ph -> I e. RR ) $.
+    cmpcancel.nd $e |- ( ph -> N <_ D ) $.
+    cmpcancel.n0 $e |- ( ph -> 0 < N ) $.
+    cmpcancel.dh $e |- ( ph -> D <_ ( N x. 2 ) ) $.
+    cmpcancel.al $e |- ( ph -> 0 <_ ( A + L ) ) $.
+    cmpcancel.long $e |- ( ph -> ( D x. ( A - ( 3 x. L ) ) ) <_ ( ( N x. ( ( A
+      - X ) + L ) ) + ( 2 x. ( D x. I ) ) ) ) $.
+    $( A two-sided bound cancels its main amount.  If a quantity of size ` D `
+       times the main amount ` A ` , up to losses, is bounded above by ` N `
+       times the main amount less ` X ` , with ` N ` between half of ` D ` and
+       ` D ` , then ` X ` is at most twice the accumulated loss.  The main
+       amount may have either sign as long as it exceeds minus the loss.
+       (Contributed by Zhi Wang, 6-Dec-2026.) $)
+    cmpcancel $p |- ( ph -> X <_ ( 2 x. ( abs ` ( ( 4 x. L ) + ( 2 x. I ) ) ) )
+      ) $=
+      ( cmul co c2 c4 caddc cabs cfv cle wbr remulcld wcel 4re a1i 2re readdcld
+      cr recnd abscld cmin resubcld c3 c1 df-4 oveq1i cc adddird eqtrid mullidd
+      3cn 1cnd oveq2d eqtrd mulcld pnpcan2d subdid eqtr3d eqbrtrrd addsubd 2cnd
+      4cn mul12d oveq12d breqtrd lesubaddd mpbird cc0 subsub4d subsubd lemul1ad
+      lesubd 0red suble0d leadd1dd eqbrtrd addlidd adddid eqtr4d letrd lemul2ad
+      ltled leabsd absge0d mulassd elrpd lemul2d ) AGUAUBESTZUADSTZUCTZUDUEZSTZ
+      UFUGFGSTZFXHSTZUFUGAXICXGSTZXJAFGHLUHZACXGIAXFAXFAXDXEAUBEUBUNUIAUJUKKUHZ
+      AUADUAUNUIAULUKZMUHZUMZUOZUPZUHZAFXHHAUAXGXNXRUHZUHAXICXFSTZXKXLACXFIXPUH
+      ZXSAXIFBEUCTZSTZCYCSTZCXDSTZUQTZCXESTZUQTZUQTZYAXLAYDYIAFYCHABEJKUMZUHZAY
+      GYHAYEYFACYCIYKUHZACXDIXMUHZURZACXEIXOUHZURZURYBAYIYDXIYQYLXLAYIYDXIUQTZU
+      FUGYGYRYHUCTZUFUGAYGFBGUQTEUCTZSTZUACDSTSTZUCTZYSUFACBUSESTZUQTZSTZYGUUCU
+      FACYCXDUQTZSTUUFYGAUUGUUECSAUUGYCUUDEUCTZUQTUUEAXDUUHYCUQAXDUUDUTESTZUCTZ
+      UUHAXDUSUTUCTZESTUUJUBUUKESVAVBAUSUTEUSVCUIAVGUKZAVHAEKUOZVDVEAUUIEUUDUCA
+      EUUMVFVIVJVIABUUDEABJUOZAUSEUULUUMVKUUMVLVJVIACYCXDACIUOZAYCYKUOZAUBEUBVC
+      UIAVRUKUUMVKZVMVNRVOAUUAYRUUBYHUCAFYCGUQTZSTUUAYRAUURYTFSABEGUUNUUMAGLUOZ
+      VPVIAFYCGAFHUOZUUPUUSVMVNAUACDAVQZUUOADMUOVSVTWAAYGYHYRYOYPAYDXIYLXLURWBW
+      CWHAYJWDYFYHUCTZUCTZYAUFAYJYDYEUQTZUVBUCTZUVCUFAYJYDYEUVBUQTZUQTUVEAYIUVF
+      YDUQAYEYFYHAYEYMUOZAYFYNUOAYHYPUOWEVIAYDYEUVBAYDYLUOUVGAUVBAYFYHYNYPUMZUO
+      ZWFVJAUVDWDUVBAYDYEYLYMURAWIZUVHAUVDWDUFUGYDYEUFUGAFCYCHIYKQNWGAYDYEYLYMW
+      JWCWKWLAUVCUVBYAAUVBUVIWMACXDXEUUOUUQAXEXOUOWNWOWAWPAXFXGCXPXRIAWDFCUVJHI
+      AWDFUVJHOWRNWPAXFXPWSWQWPAXKFUASTZXGSTXJUFACUVKXGIAFUAHXNUHXRAXFXQWTPWGAF
+      UAXGUUTUVAAXGXRUOXAWAWPAGXHFLXTAFHOXBXCWC $.
+  $}
+
+  ${
+    $d C k $.  $d T k $.  $d U k $.  $d V k $.  $d k ph $.
+    fsumifconst.t $e |- ( ph -> T e. Fin ) $.
+    fsumifconst.c $e |- ( ph -> C C_ T ) $.
+    fsumifconst.u $e |- ( ph -> U e. CC ) $.
+    fsumifconst.v $e |- ( ph -> V e. CC ) $.
+    $( A finite sum of a two-valued summand: the common value on the whole
+       index set plus the difference of the values on the distinguished subset.
+       (Contributed by Zhi Wang, 6-Dec-2026.) $)
+    fsumifconst $p |- ( ph -> sum_ k e. T if ( k e. C , U , V ) = ( ( ( # ` T )
+      x. V ) + ( ( # ` C ) x. ( U - V ) ) ) ) $=
+      ( wcel cif csu co cc0 caddc wceq adantr cc syl2anc cv cmin chash cfv cmul
+      ovif2 pncan3d addridd ifeq12d eqtr2id subcld 0cnd ifcld fsumadd fsumconst
+      sumeq2dv cfn iftrue adantl cdif eldifn iffalsed fsumss wss 3eqtr3d 3eqtrd
+      ssfi oveq12d ) ACEUAZBKZDFLZEMCFVJDFUBNZOLZPNZEMCFEMZCVMEMZPNCUCUDFUENZBU
+      CUDVLUENZPNACVKVNEAVKVNQVICKZAVNVJFVLPNZFOPNZLVKVJFVLOPUFAVJVTDWAFAFDJIUG
+      AFJUHUIUJRUPACFVMEGAFSKZVSJRAVMSKZVSAVJVLOSADFIJUKZAULUMZRUNAVOVQVPVRPACU
+      QKZWBVOVQQGJCFEUOTABVMEMBVLEMZVPVRABVMVLEVJVMVLQAVJVLOURUSUPABCVMEHAWCVJW
+      ERVICBUTKZVMOQAWHVJVLOVICBVAVBUSGVCABUQKZVLSKWGVRQAWFBCVDWIGHCBVGTWDBVLEU
+      OTVEVHVF $.
+  $}
+
+  ${
+    $d A i $.  $d S i $.  $d Z i $.  $d i ph $.
+    fsumposcut.s $e |- ( ph -> S C_ NN ) $.
+    fsumposcut.a $e |- ( ph -> A e. RR ) $.
+    fsumposcut.z $e |- ( ph -> Z e. RR+ ) $.
+    fsumposcut.le $e |- ( ph -> Z <_ A ) $.
+    fsumposcut.x $e |- ( ( ph /\ i e. ( S i^i ( 1 [,] A ) ) ) -> X e. CC ) $.
+    $( A weighted sum of positive parts over positive integers up to ` A `
+       keeps only the terms up to the threshold ` Z ` , where the positive part
+       is the difference itself.  (Contributed by Zhi Wang, 6-Dec-2026.) $)
+    fsumposcut $p |- ( ph -> sum_ i e. ( S i^i ( 1 [,] A ) ) ( X x. if ( 0
+      <_ ( ( A / i ) - ( A / Z ) ) , ( ( A / i ) - ( A / Z ) ) , 0 ) )
+      = ( A x. sum_ i e. ( S i^i ( 1 [,] Z ) ) ( X x. ( ( 1 / i ) - ( 1 / Z ) )
+      ) ) ) $=
+      ( c1 co cc0 cle wbr cmul wcel wa adantr cicc cin cv cdiv cmin cif csu wss
+      cr 1red leidd iccss syl22anc sslin syl cc sselda cn elinel1 adantl sseldd
+      wceq nnrpd rerpdivcld crp subge0d 0red rpred rpgt0d ltletrd elrpd lediv2d
+      bitr4d biantrurd elin bitr4di w3a elicc2 syl2anc df-3an bitrdi nnge1d jca
+      wb bitr3d ifbid syldan iftrue eqtrd oveq2d recnd rpcnd rpne0d divrecd wne
+      oveq12d reccld subdid eqtr4d subcld mul12d mulcld eqeltrd eldifi iffalsed
+      cdif wn eldifn mul01d cceil cfv cfl cfz cfn cz nnssz sstrdi zicccut inss2
+      fzfi ssfi mp2an eqeltrdi fsumss sumeq2dv fsummulc2 eqtr3d ) ACLFUAMZUBZEN
+      BDUCZUDMZBFUDMZUEMZOPZYMNUFZQMZDUGZCLBUAMZUBZYPDUGBYIELYJUDMZLFUDMZUEMZQM
+      ZDUGQMZAYIYSYPDAYHYRUHZYIYSUHZALUIRZBUIRZLLOPFBOPUUEAUJZHALUUIUKJLBLFULUM
+      YHYRCUNUOZAYJYIRZSZYPBUUCQMZUPUULYPEYMQMZUUMUULYOYMEQUULYOUUKYMNUFZYMAUUK
+      YJYSRZYOUUOVBZAYIYSYJUUJUQZAUUPSZYNUUKYMNUUSYNYJFOPZUUKUUSYNYLYKOPUUTUUSY
+      KYLUUSBYJAUUHUUPHTZUUSYJUUSCURYJACURUHUUPGTUUPYJCRZAYJCYRUSUTZVAZVCZVDUUS
+      BFUVAAFVERUUPITZVDVFUUSYJFBUVEUVFABVERUUPABHANFBAVGAFIVHZHAFIVIJVJVKTVLVM
+      UUSYJYHRZUUKUUTUUSUVHUVBUVHSUUKUUSUVBUVHUVCVNYJCYHVOVPUUSUVHYJUIRZLYJOPZS
+      ZUUTSZUUTUUSUVHUVIUVJUUTVQZUVLUUSUUGFUIRZUVHUVMWDUUSUJAUVNUUPUVGTLFYJVRVS
+      UVIUVJUUTVTWAUUSUVKUUTUUSUVIUVJUUSYJUVEVHUUSYJUVDWBWCVNVMWEVMWFZWGUUKUUOY
+      MVBAUUKYMNWHUTWIWJAUUKUUPUUNUUMVBUURUUSUUNEBUUBQMZQMUUMUUSYMUVPEQUUSYMBYT
+      QMZBUUAQMZUEMUVPUUSYKUVQYLUVRUEUUSBYJABUPRZUUPABHWKZTZUUSYJUVEWLZUUSYJUVE
+      WMZWNUUSBFUWAAFUPRUUPAFIWLTZAFNWOUUPAFIWMTZWNWPUUSBYTUUAUWAUUSYJUWBUWCWQZ
+      UUSFUWDUWEWQZWRWSWJUUSEBUUBKUWAUUSYTUUAUWFUWGWTZXAWIWGWIZUULBUUCAUVSUUKUV
+      TTAUUKUUPUUCUPRUURUUSEUUBKUWHXBWGZXBXCAYJYSYIXFRZSZYPENQMNUWLYONEQUWLYOUU
+      ONAUWKUUPUUQUWKUUPAYJYSYIXDUTZUVOWGUWLUUKYMNUWKUUKXGAYJYSYIXHUTXEWIWJUWLE
+      AUWKUUPEUPRUWMKWGXIWIAYSCLXJXKZBXLXKZXMMZUBZXNALBCACURXOGXPXQUUIHXRUWPXNR
+      UWQUWPUHUWQXNRUWNUWOXTCUWPXSUWPUWQYAYBYCZYDAYQYIUUMDUGUUDAYIYPUUMDUWIYEAY
+      IUUCBDAYSXNRUUFYIXNRUWRUUJYSYIYAVSUVTUWJYFWSYG $.
+  $}
+
+  ${
+    $d H l $.  $d P j t z $.  $d Q j t z $.  $d Q l $.  $d S j t z $.
+    $d Z j t z $.  $d j ph t $.
+    qtailsumval.s $e |- S = { l e. NN | Q || ( l - H ) } $.
+    qtailsumval.q $e |- ( ph -> Q e. NN ) $.
+    qtailsumval.h $e |- ( ph -> H e. ZZ ) $.
+    qtailsumval.c $e |- ( ph -> ( H gcd Q ) = 1 ) $.
+    qtailsumval.p $e |- ( ph -> P e. ( Prime \ { 2 } ) ) $.
+    qtailsumval.cp $e |- ( ph -> ( Q gcd P ) = 1 ) $.
+    qtailsumval.f $e |- F = ( z e. ( 1 [,) +oo ) |-> S. ( z [,) +oo ) ( ( ( 1 /
+      ( phi ` Q ) ) - ( sum_ j e. ( S i^i ( 0 (,] t ) ) ( ( Lam ` j ) x. ( 1 -
+      ( j /L P ) ) ) / t ) ) / t ) _d t ) $.
+    qtailsumval.z $e |- ( ph -> Z e. ( 1 [,) +oo ) ) $.
+    $( The smoothed reciprocal sum of a quadratic twist of the von Mangoldt
+       function over a reduced progression, up to a cutoff, equals its
+       logarithmic main term minus the drop of the signed tail of the
+       normalized counting discrepancy from one to the cutoff.  (Contributed by
+       Zhi Wang, 6-Dec-2026.) $)
+    qtailsumval $p |- ( ph -> sum_ j e. ( S i^i ( 1 [,] Z ) ) ( ( ( Lam ` j )
+      x. ( 1 - ( j /L P ) ) ) x. ( ( 1 / j ) - ( 1 / Z ) ) ) = ( ( ( 1 / ( phi
+      ` Q ) ) x. ( log ` Z ) ) - ( ( F ` 1 ) - ( F ` Z ) ) ) ) $=
+      ( co c1 cphi cfv cdiv clog cmul cmin cicc cin cv cvma clgs cneg ccxp citg
+      csu cc0 cioc cpnf cico wcel cr cle wbr 1le1 wa wb elicopnf ax-mp mpbir2an
+      1re a1i sylib simpld simprd qtailcut w3a simpr 1red adantr elicc2 syl2anc
+      mpbid simp1d crp 1rp simp2d rpgecld rpcnd rpne0d 1cnd cxpnegd cxp1d eqtrd
+      oveq2d oveq1d cceil cfl cfz cfn cz wss cn cdvds crab ssrab2 eqsstri nnssz
+      sstri zicccut fzfi inss2 ssfi mp2an eqeltrdi cc sselid vmacl adantl recnd
+      elinel1 nnzd cprime csn eldifad prmz syl lgscl zcnd subcld mulcld adantlr
+      c2 sylan2 fsumcl divrec2d eqtr4d wne oveq12d reccld nnioccut sumeq1d cmpt
+      itgeq2dv cibl wceq neg1cn phicld nnrecred itgmellcen log1 oveq2i relogcld
+      neg1ne0 subid1d eqtrid nncnd nnne0d div1d negeqd ax-1ne0 divneg2d 3eqtr3d
+      negsubdi2d sumeq2dv 3eqtrd nncand eqtr2d ) AUAEUBUCZUDTZJUEUCZUFTZUAHUCJH
+      UCUGTZUGTUVLUVLFUAJUHTZUIZGUJZUKUCZUAUVPDULTZUGTZUFTZUAUVPUDTZUAJUDTZUGTZ
+      UFTZGUPZUGTZUGTUWEAUVMUWFUVLUGAUVMCUVNUVJCUJZUAUMZUNTZFUAUWGUHTZUIZUVTGUP
+      ZUFTZUGTZUWGUDTZUOZUVJUVKUAUEUCZUGTZUFTZUVOUVTJUWHUNTZUVPUWHUNTZUGTZUWHUD
+      TZUFTZGUPZUGTZUWFAUVMCUVNUVJFUQUWGURTUIZUVTGUPZUWGUDTZUGTZUWGUDTZUOUWPABC
+      DEFGHIUAJKLMNOPQRUAUAUSUTTZVAZAUXMUAVBVAZUAUAVCVDZVKVEUXNUXMUXNUXOVFVGVKU
+      AUAVHVIVJVLAJVBVAZUAJVCVDZAJUXLVAZUXPUXQVFZSUXNUXRUXSVGVKUAJVHVIVMZVNZAUX
+      PUXQUXTVOZVPACUVNUWOUXKAUWGUVNVAZVFZUWNUXJUWGUDUYDUWMUXIUVJUGUYDUWMUWLUWG
+      UDTZUXIUYDUWMUAUWGUDTZUWLUFTUYEUYDUWIUYFUWLUFUYDUWIUAUWGUAUNTZUDTUYFUYDUW
+      GUAUYDUWGUYDUWGUAUYDUWGVBVAZUAUWGVCVDZUWGJVCVDZUYDUYCUYHUYIUYJVQZAUYCVRUY
+      DUXNUXPUYCUYKVGUYDVSZAUXPUYCUYAVTUAJUWGWAWBWCZWDZUAWEVAZUYDWFVLUYDUYHUYIU
+      YJUYMWGWHZWIZUYDUWGUYPWJZUYDWKWLUYDUYGUWGUAUDUYDUWGUYQWMWOWNWPUYDUWLUWGUY
+      DUWKUVTGUYDUWKFUAWQUCZUWGWRUCZWSTZUIZWTUYDUAUWGFFXAXBZUYDFXCXAFEKUJIUGTXD
+      VDZKXCXEXCLVUDKXCXFXGZXHXIZVLUYLUYNXJVUAWTVAVUBVUAXBVUBWTVAUYSUYTXKFVUAXL
+      VUAVUBXMXNXOAUVPUWKVAZUVTXPVAZUYCVUGAUVPXCVAZVUHVUGFXCUVPVUEUVPFUWJYAXQAV
+      UIVFZUVQUVSVUJUVQVUIUVQVBVAAUVPXRXSXTVUJUAUVRVUJWKVUJUVRVUJUVPXAVADXAVAZU
+      VRXAVAVUJUVPAVUIVRYBAVUKVUIADYCVAVUKADYCYMYDPYEDYFYGVTUVPDYHWBYIYJYKZYNYL
+      YOUYQUYRYPYQUYDUXHUWLUWGUDUYDUXGUWKUVTGUYDUWGFFXCXBUYDVUEVLUYNUUAUUBWPYQW
+      OWPUUDYQACUVNUWOUUCUUEVAUWPUXFUUFACUAJUVJFGUVTUWHUYOAWFVLZUYAUYBUWHXPVAAU
+      UGVLUWHUQYRAUUNVLAUVOFUYSJWRUCZWSTZUIZWTAUAJFVUCAVUFVLAVSUYAXJVUOWTVAVUPV
+      UOXBVUPWTVAUYSVUNXKFVUOXLVUOVUPXMXNXOZUVPUVOVAZAVUIVUHVURFXCUVPVUEUVPFUVN
+      YAXQZVULYNZAUVJAUVIAEMUUHUUIXTZUUJVOAUWSUVLUXEUWEUGAUWRUVKUVJUFAUWRUVKUQU
+      GTUVKUWQUQUVKUGUUKUULAUVKAUVKAJAJUAUYAVUMUYBWHZUUMXTZUUOUUPWOAUVOUXDUWDGA
+      VURVFZUXCUWCUVTUFVVDUXCUWBUWAUGTZUWHUDTZUWCVVDUXBVVEUWHUDVVDUWTUWBUXAUWAU
+      GVVDUWTUAJUAUNTZUDTUWBVVDJUAAJXPVAVURAJVVBWIVTZAJUQYRVURAJVVBWJVTZVVDWKZW
+      LVVDVVGJUAUDVVDJVVHWMWOWNVVDUXAUAUVPUAUNTZUDTUWAVVDUVPUAVVDUVPVURVUIAVUSX
+      SZUUQZVVDUVPVVLUURZVVJWLVVDVVKUVPUAUDVVDUVPVVMWMWOWNYSWPVVDVVEUAUDTZUMVVE
+      UMVVFUWCVVDVVOVVEVVDVVEVVDUWBUWAVVDJVVHVVIYTZVVDUVPVVMVVNYTZYJZUUSUUTVVDV
+      VEUAVVRVVJUAUQYRVVDUVAVLUVBVVDUWBUWAVVPVVQUVDUVCWNWOUVEYSUVFWOAUVLUWEAUVJ
+      UVKVVAVVCYKAUVOUWDGVUQVVDUVTUWCVUTVVDUWAUWBVVQVVPYJYKYOUVGUVH $.
+  $}
+
+  ${
+    $d C k $.  $d L k $.  $d N n $.  $d S n $.  $d T k n $.  $d W k n $.
+    $d X k n $.  $d Y k n $.  $d k n ph $.
+    fsumplacecnt.s $e |- ( ph -> S C_ NN ) $.
+    fsumplacecnt.t $e |- ( ph -> T e. Fin ) $.
+    fsumplacecnt.c $e |- ( ( ph /\ n e. NN ) -> C C_ T ) $.
+    fsumplacecnt.card $e |- ( ( ph /\ n e. NN ) -> ( # ` C ) = if ( n
+      e. S , N , 0 ) ) $.
+    fsumplacecnt.nn $e |- ( ph -> N e. CC ) $.
+    fsumplacecnt.l $e |- ( ( ph /\ n e. NN ) -> L e. CC ) $.
+    fsumplacecnt.y $e |- ( ph -> Y e. RR ) $.
+    fsumplacecnt.x $e |- ( ph -> X e. RR+ ) $.
+    fsumplacecnt.w $e |- ( ph -> W e. RR+ ) $.
+    fsumplacecnt.xy $e |- ( ph -> X <_ Y ) $.
+    fsumplacecnt.wy $e |- ( ph -> W <_ Y ) $.
+    $( Double count of weighted positive parts over a finite set of places.
+       Each place sees the far threshold ` W ` for every integer, and for the
+       integers of the set ` S ` exactly ` N ` places see the near threshold
+       ` X ` instead.  The total is the far sum over all integers counted once
+       per place plus ` N ` times the difference of the near and far sums over
+       ` S ` .  (Contributed by Zhi Wang, 6-Dec-2026.) $)
+    fsumplacecnt $p |- ( ph -> sum_ k e. T sum_ n e. ( NN i^i ( 1 [,] Y ) ) ( L
+      x. if ( k e. C , if ( 0 <_ ( ( Y / n ) - ( Y / X ) ) , ( ( Y / n ) - ( Y
+      / X ) ) , 0 ) , if ( 0 <_ ( ( Y / n ) - ( Y / W ) ) , ( ( Y / n ) - ( Y /
+      W ) ) , 0 ) ) ) = ( Y x. ( ( ( # ` T ) x. sum_ n e. ( NN i^i ( 1 [,] W )
+      ) ( L x. ( ( 1 / n ) - ( 1 / W ) ) ) ) + ( N x. ( sum_ n
+      e. ( S i^i ( 1 [,] X ) ) ( L x. ( ( 1 / n ) - ( 1 / X ) ) ) - sum_ n
+      e. ( S i^i ( 1 [,] W ) ) ( L x. ( ( 1 / n ) - ( 1 / W ) ) ) ) ) ) ) ) $=
+      ( cn c1 cicc co cin cv wcel cc0 cdiv cmin cle wbr cif csu chash cfv caddc
+      cmul cceil cfl cfz cfn cz wss nnssz 1red zicccut fzfi inss2 ssfi eqeltrdi
+      a1i mp2an cc wa elinel1 sylan2 adantr cr adantl nnrpd rerpdivcld resubcld
+      0red ifcld recnd mulcld an32s anasss fsumcom fsummulc2 fsumifconst oveq1d
+      crp wceq oveq2d eqtrd eqtr3d hashcl nn0cnd 0cnd subcld adddid mul12d ovif
+      cn0 mul02d ifeq2d eqtrid oveq12d 3eqtrd sumeq2dv fsumadd ssidd fsumposcut
+      iftrued ssrin syl2anc sselda syldan eqtr4d cdif eldifn elin sylnib eldifi
+      subdid iccss syl22anc sslin nncnd nnne0d reccld rpcnd rpne0d fsumcl sstrd
+      syl elinel2 pm3.2 syl5com mtod iffalsed fsumss fsumsub 3eqtr3d leidd ) AD
+      UCUDKUEUFZUGZGEUHZBUIZUJKFUHZUKUFZKJUKUFZULUFZUMUNZUUQUJUOZUJUUOKIUKUFZUL
+      UFZUMUNZUVAUJUOZUOZUTUFZFUPEUPZUUKDUQURZGUVCUTUFZUTUFZFUPZUUKUUNCUIZHGUUS
+      UVCULUFZUTUFZUTUFZUJUOZFUPZUSUFZUVGKUCUDIUEUFZUGZGUDUUNUKUFZUDIUKUFZULUFZ
+      UTUFZFUPZUTUFZUTUFZHKCUDJUEUFZUGZGUVTUDJUKUFZULUFZUTUFZFUPZUTUFZKCUVRUGZU
+      WCFUPZUTUFZULUFZUTUFZUSUFZKUVGUWDUTUFZHUWLUWOULUFZUTUFZUSUFUTUFZAUVFUUKDU
+      VEEUPZFUPUUKUVIUVOUSUFZFUPUVQADUUKUVEEFMAUUKUCUDVAURZKVBURZVCUFZUGZVDAUDK
+      UCUCVEVFAVGVNAVHZRVIUXHVDUIUXIUXHVFUXIVDUIUXFUXGVJUCUXHVKUXHUXIVLVOVMZAUU
+      LDUIZUUNUUKUIZUVEVPUIZAUXMUXLUXNAUXMVQZUXLVQZGUVDUXOGVPUIZUXLUXMAUUNUCUIZ
+      UXQUUNUCUUJVRZQVSZVTUXPUUMUUSUVCVPUXOUUSVPUIZUXLUXOUUSUXOUURUUQUJWAUXOUUO
+      UUPUXOKUUNAKWAUIZUXMRVTZUXOUUNUXMUXRAUXSWBZWCWDZUXOKJUYCAJWPUIUXMSVTWDWEU
+      XOWFZWGWHZVTUXOUVCVPUIZUXLUXOUVCUXOUVBUVAUJWAUXOUUOUUTUYEUXOKIUYCAIWPUIUX
+      MTVTWDWEUYFWGWHZVTWGZWIWJWKWLAUUKUXDUXEFUXOUXDGUVGUVCUTUFZUVKHUJUOZUVLUTU
+      FZUSUFZUTUFZGUYKUTUFZGUYMUTUFZUSUFUXEUXOGDUVDEUPZUTUFUXDUYOUXODUVDGEADVDU
+      IZUXMMVTZUXTUYJWMUXOUYRUYNGUTUXOUYRUYKBUQURZUVLUTUFZUSUFUYNUXOBDUUSEUVCUY
+      TUXMAUXRBDVFUXSNVSUYGUYIWNUXOVUBUYMUYKUSUXOVUAUYLUVLUTUXMAUXRVUAUYLWQUXSO
+      VSWOWRWSWRWTUXOGUYKUYMUXTUXOUVGUVCAUVGVPUIUXMAUVGAUYSUVGXHUIMDXAYTXBZVTZU
+      YIWIUXOUYLUVLUXOUVKHUJVPAHVPUIUXMPVTZUXOXCZWGZUXOUUSUVCUYGUYIXDZWIXEUXOUY
+      PUVIUYQUVOUSUXOGUVGUVCUXTVUDUYIXFUXOUYQUYLUVMUTUFZUVOUXOGUYLUVLUXTVUGVUHX
+      FUXOVUIUVKUVNUJUVMUTUFZUOUVOUVKHUJUVMUTXGUXOUVKVUJUJUVNUXOUVMUXOGUVLUXTVU
+      HWIZXIXJXKWSXLXMXNAUUKUVIUVOFUXKUXOUVGUVHVUDUXOGUVCUXTUYIWIZWIUXOUVKUVNUJ
+      VPUXOHUVMVUEVUKWIVUFWGZXOXMAUVJUWFUVPUWRUSAUVGUUKUVHFUPZUTUFUVJUWFAUUKUVH
+      UVGFUXKVUCVULWMAVUNUWEUVGUTAKUCFGIAUCXPRTUBUXTXQWRWTACUUJUGZUVOFUPZHVUOUV
+      MFUPZUTUFZUVPUWRAVUPVUOUVNFUPVURAVUOUVOUVNFUUNVUOUIZUVOUVNWQAVUSUVKUVNUJU
+      UNCUUJVRXRWBXNAVUOUVMHFAUUKVDUIZVUOUUKVFZVUOVDUIUXKACUCVFVVALCUCUUJXSYTZU
+      UKVUOVLXTZPAVUSUXMUVMVPUIAVUOUUKUUNVVBYAZVUKYBWMYCAVUOUUKUVOFVVBAVUSUXMUV
+      OVPUIVVDVUMYBUUNUUKVUOYDUIZUVOUJWQAVVEUVKUVNUJVVEUVKUVKUUNUUJUIZVQZVVEVUS
+      VVGUUNUUKVUOYEUUNCUUJYFYGVVEVVFUVKVVGVVEUXMVVFUUNUUKVUOYHUUNUCUUJUUAYTUVK
+      VVFUUBUUCUUDUUEWBUXKUUFAVUQUWQHUTAVUQVUOGUUSUTUFZUVHULUFZFUPVUOVVHFUPZVUO
+      UVHFUPZULUFUWQAVUOUVMVVIFAVUSVQZGUUSUVCAVUSUXMUXQVVDUXTYBZAVUSUXMUYAVVDUY
+      GYBZAVUSUXMUYHVVDUYIYBZYIXNAVUOVVHUVHFVVCVVLGUUSVVMVVNWIVVLGUVCVVMVVOWIUU
+      GAVVJUWMVVKUWPULAKCFGJLRSUAVVMXQAKCFGILRTUBVVMXQXLXMWRUUHXLAUWSKUWTUTUFZK
+      UXBUTUFZUSUFUXCAUWFVVPUWRVVQUSAUVGKUWDVUCAKRWHZAUVSUWCFAVUTUVSUUKVFZUVSVD
+      UIUXKAUVRUUJVFZVVSAUDWAUIZUYBUDUDUMUNZIKUMUNVVTUXJRAUDUXJUUIZUBUDKUDIYJYK
+      ZUVRUUJUCYLYTZUUKUVSVLXTAUUNUVSUIZVQZGUWBAVWFUXMUXQAUVSUUKUUNVWEYAZUXTYBV
+      WGUVTUWAVWGUUNVWGUUNAVWFUXMUXRVWHUYDYBZYMVWGUUNVWIYNYOAUWAVPUIZVWFAIAITYP
+      AITYQYOZVTXDWIYRZXFAHKUXAUTUFZUTUFUWRVVQAVWMUWQHUTAKUWLUWOVVRAUWHUWKFAVUT
+      UWHUUKVFUWHVDUIUXKAUWHVUOUUKAUWGUUJVFZUWHVUOVFAVWAUYBVWBJKUMUNVWNUXJRVWCU
+      AUDKUDJYJYKUWGUUJCYLYTVVBYSZUUKUWHVLXTAUUNUWHUIZVQZGUWJAVWPUXMUXQAUWHUUKU
+      UNVWOYAZUXTYBVWQUVTUWIVWQUUNVWQUUNAVWPUXMUXRVWRUYDYBZYMVWQUUNVWSYNYOAUWIV
+      PUIVWPAJAJSYPAJSYQYOVTXDWIYRZAUWNUWCFAVUTUWNUUKVFUWNVDUIUXKAUWNVUOUUKAVVT
+      UWNVUOVFVWDUVRUUJCYLYTVVBYSZUUKUWNVLXTAUUNUWNUIZVQZGUWBAVXBUXMUXQAUWNUUKU
+      UNVXAYAZUXTYBVXCUVTUWAVXCUUNVXCUUNAVXBUXMUXRVXDUYDYBZYMVXCUUNVXEYNYOAVWJV
+      XBVWKVTXDWIYRZYIWRAHKUXAPVVRAUWLUWOVWTVXFXDZXFWTXLAKUWTUXBVVRAUVGUWDVUCVW
+      LWIAHUXAPVXGWIXEYCXM $.
+  $}
+
+  ${
+    lecombdiv.b $e |- ( ph -> B e. RR+ ) $.
+    lecombdiv.a $e |- ( ph -> A e. RR ) $.
+    lecombdiv.a0 $e |- ( ph -> 0 <_ A ) $.
+    lecombdiv.l $e |- ( ph -> L e. RR ) $.
+    lecombdiv.ab $e |- ( ph -> A <_ ( B x. L ) ) $.
+    lecombdiv.d $e |- ( ph -> D e. RR ) $.
+    lecombdiv.s $e |- ( ph -> S e. RR ) $.
+    lecombdiv.e $e |- ( ph -> E e. RR ) $.
+    lecombdiv.e0 $e |- ( ph -> 0 <_ E ) $.
+    lecombdiv.le $e |- ( ph -> ( ( B x. D ) + ( A x. S ) ) <_ ( A x. E ) ) $.
+    $( Bound for one term of a weighted combination.  If ` B ` copies of ` D `
+       plus ` A ` copies of ` S ` are at most ` A ` copies of a nonnegative
+       ` E ` , and ` A ` is at most ` L ` times ` B ` , then ` D ` is at most
+       ` L ` times the sum of ` E ` and the absolute value of ` S ` .  The term
+       ` S ` may have either sign.  (Contributed by Zhi Wang, 6-Dec-2026.) $)
+    lecombdiv $p |- ( ph -> D <_ ( L x. ( E + ( abs ` S ) ) ) ) $=
+      ( co cmul cle cfv caddc wbr rpred remulcld recnd abscld readdcld resubcld
+      cabs cmin cr wcel wb leaddsub syl3anc mpbid subdid breqtrrd cneg renegcld
+      negsubd leabsd absnegd breqtrd leadd2dd eqbrtrrd lemul2ad absge0d addge0d
+      letrd lemul1ad mulassd lemul2d mpbird ) ADGFEUJUAZUBRZSRZTUCCDSRZCVRSRZTU
+      CAVSBVQSRZVTACDACHUDZMUEZABVQIAFVPOAEAENUFZUGZUHZUEZACVRWBAGVQKWFUEZUEAVS
+      BFEUKRZSRZWAWCABWIIAFEONUIZUEWGAVSBFSRZBESRZUKRZWJTAVSWMUBRWLTUCZVSWNTUCZ
+      QAVSULUMWMULUMWLULUMWOWPUNWCABEINUEABFIOUEVSWMWLUOUPUQABFEABIUFAFOUFZWDUR
+      USAWIVQBWKWFIJAFEUTZUBRWIVQTAFEWQWDVBAWRVPFAENVAZWEOAWRWRUJUAVPTAWRWSVCAE
+      WDVDVEVFVGVHVKAWACGSRZVQSRVTTABWTVQIACGWBKUEWFAFVPOWEPAEWDVIVJLVLACGVQACW
+      BUFAGKUFAVQWFUFVMVEVKADVRCMWHHVNVO $.
+  $}
+
+  ${
+    $d A n t z $.  $d C k $.  $d N n $.  $d P k n $.  $d P n t z $.
+    $d Q l n t z $.  $d T k n $.  $d W k n $.  $d W n t z $.  $d X k n $.
+    $d X n t z $.  $d Y k n $.  $d k n ph $.  $d ph t z $.
+    qplacetail.a $e |- A = { l e. NN | Q || ( l - 1 ) } $.
+    qplacetail.q $e |- ( ph -> Q e. NN ) $.
+    qplacetail.p $e |- ( ph -> P e. ( Prime \ { 2 } ) ) $.
+    qplacetail.cp $e |- ( ph -> ( Q gcd P ) = 1 ) $.
+    qplacetail.f $e |- F = ( z e. ( 1 [,) +oo ) |-> S. ( z [,) +oo ) ( ( ( 1 /
+      ( phi ` Q ) ) - ( sum_ n e. ( A i^i ( 0 (,] t ) ) ( ( Lam ` n ) x. ( 1 -
+      ( n /L P ) ) ) / t ) ) / t ) _d t ) $.
+    qplacetail.g $e |- G = ( z e. ( 1 [,) +oo ) |-> S. ( z [,) +oo ) ( ( ( 1 /
+      ( phi ` 1 ) ) - ( sum_ n e. ( { l e. NN | 1 || ( l - 1 ) } i^i ( 0 (,] t
+      ) ) ( ( Lam ` n ) x. ( 1 - ( n /L P ) ) ) / t ) ) / t ) _d t ) $.
+    qplacetail.t $e |- ( ph -> T e. Fin ) $.
+    qplacetail.c $e |- ( ( ph /\ n e. NN ) -> C C_ T ) $.
+    qplacetail.card $e |- ( ( ph /\ n e. NN ) -> ( # ` C ) = if ( n
+      e. A , N , 0 ) ) $.
+    qplacetail.nn $e |- ( ph -> N e. RR+ ) $.
+    qplacetail.l $e |- ( ph -> L e. RR ) $.
+    qplacetail.tl $e |- ( ph -> ( # ` T ) <_ ( N x. L ) ) $.
+    qplacetail.e $e |- ( ph -> E e. RR ) $.
+    qplacetail.e0 $e |- ( ph -> 0 <_ E ) $.
+    qplacetail.y $e |- ( ph -> Y e. RR+ ) $.
+    qplacetail.x $e |- ( ph -> X e. ( 1 [,) +oo ) ) $.
+    qplacetail.w $e |- ( ph -> W e. ( 1 [,) +oo ) ) $.
+    qplacetail.xy $e |- ( ph -> X <_ Y ) $.
+    qplacetail.wy $e |- ( ph -> W <_ Y ) $.
+    qplacetail.tot $e |- ( ph -> sum_ k e. T sum_ n e. ( NN i^i ( 1 [,] Y ) ) (
+      ( ( Lam ` n ) x. ( 1 - ( n /L P ) ) ) x. if ( k e. C , if ( 0
+      <_ ( ( Y / n ) - ( Y / X ) ) , ( ( Y / n ) - ( Y / X ) ) , 0 ) , if ( 0
+      <_ ( ( Y / n ) - ( Y / W ) ) , ( ( Y / n ) - ( Y / W ) ) , 0 ) ) )
+      <_ ( Y x. ( ( ( # ` T ) x. ( ( ( log ` W ) - ( G ` 1 ) ) + E ) ) + ( N x.
+      ( ( 1 / ( phi ` Q ) ) x. ( ( log ` X ) - ( log ` W ) ) ) ) ) ) ) $.
+    $( Comparison of the signed tails of the normalized counting discrepancy at
+       two cutoffs from a bound on a total over places.  Each place of a finite
+       set ` T ` sees the far cutoff ` W ` , except that every integer
+       congruent to one modulo ` Q ` has ` N ` places seeing the near cutoff
+       ` X ` .  If the total of the weighted positive parts exceeds its
+       logarithmic main term by at most ` E ` per place, and there are at most
+       ` L ` times ` N ` places, then the tail at ` X ` exceeds the tail at
+       ` W ` by at most ` L ` times ` E ` plus the absolute value of the
+       modulus-one tail at ` W ` .  The size ` E ` of the bound and the counts
+       are left general.  (Contributed by Zhi Wang, 6-Dec-2026.) $)
+    qplacetail $p |- ( ph -> ( ( F ` X ) - ( F ` W ) ) <_ ( L x. ( E + ( abs `
+      ( G ` W ) ) ) ) ) $=
+      ( chash cfv cmin co cfn wcel cn0 hashcl nn0red nn0ge0d c1 cpnf cico cr cz
+      syl 1z a1i cgcd wceq nnzd 1gcd qtailf ffvelcdmd resubcld cv cdvds cn crab
+      wbr eqid 1nn ax-mp cprime csn eldifad prmz cmul caddc clog cphi cdiv cicc
+      c2 cle cin cvma clgs cc0 cif csu wss ssrab2 eqsstri rpcnd wa vmacl adantl
+      recnd subcld mulcld rpred wb 1re elicopnf sylib simpld simprd qtailsumval
+      rpgecld relogcld eqtrid oveq1d eqtrd oveq2d adddid remulcld 3eqtrd mpbird
+      oveq12d readdcld 1cnd simpr adantr syl2anc zcnd crp 1rp fsumplacecnt wral
+      lgscl peano2zm 1dvds 3syl rgen rabid2 mpbir ineq1i sumeq1i oveq2i 1div1e1
+      nnz phi1 eqtri oveq1i mullidd 1le1 mpbir2an subsubd phicld nnrecred sub4d
+      subdid eqtr4d nnncan1d subsub2d addcomd 3brtr3d lemul2d leadd2d lecombdiv
+      add4d add32d ) AHUTVAZOQLVAZPLVAZVBVCZPMVAZKNUIAUWCAHVDVEUWCVFVEUFHVGVOZV
+      HZAUWCUWHVIUJUKAUWDUWEAVJVKVLVCZVMQLABCFGDJLVJSTUAVJVNVEZAVPVQZAGVNVEVJGV
+      RVCVJVSAGUAVTGWAVOZUBUCUDWBZUOWCZAUWJVMPLUWNUPWCZWDZAUWJVMPMABCFVJVJSWEZV
+      JVBVCZWFWIZSWGWHZJMVJSUXAWJZVJWGVEAWKVQZUWLVJVJVRVCVJVSZAUWKUXDVPVJWAWLVQ
+      ZUBAFVNVEZVJFVRVCVJVSAFWMVEUXFAFWMXCWNUBWOFWPVOZFWAVOZUEWBZUPWCZULUMAOUWF
+      WQVCZUWCUWGWQVCZWRVCZUWCKWQVCZXDWIUWCPWSVAZVJMVAZVBVCZWQVCZOVJGWTVAZXAVCZ
+      QWSVAZUXOVBVCZWQVCZWQVCZWRVCZUXMWRVCZUYEUXNWRVCZXDWIZAUYHRUYFWQVCZRUYGWQV
+      CZXDWIAHWGVJRXBVCXEJWEZXFVAZVJUYKFXGVCZVBVCZWQVCZIWEEVEXHRUYKXAVCZRQXAVCV
+      BVCZXDWIUYQXHXIXHUYPRPXAVCVBVCZXDWIUYRXHXIXIWQVCJXJIXJZRUWCUXQKWRVCWQVCZU
+      YDWRVCZWQVCUYIUYJXDUSAUYSRUWCWGVJPXBVCZXEZUYOVJUYKXAVCZVJPXAVCVBVCWQVCZJX
+      JZWQVCZODVJQXBVCXEUYOVUDVJQXAVCVBVCWQVCJXJZDVUBXEVUEJXJZVBVCZWQVCZWRVCZWQ
+      VCUYIAEDHIJUYOOPQRDWGXKADGUWSWFWIZSWGWHWGTVUMSWGXLXMVQUFUGUHAOUIXNZAUYKWG
+      VEZXOZUYLUYNVUPUYLVUOUYLVMVEAUYKXPXQXRVUPVJUYMVUPUUAVUPUYMVUPUYKVNVEUXFUY
+      MVNVEVUPUYKAVUOUUBVTAUXFVUOUXGUUCUYKFUUJUUDUUEXSXTARUNYAAQVJAQVMVEZVJQXDW
+      IZAQUWJVEZVUQVURXOZUOVJVMVEZVUSVUTYBYCVJQYDWLYEZYFVJUUFVEAUUGVQZAVUQVURVV
+      BYGYIZAPVJAPVMVEZVJPXDWIZAPUWJVEZVVEVVFXOZUPVVAVVGVVHYBYCVJPYDWLYEZYFVVCA
+      VVEVVFVVIYGYIZUQURUUHAVULUYFRWQAVULUXRUXLWRVCZUYDUXKWRVCZWRVCUYEUXLUXKWRV
+      CZWRVCUYFAVUGVVKVUKVVLWRAVUGUWCUXQUWGWRVCZWQVCVVKAVUFVVNUWCWQAVUFUXOUXPUW
+      GVBVCZVBVCZVVNAVUFUXAVUBXEZVUEJXJZVVPVUCVVQVUEJWGUXAVUBWGUXAVSUWTSWGUUIUW
+      TSWGUWRWGVEUWRVNVEUWSVNVEUWTUWRUVAUWRUUKUWSUULUUMUUNUWTSWGUUOUUPUUQUURAVV
+      RVJVJWTVAZXAVCZUXOWQVCZVVOVBVCVVPABCFVJUXAJMVJPSUXBUXCUWLUXEUBUXHUEUPYHAV
+      WAUXOVVOVBAVWAVJUXOWQVCUXOVVTVJUXOWQVVTVJVJXAVCVJVVSVJVJXAUVBUUSUUTUVCUVD
+      AUXOAUXOAPVVJYJZXRZUVEYKYLYMYKAUXOUXPUWGVWCAUXPAUWJVMVJMUXIVJUWJVEZAVWDVV
+      AVJVJXDWIZYCUVFVVAVWDVVAVWEXOYBYCVJVJYDWLUVGVQZWCZXRAUWGUXJXRZUVHYMYNAUWC
+      UXQUWGAUWCUWIXRZAUXQAUXOUXPVWBVWGWDZXRZVWHYOYMAVUKOUYCUWFWRVCZWQVCVVLAVUJ
+      VWLOWQAVUJUXTUYAWQVCZVJLVAZUWDVBVCZVBVCZUXTUXOWQVCZVWNUWEVBVCZVBVCZVBVCZU
+      YCVWOVWRVBVCZVBVCZVWLAVUHVWPVUIVWSVBABCFGDJLVJQSTUAUWLUWMUBUCUDUOYHABCFGD
+      JLVJPSTUAUWLUWMUBUCUDUPYHYSAVWTVWMVWQVBVCZVXAVBVCVXBAVWMVWOVWQVWRAUXTUYAA
+      UXTAUXSAGUAUVIUVJZXRZAUYAAQVVDYJZXRZXTAVWNUWDAVWNAUWJVMVJLUWNVWFWCXRZAUWD
+      UWOXRZXSAUXTUXOVXEVWCXTAVWNUWEVXHAUWEUWPXRZXSUVKAUYCVXCVXAVBAUXTUYAUXOVXE
+      VXGVWCUVLYLUVMAVXBUYCUWEUWDVBVCZVBVCVWLAVXAVXKUYCVBAVWNUWDUWEVXHVXIVXJUVN
+      YNAUYCUWEUWDAUYCAUXTUYBVXDAUYAUXOVXFVWBWDYPZXRZVXJVXIUVOYMYQYNAOUYCUWFVUN
+      VXMAUWFUWQXRYOYMYSAUXRUXLUYDUXKAUXRAUWCUXQUWIVWJYPZXRZAUXLAUWCUWGUWIUXJYP
+      ZXRZAUYDAOUYCAOUIYAZVXLYPZXRZAUXKAOUWFVXRUWQYPZXRZUWAAVVMUXMUYEWRAUXLUXKV
+      XQVYBUVPYNYQYNYMAVUAUYGRWQAVUAUXRUXNWRVCZUYDWRVCUYGAUYTVYCUYDWRAUWCUXQKVW
+      IVWKAKULXRYOYLAUXRUXNUYDVXOAUXNAUWCKUWIULYPZXRVXTUWBYMYNUVQAUYFUYGRAUYEUX
+      MAUXRUYDVXNVXSYTZAUXKUXLVYAVXPYTZYTAUYEUXNVYEVYDYTUNUVRYRAUXMUXNUYEVYFVYD
+      VYEUVSYRUVT $.
+  $}
+
+  ${
+    $d F e i m n o $.  $d F f i m n o $.  $d F e j n t u x y $.
+    $d F e j n t x y z $.  $d G e i m n o $.  $d G f i m n o $.
+    $d G e j n t u x y $.  $d G e j n t x y z $.
+    $d b c g h j k p q r t u x y $.  $d b c g i k m o p q r s $.
+    $d b c g j k p q r s t x y z $.  $d c e g i k m n o r $.
+    $d c f g i k m n o r $.  $d c g h j k l q r t $.  $d f g j k n r t u x y $.
+    $d f g j k n r t x y z $.  $d l q r t z $.  $d s t u x y $.
+    qtwbandint.f $e |- F = ( z e. ( 1 [,) +oo ) |-> S. ( z [,) +oo ) ( ( ( 1 /
+      ( phi ` q ) ) - ( sum_ j e. ( { l e. NN | q || ( l - 1 ) } i^i ( 0 (,] t
+      ) ) ( ( Lam ` j ) x. ( 1 - ( j /L p ) ) ) / t ) ) / t ) _d t ) $.
+    qtwbandint.g $e |- G = ( z e. ( 1 [,) +oo ) |-> S. ( z [,) +oo ) ( ( ( 1 /
+      ( phi ` 1 ) ) - ( sum_ j e. ( { l e. NN | 1 || ( l - 1 ) } i^i ( 0 (,] t
+      ) ) ( ( Lam ` j ) x. ( 1 - ( j /L p ) ) ) / t ) ) / t ) _d t ) $.
+    qtwbandint.int $e |- ( ph -> E. q e. NN ( ps /\ E. s e. ~P ( Prime \ { 2 }
+      ) ( -. seq 1 ( + , ( d e. NN |-> if ( d e. s , ( ( log ` d ) / d ) , 0 )
+      ) ) e. dom ~~> /\ A. p e. s ( ( q gcd p ) = 1 /\ A. b e. ( ( 1 / 2 ) (,)
+      +oo ) E. c e. ( -u 1 [,) ( b - 1 ) ) E. g e. RR+ E. r e. RR E. k
+      e. RR+ E. e e. NN A. n e. ( ZZ>= ` e ) E. f e. ( n [,) +oo ) ( ( n ^c g )
+      <_ ( log ` f ) /\ ( ( F ` n ) - ( F ` f ) ) <_ ( ( k x. ( n ^c c ) ) + (
+      ( n ^c r ) x. ( abs ` ( G ` f ) ) ) ) ) ) ) ) ) $.
+    $( The finite band estimates for a supply of odd primes from their integer
+       form.  Here ` F ` is the signed tail of the normalized counting
+       discrepancy of the quadratic twist at the modulus ` q ` and ` G ` is the
+       tail at modulus one.  Suppose that for each prime of the supply and each
+       ` b ` above one half there are an exponent ` c ` at least minus one and
+       below ` b - 1 ` , a positive separation exponent ` g ` , an exponent
+       ` r ` and a constant ` k ` such that every large integer ` n ` has a far
+       point ` f ` with ` n ^c g ` at most ` log f ` and ` F ( n ) - F ( f ) `
+       at most ` k n ^c c ` plus ` n ^c r ` times the absolute value of
+       ` G ( f ) ` .  Then the band estimate at real cutoffs holds for the same
+       modulus and the same supply.  The side condition ` ps ` on the modulus
+       and the supply of primes are arbitrary.  (Contributed by Zhi Wang,
+       6-Dec-2026.) $)
+    qtwbandint $p |- ( ph -> E. q e. NN ( ps /\ E. s e. ~P ( Prime \ { 2 } ) (
+      -. seq 1 ( + , ( d e. NN |-> if ( d e. s , ( ( log ` d ) / d ) , 0 ) ) )
+      e. dom ~~> /\ A. p e. s ( ( q gcd p ) = 1 /\ A. b e. ( ( 1 / 2 ) (,) +oo
+      ) E. h e. RR+ E. u e. ( 1 [,) +oo ) A. x e. ( u [,) +oo ) E. y
+      e. ( x [,) +oo ) ( ( x ^c h ) <_ ( log ` y ) /\ S. ( x [,] y ) ( ( ( 1 /
+      ( phi ` q ) ) - ( sum_ j e. ( { l e. NN | q || ( l - 1 ) } i^i ( 0 (,] t
+      ) ) ( ( Lam ` j ) x. ( 1 - ( j /L p ) ) ) / t ) ) / t ) _d t
+      <_ ( x ^c ( b - 1 ) ) ) ) ) ) ) $=
+      ( vi vo vm caddc cn cv wcel clog cfv cdiv co cc0 cif cmpt c1 cseq cli cdm
+      wn cgcd wceq ccxp cle wbr cmin cmul cabs cpnf cico wrex cuz wral crp cneg
+      wa cr c2 cioo cprime csn cdif cpw cicc cphi cdvds crab cioc cin cvma clgs
+      csu citg wi simpl simprr syl rphalfcld simpll simplr elpwid simprl sseldd
+      eqid simpr elioore 1red resubcld clt w3a cxr wb neg1rr rexrd elico2 mpbid
+      sylancr simp1d rpred rpcnd oveq2d id fveq2d breq12d anbi12d oveq1d breq1d
+      cbvrexvw bitrid rexbidv ex rexlimdvva ralimdva anim2d simp3d rphalflt 0xr
+      simp2d rpgt0d rpxrd elioo2 mpbir3and recnd abscld absge0d ge0p1rpd rpne0d
+      rpdivcld divcan2d leabsd ltp1d lelttrd ltsub23d eqbrtrd oveq12d rexeqbidv
+      breq2d cbvralvw raleqdv qbandint anbi1d ralbidv syl2anc anassrs imdistand
+      sylib rspcev reximdva reximia ) ABUKUCULUCUMZQUMZUNUVPUOUPUVPUQURUSUTVAVB
+      VCVDVEUNVFZSUMZTUMZVGURVBVHZNUMZJUMZVIURZIUMZUOUPZVJVKZUWBOUPZUWEOUPZVLUR
+      ZMUMZUWBUBUMZVIURZVMURZUWBRUMZVIURZUWEPUPZVNUPZVMURZUKURZVJVKZWBZIUWBVOVP
+      URZVQZNHUMZVRUPZVSZHULVQZMVTVQRWCVQZJVTVQUBVBWAZUAUMZVBVLURZVPURZVQZUAVBW
+      DUQURZVOWEURZVSZWBZTUVQVSZWBZQWFWDWGWHZWIZVQZWBZSULVQBUVRUWACUMZKUMZVIURZ
+      DUMZUOUPZVJVKZGUYEUYHWJURVBUVSWKUPUQURUVSUDUMVBVLURWLVKUDULWMZUSGUMZWNURW
+      OLUMZWPUPVBUYMUVTWQURVLURVMURLWRUYLUQURVLURUYLUQURWSUYEUXLVIURVJVKZWBZDUY
+      EVOVPURZVQZCFUMVOVPURZVSZFVBVOVPURZVQZKVTVQZUAUXPVSZWBZTUVQVSZWBZQUYBVQZW
+      BZSULVQUGUYDVUHSULUVSULUNZUYCVUGBVUIUXTVUFQUYBVUIUVQUYBUNZWBZUXSVUEUVRVUK
+      UXRVUDTUVQVUKUVTUVQUNZWBZUWAUXQVUCVUMUWAUXQVUCWTZVUKVULUWAVUNVUKVULUWAWBZ
+      WBZUXNVUBUAUXPVUPUXKUXPUNZWBZUXIVUBUBJUXMVTVURUWLUXMUNZUWCVTUNZWBZWBZUXHV
+      UBRMWCVTVVBUWOWCUNZUWKVTUNZWBZWBZUXHVUBVVFUXHWBZUWCWDUQURZVTUNUYEVVHVIURZ
+      UYIVJVKZUYNWBZDUYPVQZCUYRVSZFUYTVQZVUBVVGUWCVVGVVFVUTVVFUXHXAZVVFVVBVUTVV
+      BVVEXAZVURVUSVUTXBXCXCZXDZVVGCDEFGUYKUWLUVTUVSUWOUHUILUJUXLOPUWCVVHUWKUWO
+      UXLVLURZVNUPZVBUKURZUWCUQURZUDUYKXJVVGVVFVUIVVOVVFVVBVUIVVPVVBVURVUIVURVV
+      AXAZVURVUPVUIVUPVUQXAZVUIVUJVUOXEXCXCXCXCVVGVVFUVTUYAUNZVVOVVFVVBVWEVVPVV
+      BVURVWEVWCVURVUPVWEVWDVUPUVQUYAUVTVUPUVQUYAVUIVUJVUOXFXGVUKVULUWAXHXIXCXC
+      XCXCVVGVVFUWAVVOVVFVVBUWAVVPVVBVURUWAVWCVURVUPUWAVWDVUKVULUWAXBXCXCXCXCUE
+      UFVVGVVFUXLWCUNZVVOVVFVVBVWFVVPVVBVURVWFVWCVURUXKVBVURVUQUXKWCUNVUPVUQXKU
+      XKUXOVOXLXCVURXMXNXCZXCXCZVVGVVFUWLWCUNZVVOVVFVVBVWIVVPVVBVWIUXJUWLVJVKZU
+      WLUXLXOVKZVVBVUSVWIVWJVWKXPZVURVUSVUTXHVVBUXJWCUNUXLXQUNVUSVWLXRXSVVBUXLV
+      WGXTUXJUXLUWLYAYCYBZYDXCXCVVGVVFVWKVVOVVFVVBVWKVVPVVBVWIVWJVWKVWMUUAXCXCV
+      VGVVFVWJVVOVVFVVBVWJVVPVVBVWIVWJVWKVWMUUDXCXCVVQVVGVVHUSUWCWEURUNZVVHWCUN
+      ZUSVVHXOVKZVVHUWCXOVKZVVGVVHVVRYEVVGVVHVVRUUEVVGVUTVWQVVQUWCUUBXCVVGUSXQU
+      NUWCXQUNVWNVWOVWPVWQXPXRUUCVVGUWCVVQUUFUSUWCVVHUUGYCUUHVVGVVFVVCVVOVVBVVC
+      VVDXHXCZVVGVWAUWCVVGVVTVVGVVSVVGVVSVVGUWOUXLVWRVWHXNZUUIZUUJZVVGVVSVWTUUK
+      UULZVVQUUNVVGUWOUWCVWBVMURZVLURUWOVWAVLURUXLXOVVGVXCVWAUWOVLVVGVWAUWCVVGV
+      WAVXBYFVVGUWCVVQYFVVGUWCVVQUUMUUOYGVVGUWOUXLVWAVWRVWHVVGVWAVXBYEZVVGVVSVV
+      TVWAVWSVXAVXDVVGVVSVWSUUPVVGVVTVXAUUQUURUUSUUTVVGVVFVVDVVOVVBVVCVVDXBXCVV
+      GUXHUJUMZUWCVIURZUIUMZUOUPZVJVKZVXEOUPZVXGOUPZVLURZUWKVXEUWLVIURZVMURZVXE
+      UWOVIURZVXGPUPZVNUPZVMURZUKURZVJVKZWBZUIVXEVOVPURZVQZUJUHUMZVRUPZVSZUHULV
+      QVVFUXHXKUXGVYFHUHULUXGVYCUJUXFVSUXEVYDVHZVYFUXDVYCNUJUXFUXDUWDVXHVJVKZUW
+      HVXKVLURZUWNUWPVXQVMURZUKURZVJVKZWBZUIUXCVQUWBVXEVHZVYCUXBVYMIUIUXCUWEVXG
+      VHZUWGVYHUXAVYLVYOUWFVXHUWDVJVYOUWEVXGUOVYOYHZYIUVCVYOUWJVYIUWTVYKVJVYOUW
+      IVXKUWHVLVYOUWEVXGOVYPYIYGVYOUWSVYJUWNUKVYOUWRVXQUWPVMVYOUWQVXPVNVYOUWEVX
+      GPVYPYIYIYGYGYJYKYNVYNVYMVYAUIUXCVYBVYNUWBVXEVOVPVYNYHZYLVYNVYHVXIVYLVXTV
+      YNUWDVXFVXHVJVYNUWBVXEUWCVIVYQYLYMVYNVYIVXLVYKVXSVJVYNUWHVXJVXKVLVYNUWBVX
+      EOVYQYIYLVYNUWNVXNVYJVXRUKVYNUWMVXMUWKVMVYNUWBVXEUWLVIVYQYLYGVYNUWPVXOVXQ
+      VMVYNUWBVXEUWOVIVYQYLYLUVAYJYKUVBYOUVDVYGVYCUJUXFVYEVYGUXEVYDVRVYGYHYIUVE
+      YOYNUVLUVFVUAVVNKVVHVTUYFVVHVHZUYSVVMFUYTVYRUYQVVLCUYRVYRUYOVVKDUYPVYRUYJ
+      VVJUYNVYRUYGVVIUYIVJVYRUYFVVHUYEVIVYRYHYGYMUVGYPUVHYPUVMUVIYQYRYRYSUVJYQU
+      VKYSYTUVNYTUVOXC $.
+  $}
+
+  ${
+    $d F a e n s $.  $d F a f n s $.  $d F e j n s t u x y $.
+    $d F e j n s t x y z $.  $d G a e n s $.  $d G a f n s $.
+    $d G e j n s t u x y $.  $d G e j n s t x y z $.  $d a b c g k p q r s $.
+    $d a d i q v $.  $d b c g h j k p q r t u x y $.
+    $d b c g j k p q r s t x y z $.  $d c e g j k n r s t u x y $.
+    $d c f g j k n r s t u x y $.  $d c g h j k l q r t $.  $d d q s v $.
+    $d f g j k n r s t x y z $.  $d l q r t z $.  $d p q s v $.
+    qtwbandap.f $e |- F = ( z e. ( 1 [,) +oo ) |-> S. ( z [,) +oo ) ( ( ( 1 / (
+      phi ` q ) ) - ( sum_ j e. ( { l e. NN | q || ( l - 1 ) } i^i ( 0 (,] t )
+      ) ( ( Lam ` j ) x. ( 1 - ( j /L p ) ) ) / t ) ) / t ) _d t ) $.
+    qtwbandap.g $e |- G = ( z e. ( 1 [,) +oo ) |-> S. ( z [,) +oo ) ( ( ( 1 / (
+      phi ` 1 ) ) - ( sum_ j e. ( { l e. NN | 1 || ( l - 1 ) } i^i ( 0 (,] t )
+      ) ( ( Lam ` j ) x. ( 1 - ( j /L p ) ) ) / t ) ) / t ) _d t ) $.
+    qtwbandap.int $e |- ( ph -> E. q e. NN ( ps /\ E. a e. ( Unit ` ( Z/nZ ` q
+      ) ) A. p e. ( Prime \ { 2 } ) ( ( ( ZRHom ` ( Z/nZ ` q ) ) ` p ) = a
+      -> A. b e. ( ( 1 / 2 ) (,) +oo ) E. c e. ( -u 1 [,) ( b - 1 ) ) E. g
+      e. RR+ E. r e. RR E. k e. RR+ E. e e. NN A. n e. ( ZZ>= ` e ) E. f
+      e. ( n [,) +oo ) ( ( n ^c g ) <_ ( log ` f ) /\ ( ( F ` n ) - ( F ` f ) )
+      <_ ( ( k x. ( n ^c c ) ) + ( ( n ^c r ) x. ( abs ` ( G ` f ) ) ) ) ) ) )
+      ) $.
+    $( The finite band estimates for the odd primes of an invertible residue
+       class from their integer form.  The supply of primes is the set of odd
+       primes in a residue class ` a ` invertible modulo ` q ` : its
+       logarithmic weight diverges by ~ praplogdiv , and each of its primes is
+       coprime to ` q ` .  The integer inequality of ~ qtwbandint is assumed at
+       each such prime only.  The modulus, its side condition ` ps ` and the
+       residue class are arbitrary; in particular the modulus need not be even,
+       since the prime two changes one term of the series.  (Contributed by Zhi
+       Wang, 6-Dec-2026.) $)
+    qtwbandap $p |- ( ph -> E. q e. NN ( ps /\ E. s e. ~P ( Prime \ { 2 } ) (
+      -. seq 1 ( + , ( d e. NN |-> if ( d e. s , ( ( log ` d ) / d ) , 0 ) ) )
+      e. dom ~~> /\ A. p e. s ( ( q gcd p ) = 1 /\ A. b e. ( ( 1 / 2 ) (,) +oo
+      ) E. h e. RR+ E. u e. ( 1 [,) +oo ) A. x e. ( u [,) +oo ) E. y
+      e. ( x [,) +oo ) ( ( x ^c h ) <_ ( log ` y ) /\ S. ( x [,] y ) ( ( ( 1 /
+      ( phi ` q ) ) - ( sum_ j e. ( { l e. NN | q || ( l - 1 ) } i^i ( 0 (,] t
+      ) ) ( ( Lam ` j ) x. ( 1 - ( j /L p ) ) ) / t ) ) / t ) _d t
+      <_ ( x ^c ( b - 1 ) ) ) ) ) ) ) $=
+      ( vv vi cv czn cfv czrh wceq ccxp co clog cle wbr cmin cmul cabs caddc wa
+      cpnf cico wrex cuz wral cn crp cr c1 cneg c2 cdiv cioo wi cprime csn cdif
+      cui wcel cc0 cif cmpt cseq cli cdm wn cgcd crab simpr fveqeq2 elrab sylib
+      cpw simprd simpld pm2.27 syl mpid simpll nnzd eldifad prmz gcdcom syl2anc
+      cz simplr eqeltrd cn0 wb eqid eqtrd jctild c3 a1i clt 2re 3nn mpan eleq1d
+      ifbid id fveq2d ifeq1d c0ex ifex fvmpt anbi12d adantl nnuz cc ifcld fmpti
+      wf ffvelcdm iserex nnnn0d znunit mpbid ex com23 ralimdv2 simpl praplogdiv
+      3z wne eldifsn eluzelre 2lt3 eluzle ltletrd ltne sylancr biantrud bitr4id
+      3re anbi1d bitrid eluznn oveq12d ovex eqeq1d 3eqtr4rd seqfeq nnrp nndivre
+      relogcld mpancom recnd 0cnd 3bitr4d mtbid wss ssrab2 prmssnn ssexi difexi
+      nnex elpw2 eleq2d mpteq2dv seqeq3d notbid raleqdv rspcev rexlimdva anim2d
+      mpbir syl6 reximia qtwbandint ) ABCDEFGHIJKLMNOPQRSTUBUCUDUEUFUGABTUKZSUK
+      ZULUMZUNUMZUMZUAUKZUOZNUKZJUKUPUQIUKZURUMUSUTUXCOUMUXDOUMVAUQMUKUXCUCUKUP
+      UQVBUQUXCRUKUPUQUXDPUMVCUMVBUQVDUQUSUTVEIUXCVFVGUQVHNHUKVIUMVJHVKVHMVLVHR
+      VMVHJVLVHUCVNVOUBUKVNVAUQVGUQVHUBVNVPVQUQVFVRUQVJZVSZTVTVPWAZWBZVJZUAUWRW
+      CUMZVHZVEZSVKVHBVDUDVKUDUKZQUKZWDZUXMURUMZUXMVQUQZWEWFZWGZVNWHZWIWJZWDZWK
+      ZUWQUWPWLUQZVNUOZUXEVEZTUXNVJZVEZQUXHWRZVHZVEZSVKVHUHUXLUYKSVKUWQVKWDZUXK
+      UYJBUYLUXIUYJUAUXJUYLUXAUXJWDZVEZUXIVDUDVKUXMUIUKZUWSUMUXAUOZUIUXHWMZWDZU
+      XQWEWFZWGZVNWHZUYAWDZWKZUYFTUYQVJZVEZUYJUYNUXIVUDVUCUYNUXFUYFTUXHUYQUYNUW
+      PUYQWDZUWPUXHWDZUXFVSZUYFUYNVUFVUHUYFVSUYNVUFVEZVUHUXEUYEVUIVUHUXBUXEVUIV
+      UGUXBVUIVUFVUGUXBVEUYNVUFWNUYPUXBUIUWPUXHUYOUWPUXAUWSWOWPWQZWSZVUIVUGVUHU
+      XFVSVUIVUGUXBVUJWTZVUGUXFXAXBXCVUIUYDUWPUWQWLUQZVNVUIUWQXJWDUWPXJWDZUYDVU
+      MUOVUIUWQUYLUYMVUFXDZXEVUIUWPVTWDVUNVUIUWPVTUXGVULXFUWPXGXBZUWQUWPXHXIVUI
+      UWTUXJWDZVUMVNUOZVUIUWTUXAUXJVUKUYLUYMVUFXKXLVUIUWQXMWDVUNVUQVURXNVUIUWQV
+      UOUUAVUPUWPUXJUWSUWQUWRUWRXOUXJXOUWSXOUUBXIUUCXPXQUUDUUEUUFUYNVDUDVKUXMVT
+      WDZUXMUWSUMZUXAUOZVEZUXQWEWFZWGZVNWHUYAWDZVUBUYNUXAUWQUDUYLUYMUUGUYLUYMWN
+      UUHUYNVDVVDXRWHZUYAWDVDUYTXRWHZUYAWDVVEVUBUYNVVFVVGUYAUYNVDUJVVDUYTXRXRXJ
+      WDUYNUUIXSUJUKZXRVIUMWDZVVHVVDUMZVVHUYTUMZUOUYNVVIVVHUYQWDZVVHURUMZVVHVQU
+      QZWEWFZVVHVTWDZVVHUWSUMZUXAUOZVEZVVNWEWFZVVKVVJVVIVVLVVSVVNWEVVLVVHUXHWDZ
+      VVRVEVVIVVSUYPVVRUIVVHUXHUYOVVHUXAUWSWOWPVVIVWAVVPVVRVVIVWAVVPVVHVPUUJZVE
+      VVPVVHVTVPUUKVVIVWBVVPVVIVPVMWDZVPVVHXTUTVWBYAVVIVPXRVVHVWCVVIYAXSXRVMWDV
+      VIUUTXSXRVVHUULVPXRXTUTVVIUUMXSXRVVHUUNUUOVPVVHUUPUUQUURUUSUVAUVBYEVVIVVH
+      VKWDZVVKVVOUOXRVKWDZVVIVWDYBVVHXRUVCYCZUDVVHUYSVVOVKUYTUXMVVHUOZUYSVVLUXQ
+      WEWFVVOVWGUYRVVLUXQWEVWGUXMVVHUYQVWGYFZYDYEVWGVVLUXQVVNWEVWGUXPVVMUXMVVHV
+      QVWGUXMVVHURVWHYGVWHUVDZYHXPUYTXOZVVLVVNWEVVMVVHVQUVEZYIYJYKXBVVIVWDVVJVV
+      TUOVWFUDVVHVVCVVTVKVVDVWGVVCVVSUXQWEWFVVTVWGVVBVVSUXQWEVWGVUSVVPVVAVVRVWG
+      UXMVVHVTVWHYDVWGVUTVVQUXAVWGUXMVVHUWSVWHYGUVFYLYEVWGVVSUXQVVNWEVWIYHXPVVD
+      XOZVVSVVNWEVWKYIYJYKXBUVGYMUVHYDUYNUJVVDVNXRVKYNVWEUYNYBXSZVWDVVJYOWDZUYN
+      VKYOVVDYRVWDVWNUDVKYOVVCVVDVWLUXMVKWDZVVBUXQWEYOVWOUXQUXPVMWDVWOUXQVMWDVW
+      OUXMUXMUVIUVKUXPUXMUVJUVLUVMZVWOUVNZYPYQVKYOVVHVVDYSYCYMYTUYNUJUYTVNXRVKY
+      NVWMVWDVVKYOWDZUYNVKYOUYTYRVWDVWRUDVKYOUYSUYTVWJVWOUYRUXQWEYOVWPVWQYPYQVK
+      YOVVHUYTYSYCYMYTUVOUVPXQUYQUYIWDZVUEUYJVWSUYQUXHUVQUYPUIUXHUVRUYQUXHVTUXG
+      VTVKUWBUVSUVTUWAUWCUWLUYHVUEQUYQUYIUXNUYQUOZUYCVUCUYGVUDVWTUYBVUBVWTUXTVU
+      AUYAVWTUXSUYTVDVNVWTUDVKUXRUYSVWTUXOUYRUXQWEVWTUXNUYQUXMVWTYFZUWDYEUWEUWF
+      YDUWGVWTUYFTUXNUYQVXAUWHYLUWIYCUWMUWJUWKUWNXBUWO $.
+  $}
+
+  ${
+    $d F a e n s $.  $d F a f n s $.  $d F e j n s t u x y $.
+    $d F e j n s t x y z $.  $d G a e n s $.  $d G a f n s $.
+    $d G e j n s t u x y $.  $d G e j n s t x y z $.  $d Q m w $.
+    $d S m q s w $.  $d S q s x $.  $d X m w $.  $d a b c g k p q r s $.
+    $d a d q s $.  $d b c g h j k l p q r t u x y $.
+    $d b c g j k l p q r t x y z $.  $d c e g j k n r s t u x y $.
+    $d c f g j k n r s t u x y $.  $d f g j k n r s t x y z $.
+    $d m ph q s w $.
+    grhdint.f $e |- F = ( z e. ( 1 [,) +oo ) |-> S. ( z [,) +oo ) ( ( ( 1 / (
+      phi ` q ) ) - ( sum_ j e. ( { l e. NN | q || ( l - 1 ) } i^i ( 0 (,] t )
+      ) ( ( Lam ` j ) x. ( 1 - ( j /L p ) ) ) / t ) ) / t ) _d t ) $.
+    grhdint.g $e |- G = ( z e. ( 1 [,) +oo ) |-> S. ( z [,) +oo ) ( ( ( 1 / (
+      phi ` 1 ) ) - ( sum_ j e. ( { l e. NN | 1 || ( l - 1 ) } i^i ( 0 (,] t )
+      ) ( ( Lam ` j ) x. ( 1 - ( j /L p ) ) ) / t ) ) / t ) _d t ) $.
+    grhdint.int $e |- ( ( ph /\ m e. NN ) -> E. q e. NN ( m || q /\ E. a
+      e. ( Unit ` ( Z/nZ ` q ) ) A. p e. ( Prime \ { 2 } ) ( ( ( ZRHom ` ( Z/nZ
+      ` q ) ) ` p ) = a -> A. b e. ( ( 1 / 2 ) (,) +oo ) E. c e. ( -u 1 [,) ( b
+      - 1 ) ) E. g e. RR+ E. r e. RR E. k e. RR+ E. e e. NN A. n
+      e. ( ZZ>= ` e ) E. f e. ( n [,) +oo ) ( ( n ^c g ) <_ ( log ` f )
+      /\ ( ( F ` n ) - ( F ` f ) ) <_ ( ( k x. ( n ^c c ) ) + ( ( n ^c r ) x. (
+      abs ` ( G ` f ) ) ) ) ) ) ) ) $.
+    grhdint.s $e |- ( ph -> S e. dom ( Q DirL X ) ) $.
+    grhdint.r $e |- ( ph -> ( Re ` S ) e. ( 0 (,) 1 ) ) $.
+    grhdint.z $e |- ( ph -> ( ( Q DirL X ) ` S ) = 0 ) $.
+    $( The generalized Riemann hypothesis for Dirichlet L-functions,
+       conditional on the integer inequality for quadratic twists.  Here ` F `
+       is the signed tail of the normalized counting discrepancy of the
+       quadratic twist by the prime ` p ` at the modulus ` q ` and ` G ` is the
+       tail at modulus one.  The third hypothesis is the only arithmetic input
+       and it is not proved here: every modulus ` m ` has a multiple ` q ` and
+       an invertible residue class ` a ` modulo ` q ` such that at every odd
+       prime of the class and every ` b ` above one half the integer inequality
+       of ~ qtwbandint holds.  From it ~ qtwbandap and ~ dirlqbandn0 give
+       nonvanishing in the right half of the critical strip for every primitive
+       character and its conjugate, and ~ dchrhalfd places every zero in the
+       open strip on the critical line.  (Contributed by Zhi Wang,
+       6-Dec-2026.) $)
+    grhdint $p |- ( ph -> ( Re ` S ) = ( 1 / 2 ) ) $=
+      ( vw vx vy vu vh vs vd cdchr cfv cbs wcel c0g wceq cc c1 csn cif cdirl co
+      cdif cdm wa eldmdirl sylib simpld wn wi simprd elifdif cv cpdchr cdiv cre
+      cn c2 clt wbr simprl simprr cdvds czn czrh ccxp clog cmin cmul cabs caddc
+      cle cpnf cico wrex cuz wral crp cr cneg cprime cui simpll simplrl syl2anc
+      cioo qtwbandap dirlqbandn0 ccj ccom dchrhalfd ) AUIEKDOAODUPUQZURUQUSZEOX
+      QUTUQVAZVBVCVDZVHVBVEUSZAEDOVFVGVIUSXRYAVJUFEDOVKVLZVMAEVBUSZXSEXTUSVNVOZ
+      AYAYCYDVJAXRYAYBVPXSEVBXTVQVLVMUGUHAKVRZWBUSZUIVRZYEVSUQUSZVJZVJZEYEYGVFV
+      GVIUSZVCWCVTVGZEWAUQWDWEZVJZVJZUJUKULCEUMIYEYGUNQRTUOUBYJYKYMWFYJYKYMWGYO
+      YEQVRZWHWEZUJUKBULCFGHUMIJLMNUNPQRSTUAUOUBUCUDYOAYFYQRVRYPWIUQZWJUQUQSVRV
+      ALVRZHVRWKVGGVRZWLUQWQWEYSMUQYTMUQWMVGJVRYSUAVRWKVGWNVGYSPVRWKVGYTNUQWOUQ
+      WNVGWPVGWQWEVJGYSWRWSVGWTLFVRXAUQXBFWBWTJXCWTPXDWTHXCWTUAVCXETVRVCWMVGWSV
+      GWTTYLWRXKVGXBVORXFWCVDVHXBSYRXGUQWTVJQWBWTZAYIYNXHAYFYHYNXIUEXJXLXMYJVCE
+      WMVGZYEXNYGXOZVFVGVIUSZYLUUBWAUQWDWEZVJZVJZUJUKULCUUBUMIYEUUCUNQRTUOUBYJU
+      UDUUEWFYJUUDUUEWGUUGYQUJUKBULCFGHUMIJLMNUNPQRSTUAUOUBUCUDUUGAYFUUAAYIUUFX
+      HAYFYHUUFXIUEXJXLXMXP $.
+  $}
+
 $( (End of Zhi Wang's mathbox.) $)
 $( End $[ set-mbox-zw.mm $] $)
 
