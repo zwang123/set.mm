@@ -920324,6 +920324,32 @@ $)
   $}
 
   ${
+    $d M b h j s t v y $.  $d M h j s t u v $.  $d N b h j s t v y $.
+    $d N h j s t u v $.  $d X b h j s t v y $.  $d X h j s t u v $.
+    $d Y b h j s t v y $.  $d Y h j s t u v $.  $d b h j ph t y $.
+    dchrprodex.x $e |- ( ph -> X e. ( Base ` ( DChr ` M ) ) ) $.
+    dchrprodex.y $e |- ( ph -> Y e. ( Base ` ( DChr ` N ) ) ) $.
+    $( Two Dirichlet characters have a character at the product modulus whose
+       integer values are the products of their values.  Obtain the witness
+       from ~ dchrprodmod .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    dchrprodex $p |- ( ph -> E. u e. ( Base ` ( DChr ` ( M x. N ) ) ) A. t e.
+      ZZ ( u ` ( ( ZRHom ` ( Z/nZ ` ( M x. N ) ) ) ` t ) ) = ( ( X ` ( ( ZRHom
+      ` ( Z/nZ ` M ) ) ` t ) ) x. ( Y ` ( ( ZRHom ` ( Z/nZ ` N ) ) ` t ) ) ) )
+      $=
+      ( vs vh vy vb cv cfv wceq cz cbs cmpt eqid vv vj cmul co czn czrh wral wa
+      wrex cio cdchr fveq1 eqeq1d ralbidv fveq2 eqeq2d anbi12d cbvrexvw iotabii
+      wcel mpteq2i eqeq1 anbi1d rexbidv cbvmptv eqtri dchrprodmod simpld simprd
+      iotabidv rspcedvdw ) ACNDEUCUDZUEOZUFOZOZBNOZCNDUEOZUFOZOFOCNEUEOZUFOZOGO
+      UCUDZPZCQUGVOJVMROZJNUANZVNOZPZKNWDUBQUBNZVROFOWGVTOGOUCUDSZOZPZUHZUAQUIZ
+      KUJZSZOZWAPZCQUGZBWNVLUKOZROZBNWNPZWBWPCQWTVPWOWAVOBNWNULUMUNAWNWSUTZWQAL
+      WCWSDUKOZROZEDVMVSWNKUBEUKOZROZWHXBXDVTVRVNWRGFVQCMXBTVQTXCTVRTHXDTVSTXET
+      VTTIWRTVMTWSTWCTVNTWHTWNJWCJNMNVNOZPZKNMNWHOZPZUHZMQUIZKUJZSLWCLNXFPZXIUH
+      ZMQUIZKUJZSJWCWMXLWLXKKWKXJUAMQWDMNPZWFXGWJXIXQWEXFJNWDMNVNUOUPXQWIXHKNWD
+      MNWHUOUPUQURUSVAJLWCXLXPJNLNPZXKXOKXRXJXNMQXRXGXMXIJNLNXFVBVCVDVJVEVFVGZV
+      HAXAWQXSVIVK $.
+  $}
+
+  ${
     $( The residue ring modulo one has a single element, the residue of one.
        Every Dirichlet character takes the value one there by ~ dchrzrh1 .
        (Contributed by Zhi Wang, 26-Nov-2026.) $)
@@ -945780,37 +945806,33 @@ $)
   $}
 
   ${
-    $d M b h j s t v y $.  $d M h j s t u v $.  $d N b h j s t v y $.
-    $d N h j s t u v $.  $d X b h j s t v y $.  $d X h j s t u v $.
-    $d Y b h j s t v y $.  $d Y h j s t u v $.  $d b h j ph t y $.
+    $d M h j t $.  $d M h t u $.  $d N h j t $.  $d N h t u $.  $d X h j t $.
+    $d X h t u $.  $d Y h j t $.  $d Y h t u $.  $d h j ph t $.
     pdchrprodex.x $e |- ( ph -> X e. ( PDChr ` M ) ) $.
     pdchrprodex.y $e |- ( ph -> Y e. ( PDChr ` N ) ) $.
     pdchrprodex.c $e |- ( ph -> ( M gcd N ) = 1 ) $.
     $( Primitive characters at coprime moduli have a primitive product at the
        product modulus whose values at every integer are the products of the
-       two original values.  Construct the character by ~ dchrprodmod and apply
-       ~ pdchrprod .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+       two original values.  Apply ~ pdchrprod to the character supplied by
+       ~ dchrprodex .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
     pdchrprodex $p |- ( ph -> E. u e. ( PDChr ` ( M x. N ) ) A. t e. ZZ ( u ` (
       ( ZRHom ` ( Z/nZ ` ( M x. N ) ) ) ` t ) ) = ( ( X ` ( ( ZRHom ` ( Z/nZ `
       M ) ) ` t ) ) x. ( Y ` ( ( ZRHom ` ( Z/nZ ` N ) ) ` t ) ) ) ) $=
-      ( vs vh vb cv cmul cfv wceq cz eqid wcel vv vj vy co czn czrh wral cbs wa
-      cmpt wrex cio cpdchr fveq1 eqeq1d ralbidv ccom cn0 cdchr cn pdchrss sseli
-      syl dchrrcl nnmulcld nnnn0d adantr simpr dchrintval fveq2 eqeq2d cbvrexvw
-      anbi12d iotabii mpteq2i eqeq1 anbi1d rexbidv iotabidv cbvmptv dchrprodmod
-      eqtri simprd r19.21bi eqtrd oveq12d eqtr4d simpld pdchrprod rspcedvdw ) A
-      CNZDEOUDZUEPZUFPZPZBNZPZWKDUEPZUFPZPFPZWKEUEPZUFPZPGPZOUDZQZCRUGWOKWMUHPZ
-      KNZUANZWNPZQZLNZXHUBRUBNZWSPFPXLXBPGPOUDUJZPZQZUIZUARUKZLULZUJZPZXDQZCRUG
-      ZBXSWLUMPWPXSQZXEYACRYCWQXTXDWOWPXSUNUOUPACFWSUQZGXBUQZXSWNUQZDEXSFGYDSZY
-      ESZHIJAWKRTZUIZWKYFPZXDWKYDPZWKYEPZOUDYJYKXTXDYJWKYFWLXSYFSZAWLURTYIAWLAD
-      EAFDUSPZUHPZTZDUTTAFDUMPZTYQHYRYPFDVAVBVCZYPYODFYOSZYPSZVDVCZAGEUSPZUHPZT
-      ZEUTTAGEUMPZTUUEIUUFUUDGEVAVBVCZUUDUUCEGUUCSZUUDSZVDVCZVEVFVGAYIVHZVIAYAC
-      RAXSWLUSPZUHPZTZYBAUCXFUUMYPEDWMXAXSLUBUUDXMYOUUCXBWSWNUULGFWRCMYTWRSUUAW
-      SSYSUUHXASUUIXBSUUGUULSWMSUUMSXFSWNSXMSXSKXFXGMNZWNPZQZXKUUOXMPZQZUIZMRUK
-      ZLULZUJUCXFUCNZUUPQZUUSUIZMRUKZLULZUJKXFXRUVBXQUVALXPUUTUAMRXHUUOQZXJUUQX
-      OUUSUVHXIUUPXGXHUUOWNVJVKUVHXNUURXKXHUUOXMVJVKVMVLVNVOKUCXFUVBUVGXGUVCQZU
-      VAUVFLUVIUUTUVEMRUVIUUQUVDUUSXGUVCUUPVPVQVRVSVTWBWAZWCZWDWEYJYLWTYMXCOYJW
-      KYDDFYGADURTYIADUUBVFVGUUKVIYJWKYEEGYHAEURTYIAEUUJVFVGUUKVIWFWGAUUNYBUVJW
-      HYNWIUVKWJ $.
+      ( vh cv cmul co cfv wceq cz wcel eqid adantr vj czn czrh wral cpdchr wrex
+      cdchr pdchrss sselid dchrprodex wa ccom cgcd c1 simpr simprr fveq2 fveq2d
+      cbs oveq12d eqeq12d rspcva syl2anc cn0 cn simprl dchrrcl nnnn0d pdchrprod
+      syl dchrintval 3eqtr4d jca ex reximdv2 mpd fveq1 eqeq1d ralbidv cbvrexvw
+      sylib ) ACLDEMNZUBOUCOZOZKLOZCLDUBOUCOZOZFOZCLEUBOUCOZOZGOZMNZPZCQUDZKWBU
+      EOZUFZWDBLOZWLPZCQUDZBWOUFAWNKWBUGOZUSOZUFWPAKCDEFGADUEOZDUGOZUSOZFDUHHUI
+      ZAEUEOZEUGOZUSOZGEUHIUIZUJAWNWNKXAWOAKLXARZWNUKZKLWORZWNUKAXKUKZXLWNXMUAF
+      WFULZGWIULZKLWCULZDEKLFGXNSZXOSZAFXBRXKHTAGXFRXKITADEUMNUNPXKJTXMUALZQRZU
+      KZXSWCOZKLOZXSWFOZFOZXSWIOZGOZMNZXSXPOXSXNOZXSXOOZMNYAXTWNYCYHPZXMXTUOZXM
+      WNXTAXJWNUPZTWMYKCXSQCLXSPZWEYCWLYHYNWDYBKLCLXSWCUQURYNWHYEWKYGMYNWGYDFCL
+      XSWFUQURYNWJYFGCLXSWIUQURUTVAVBVCYAXSXPWBKLXPSZXMWBVDRXTXMWBXMXJWBVERAXJW
+      NVFZXAWTWBKLWTSXASVGVJVHTYLVKYAYIYEYJYGMYAXSXNDFXQXMDVDRZXTAYQXKADAFXDRDV
+      ERXEXDXCDFXCSXDSVGVJVHTTYLVKYAXSXOEGXRXMEVDRZXTAYRXKAEAGXHREVERXIXHXGEGXG
+      SXHSVGVJVHTTYLVKUTVLYPYOVIYMVMVNVOVPWNWSKBWOKLBLPZWMWRCQYSWEWQWLWDKLBLVQV
+      RVSVTWA $.
   $}
 
   ${
@@ -948227,32 +948249,6 @@ $(
   Character products and zero-free twisting families
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 $)
-
-  ${
-    $d M b h j s t v y $.  $d M h j s t u v $.  $d N b h j s t v y $.
-    $d N h j s t u v $.  $d X b h j s t v y $.  $d X h j s t u v $.
-    $d Y b h j s t v y $.  $d Y h j s t u v $.  $d b h j ph t y $.
-    dchrprodex.x $e |- ( ph -> X e. ( Base ` ( DChr ` M ) ) ) $.
-    dchrprodex.y $e |- ( ph -> Y e. ( Base ` ( DChr ` N ) ) ) $.
-    $( Two Dirichlet characters have a character at the product modulus whose
-       integer values are the products of their values.  Obtain the witness
-       from ~ dchrprodmod .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
-    dchrprodex $p |- ( ph -> E. u e. ( Base ` ( DChr ` ( M x. N ) ) ) A. t e.
-      ZZ ( u ` ( ( ZRHom ` ( Z/nZ ` ( M x. N ) ) ) ` t ) ) = ( ( X ` ( ( ZRHom
-      ` ( Z/nZ ` M ) ) ` t ) ) x. ( Y ` ( ( ZRHom ` ( Z/nZ ` N ) ) ` t ) ) ) )
-      $=
-      ( vs vh vy vb cv cfv wceq cz cbs cmpt eqid vv vj cmul co czn czrh wral wa
-      wrex cio cdchr fveq1 eqeq1d ralbidv fveq2 eqeq2d anbi12d cbvrexvw iotabii
-      wcel mpteq2i eqeq1 anbi1d rexbidv cbvmptv eqtri dchrprodmod simpld simprd
-      iotabidv rspcedvdw ) ACNZDEUCUDZUEOZUFOZOZBNZOZVLDUEOZUFOZOFOVLEUEOZUFOZO
-      GOUCUDZPZCQUGVPJVNROZJNZUANZVOOZPZKNZWGUBQUBNZVTOFOWKWBOGOUCUDSZOZPZUHZUA
-      QUIZKUJZSZOZWCPZCQUGZBWRVMUKOZROZVQWRPZWDWTCQXDVRWSWCVPVQWRULUMUNAWRXCUTZ
-      XAALWEXCDUKOZROZEDVNWAWRKUBEUKOZROZWLXFXHWBVTVOXBGFVSCMXFTVSTXGTVTTHXHTWA
-      TXITWBTIXBTVNTXCTWETVOTWLTWRJWEWFMNZVOOZPZWJXJWLOZPZUHZMQUIZKUJZSLWELNZXK
-      PZXNUHZMQUIZKUJZSJWEWQXQWPXPKWOXOUAMQWGXJPZWIXLWNXNYCWHXKWFWGXJVOUOUPYCWM
-      XMWJWGXJWLUOUPUQURUSVAJLWEXQYBWFXRPZXPYAKYDXOXTMQYDXLXSXNWFXRXKVBVCVDVJVE
-      VFVGZVHAXEXAYEVIVK $.
-  $}
 
   ${
     $d M f t u x $.  $d N f t u x $.  $d Y f t u $.  $d ph t x $.
