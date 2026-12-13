@@ -994229,6 +994229,183 @@ $)
       VNVOVPVQAXHXAWSUJHEVHVIVRVSFUFVT $.
   $}
 
+  ${
+    $d F i $.  $d H i $.  $d I i $.  $d K i $.  $d L i $.  $d T i $.
+    $d i ph $.
+    mhmgsum2.b $e |- B = ( Base ` G ) $.
+    mhmgsum2.d $e |- D = ( Base ` R ) $.
+    mhmgsum2.h $e |- ( ph -> H e. ( G MndHom W ) ) $.
+    mhmgsum2.k $e |- ( ph -> K e. ( R MndHom W ) ) $.
+    mhmgsum2.f $e |- ( ph -> F : I --> B ) $.
+    mhmgsum2.l $e |- ( ph -> L : J --> D ) $.
+    mhmgsum2.c $e |- ( ph -> ran F C_ ( ( Cntz ` G ) ` ran F ) ) $.
+    mhmgsum2.a $e |- ( ph -> ran L C_ ( ( Cntz ` R ) ` ran L ) ) $.
+    mhmgsum2.s $e |- ( ph -> F finSupp ( 0g ` G ) ) $.
+    mhmgsum2.r $e |- ( ph -> L finSupp ( 0g ` R ) ) $.
+    mhmgsum2.t $e |- ( ph -> T : I -1-1-onto-> J ) $.
+    mhmgsum2.p $e |- ( ( ph /\ i e. I ) -> ( H ` ( F ` i ) ) =
+      ( K ` ( L ` ( T ` i ) ) ) ) $.
+    $( Two monoid homomorphisms give the same value on finitely supported sums
+       if a bijection of the index sets matches the images of the summands.
+       The summands in each family commute pairwise.  (Contributed by Zhi Wang,
+       14-Dec-2026.) $)
+    mhmgsum2 $p |- ( ph -> ( H ` ( G gsum F ) ) = ( K ` ( R gsum L ) ) ) $=
+      ( ccom cgsu cfv cbs wfn cmhm wcel eqid mhmf syl fco syl2anc ffn wf1o f1of
+      co wf cv wa wceq adantr simpr fvco2 ffvelcdmda eqtrd eqcomd 3eqtrd oveq2d
+      eqfnfvd cvv c0g ccntz cmnd mhmrcl2 cfsupp relprcnfsupp con4i fndmexd cima
+      wbr crn wss cntzmhm2 rnco2 fveq2i sseq12i sylibr mhmrcl1 mndidcl eqeltrid
+      fvexd ssidd mhm0 fsuppcor gsumzf1o eqtr4d gsumzmhm 3eqtr3d ) ANIGUGZUHVBZ
+      NLMUGZUHVBZHGUHVBIUIDMUHVBLUIAXFNXGEUGZUHVBXHAXEXINUHAFJXEXIAJNUJUIZXEVCZ
+      XEJUKABXJIVCZJBGVCZXKAIHNULVBUMZXLQBXJHNIOXJUNZUOUPSJBXJIGUQURJXJXEUSUPAJ
+      XJXIVCZXIJUKAKXJXGVCZJKEVCZXPACXJLVCZKCMVCZXQALDNULVBUMZXSRCXJDNLPXOUOUPZ
+      TKCXJLMUQURZAJKEUTXRUEJKEVAUPZJKXJXGEUQURJXJXIUSUPAFVDZJUMZVEZYEXEUIZYEGU
+      IIUIZYEEUIZMUILUIZYEXIUIZYGGJUKZYFYHYIVFAYMYFAXMYMSJBGUSUPZVGAYFVHZJIGYEV
+      IURUFYGYLYKYGYLYJXGUIZYKYGEJUKZYFYLYPVFAYQYFAXRYQYDJKEUSUPVGYOJXGEYEVIURY
+      GMKUKZYJKUMYPYKVFAYRYFAXTYRTKCMUSUPZVGAJKYEEYDVJKLMYJVIURVKVLVMVOVNAKXJJX
+      GNEVPNVQUIZNVRUIZXOYTUNZUUAUNZAXNNVSUMQHNIVTUPZAKMVPAMDVQUIZWAWFZMVPUMZUD
+      UUGUUFMUUEWBWCUPYSWDZYCALMWGZWEZUUJUUAUIZWHZXGWGZUUMUUAUIZWHAYAUUIUUIDVRU
+      IZUIWHUULRUBUUIUUILDNUUAUUOUUOUNZUUCWIURUUMUUJUUNUUKLMWJZUUMUUJUUAUUQWKWL
+      WMAKCCXJVPMLVPVPYTUUEANVQWQADVSUMZUUECUMAYAUURRDNLWNUPZCDUUEPUUEUNZWOUPTY
+      BACWRUUHACDUJUIVPPADUJWQWPUDAYAUUELUIYTVFRDNLYTUUEUUTUUBWSUPWTUEXAXBAJBGH
+      NIVPHVQUIZHVRUIZOUVBUNAXNHVSUMQHNIWNUPUUDAJGVPAGUVAWAWFZGVPUMZUCUVDUVCGUV
+      AWBWCUPYNWDQSUAUVAUNUCXCAKCMDNLVPUUEUUOPUUPUUSUUDUUHRTUBUUTUDXCXD $.
+  $}
+
+  ${
+    $d B k $.  $d C i j k $.  $d I i $.  $d I j $.  $d I k $.  $d R i $.
+    $d R j $.  $d R k $.  $d W i $.  $d W j $.  $d W k $.  $d i ph $.
+    $d j ph $.  $d k ph $.
+    mdetvs.r $e |- ( ph -> R e. CRing ) $.
+    mdetvs.w $e |- W = ( I Mat R ) $.
+    mdetvs.b $e |- B = ( Base ` W ) $.
+    mdetvs.t $e |- ( ph -> T e. B ) $.
+    mdetvs.c $e |- ( ph -> C e. ( Base ` R ) ) $.
+    mdetvs.d $e |- D = ( I maDet R ) $.
+    mdetvs.m $e |- .x. = ( .r ` R ) $.
+    mdetvs.e $e |- E = ( .g ` ( mulGrp ` R ) ) $.
+    $( Multiplying a square matrix by a scalar multiplies its determinant by
+       that scalar raised to the number of rows.  The matrix need not be
+       invertible.  (Contributed by Zhi Wang, 14-Dec-2026.) $)
+    mdetvs $p |- ( ph -> ( D ` ( C ( .s ` W ) T ) ) =
+      ( ( ( # ` I ) E C ) .x. ( D ` T ) ) ) $=
+      ( cfv wcel vk vi vj cur cvsca co cmulr chash ccrg wceq cfn crg wa cbs cvv
+      matrcl syl crngring matring syl2anc eqid ringidcl matvscl mdetmul syl3anc
+      simpld jca casa csca matassa matsca2 fveq2d eleqtrd 3jca assaass ringlidm
+      w3a oveq2d eqtrd cmgp cv cmpt cgsu wne c0g wi wral cif scmatscmide adantr
+      sylan ifnefalse adantl ralrimivva mdetdiag mpd simpr equid iftruei eqtrdi
+      ex mpteq2dva cmnd ringmgp mgpbas gsumconst 3eqtrd oveq1d 3eqtr3d ) ACJUDS
+      ZJUESZUFZFJUGSZUFZDSZXLDSZFDSZGUFZCFXKUFZDSIUHSCHUFZXQGUFAEUITZXLBTZFBTZX
+      OXRUJKAIUKTZEULTZUMCEUNSZTZXJBTZUMYBAYDYEAYDEUOTZAYCYDYIUMNJBEIFLMUPUQVFZ
+      AYAYEKEURUQZVGAYGYHOAJULTZYHAYDYEYLYJYKJEILUSUTZBJXJMXJVAZVBUQZVGJBCEXKYF
+      IXJYFVAZLMXKVAZVCUTZNJBDEXMGXLFILMPQXMVAZVDVEAXNXSDAXNCXJFXMUFZXKUFZXSAJV
+      HTZCJVISZUNSZTZYHYCVQXNUUAUJAYDYAUUBYJKJEILVJUTAUUEYHYCACYFUUDOAEUUCUNAYD
+      YAEUUCUJYJKJEIUILVKUTVLVMYONVNCUUDXKXMUUCBJXJFMUUCVAUUDVAYQYSVOUTAYTFCXKA
+      YLYCYTFUJYMNBJXMXJFMYSYNVPUTVRVSVLAXPXTXQGAXPEVTSZUAIUAWAZUUGXLUFZWBZWCUF
+      ZUUFUAICWBZWCUFZXTAUBWAZUCWAZWDZUUMUUNXLUFZEWESZUJZWFZUCIWGUBIWGZXPUUJUJZ
+      AUUSUBUCIIAUUMITUUNITUMZUMZUUOUURUVCUUOUMUUPUUMUUNUJCUUQWHZUUQUVCUUPUVDUJ
+      ZUUOAYDYEYGVQZUVBUVEAYDYEYGYJYKOVNZJYFCEXJUUMXKUUNIUUQLYPUUQVAZYNYQWIWKWJ
+      UUOUVDUUQUJUVCUUMUUNCUUQWLWMVSXAWNAYAYDYBUUTUVAWFKYJYRJBDEUBUCUAUUFXLIUUQ
+      PLMUUFVAZUVHWOVEWPAUUIUUKUUFWCAUAIUUHCAUUGITZUMZUUHUUGUUGUJZCUUQWHZCUVKUV
+      FUVJUVJUMUUHUVMUJAUVFUVJUVGWJUVKUVJUVJAUVJWQZUVNVGJYFCEXJUUGXKUUGIUUQLYPU
+      VHYNYQWIUTUVLCUUQUAWRWSWTXBVRAUUFXCTZYDYGUULXTUJAYEUVOYKEUUFUVIXDUQYJOIYF
+      HUAUUFCYFEUUFUVIYPXERXFVEXGXHXI $.
+  $}
+
+  ${
+    coclift.b $e |- B = ( Base ` G ) $.
+    coclift.f $e |- ( ph -> F e. ( G GrpHom W ) ) $.
+    coclift.h $e |- ( ph -> H e. ( G GrpHom W ) ) $.
+    coclift.d $e |- D = ( -g ` G ) $.
+    coclift.s $e |- S = ( -g ` W ) $.
+    coclift.u $e |- ( ph -> U e. B ) $.
+    coclift.y $e |- ( ph -> Y e. B ) $.
+    coclift.x $e |- X = ( U D Y ) $.
+    $( Two group homomorphisms agree at ` Y ` if and only if the difference of
+       their values is the same at ` U ` and at ` ( U D Y ) ` .  Neither group
+       need be commutative.  (Contributed by Zhi Wang, 14-Dec-2026.) $)
+    coclift $p |- ( ph -> ( ( F ` Y ) = ( H ` Y ) <-> ( ( F ` U ) S ( H ` U ) )
+      = ( ( F ` X ) S ( H ` X ) ) ) ) $=
+      ( wcel cfv wceq co cminusg cplusg cgrp cbs w3a cghm ghmgrp2 syl eqid ghmf
+      wb wf ffvelcdmd grpinvcld 3jca grplcan syl2anc grpinv11 grpsubval eqeq12d
+      bitr2d bitr4d grpsubcl syl3anc bitrd fveq2i ghmsub eqtrid oveq12d eqcomd
+      grpnnncan2 ) AKFUAZKHUAZUBZEFUAZVODUCZEHUAZVODUCZDUCZVSVTVPDUCZDUCZUBZVRV
+      TDUCZJFUAZJHUAZDUCZUBAVQWAWCUBZWEAVQVTVOIUDUAZUAZIUEUAZUCZVTVPWKUAZWMUCZU
+      BZWJAWQWLWOUBZVQAIUFTZWLIUGUAZTZWOWTTZVTWTTZUHWQWRUNAFGIUIUCZTZWSMGIFUJUK
+      ZAXAXBXCAWTIWKVOWTULZWKULZXFABWTKFAXEBWTFUOMGIFBWTLXGUMUKZRUPZUQAWTIWKVPX
+      GXHXFABWTKHAHXDTZBWTHUONGIHBWTLXGUMUKZRUPZUQABWTEHXLQUPZURWTWMIWLWOVTXGWM
+      ULZUSUTAWTIWKVOVPXGXHXFXJXMVAVDAWAWNWCWPAXCVOWTTZWAWNUBXNXJWTWMIWKDVTVOXG
+      XOXHPVBUTAXCVPWTTZWCWPUBXNXMWTWMIWKDVTVPXGXOXHPVBUTVCVEAWJVSWAWKUAZWMUCZV
+      SWCWKUAZWMUCZUBZWEAYBXRXTUBZWJAWSXRWTTZXTWTTZVSWTTZUHYBYCUNXFAYDYEYFAWTIW
+      KWAXGXHXFAWSXCXPWAWTTZXFXNXJWTIDVTVOXGPVFVGZUQAWTIWKWCXGXHXFAWSXCXQWCWTTZ
+      XFXNXMWTIDVTVPXGPVFVGZUQAWSVRWTTZXPYFXFABWTEFXIQUPZXJWTIDVRVOXGPVFVGZURWT
+      WMIXRXTVSXGXOUSUTAWTIWKWAWCXGXHXFYHYJVAVDAWBXSWDYAAYFYGWBXSUBYMYHWTWMIWKD
+      VSWAXGXOXHPVBUTAYFYIWDYAUBYMYJWTWMIWKDVSWCXGXOXHPVBUTVCVEVHAWBWFWDWIAWSYK
+      XCXPUHWBWFUBXFAYKXCXPYLXNXJURWTIDVRVTVOXGPVNUTAWIWDAWGVSWHWCDAWGEKCUCZFUA
+      ZVSJYNFSVIAXEEBTZKBTZYOVSUBMQRBGIEFCDKLOPVJVGVKAWHYNHUAZWCJYNHSVIAXKYPYQY
+      RWCUBNQRBGIEHCDKLOPVJVGVKVLVMVCVH $.
+  $}
+
+  ${
+    $d C i $.  $d F i $.  $d G i $.  $d I i $.  $d R i $.  $d i ph $.
+    $d j r $.
+    pwssubsp.r $e |- ( ph -> R e. Grp ) $.
+    pwssubsp.h $e |- ( ph -> H e. ( SubGrp ` ( R ^s I ) ) ) $.
+    pwssubsp.f $e |- ( ph -> F e. H ) $.
+    pwssubsp.c $e |- ( ph -> C e. H ) $.
+    pwssubsp.g $e |- G = ( F oF ( -g ` R ) C ) $.
+    $( The pointwise difference of two elements of a subgroup of a group power
+       belongs to the subgroup.  Its support is the set of arguments at which
+       the two functions disagree.  (Contributed by Zhi Wang, 14-Dec-2026.) $)
+    pwssubsp $p |- ( ph -> ( G e. H /\
+      ( G supp ( 0g ` R ) ) = dom ( F \ C ) ) ) $=
+      ( vi wcel cfv co wceq cvv syl eqid vr vj c0g csupp cdif cdm csg cpws cgrp
+      cof wa cbs c0 wne csubg subgrcl grpn0 cv csca csn cxp cprds df-pws ovprc2
+      reldmmpo necon1ai jca wss subgss sseld syl2anc subgsubcl syl3anc eqeltrrd
+      mpd pwssub eqeltrid crab wfn wf pwselbas ffn fvexd suppvalfn fveq1i inidm
+      eqidd ofval eqtrid eqeq1d adantr grpsubeq0 bitrd necon3bid rabbidva eqtrd
+      wb ffvelcdmda fndmdif eqtr4d ) AEFNZECUCOZUDPZDBUEUFZQAEDBCUGOZUJPZFLADBC
+      GUHPZUGOZPZXFFACUINZGRNZUKDXGULOZNZBXLNZUKXIXFQAXJXKHAXGUMUNZXKAXGUINZXOA
+      FXGUOONZXPIFXGUPSXGUQSXKXGUMCGUHUAUBRRUAURZUSOUBURXRUTVAVBPUHUBUAVCVEVDVF
+      SZVGAXMXNADFNZXMJAFXLDAXQFXLVHIXLFXGXLTZVISZVJVOZABFNZXNKAFXLBYBVJVOZVGXL
+      CDBGXEXHRXGXGTZYAXETZXHTZVPVKAXQXTYDXIFNIJKFXGXHDBYHVLVMVNVQZAXCMURZDOZYJ
+      BOZUNZMGVRZXDAXCYJEOZXBUNZMGVRZYNAEGVSZXKXBRNXCYQQAGCULOZEVTYRAYSCGXLUIEX
+      GRYFYSTZYAHXSAXAEXLNYIAFXLEYBVJVOWAGYSEWBSXSACUCWCMERRGXBWDVMAYPYMMGAYJGN
+      ZUKZYOXBYKYLUUBYOXBQYKYLXEPZXBQZYKYLQZUUBYOUUCXBUUBYOYJXFOUUCYJEXFLWEAGGY
+      KYLXEGDBRRYJAGYSDVTDGVSZAYSCGXLUIDXGRYFYTYAHXSYCWAZGYSDWBSZAGYSBVTBGVSZAY
+      SCGXLUIBXGRYFYTYAHXSYEWAZGYSBWBSZXSXSGWFUUBYKWGUUBYLWGWHWIWJUUBXJYKYSNYLY
+      SNUUDUUEWQAXJUUAHWKAGYSYJDUUGWRAGYSYJBUUJWRYSCXEYKYLXBYTXBTYGWLVMWMWNWOWP
+      AUUFUUIXDYNQUUHUUKMGDBWSVKWTVG $.
+  $}
+
+  ${
+    $d F i k $.  $d G i l $.  $d G k $.  $d I i $.  $d S i $.  $d S k $.
+    $d i ph $.  $d k ph $.
+    fsuppbd.i $e |- ( ph -> I e. _V ) $.
+    fsuppbd.f $e |- ( ph -> F : I --> RR ) $.
+    fsuppbd.s $e |- ( ph -> S e. Fin ) $.
+    fsuppbd.t $e |- ( ph -> S C_ I ) $.
+    fsuppbd.p $e |- ( ph -> ( F supp 0 ) C_ S ) $.
+    fsuppbd.g $e |- ( ph -> G : S --> RR ) $.
+    fsuppbd.m $e |- ( ( ph /\ k e. S ) -> ( F ` k ) <_ ( G ` k ) ) $.
+    $( Bound the sum of a finitely supported real function by summing a
+       majorant over a finite set containing its support.  The majorant need
+       only be defined on that set.  (Contributed by Zhi Wang, 14-Dec-2026.) $)
+    fsuppbd $p |- ( ph -> ( RRfld gsum F ) <_ sum_ l e. S ( G ` l ) ) $=
+      ( vi csu cc0 cr wcel wa crefld cgsu co cv cfv cle csupp wf cfsupp wbr cvv
+      wceq fexd 0red ffund ssfid isfsuppd regsumsupp syl3anc adantr wne wfn ffn
+      wb syl elsuppfn biimpd imp simpld ffvelcdmd recnd cdif simpr eldif simprd
+      wn sylib mtbid wi sseld mpd jca mtand nne fsumss eqtrd cbvsumv ffvelcdmda
+      fveq2 eqtrdi fsumle eqbrtrd eqtri a1i breqtrd ) AUADUBUCZBCUDZEUEZCPZBGUD
+      ZEUEZGPZUFAWPBWQDUEZCPZWSUFAWPBOUDZDUEZOPZXDAWPDQUGUCZXFOPZXGAFRDUHZDQUIU
+      JFUKSZWPXIULIADUKRQAFRUKDIHUMAUNZAFRDIUOABXHJLUPUQHODFUKURUSAXHBXFOLAXEXH
+      SZTZXFXNFRXEDAXJXMIUTXNXEFSZXFQVAZAXMXOXPTZAXMXQADFVBZXKQRSXMXQVDZAXJXRIF
+      RDVCVEHXLXEDUKRFQVFUSZVGVHVIVJVKAXEBXHVLSZTZXPVPXFQULYBXPXQYBXMXQYBXEBSZX
+      MVPZYBYAYCYDTAYAVMXEBXHVNVQZVOAXSYAXTUTVRYBXPTXOXPYBXOXPYBYCXOYBYCYDYEVIA
+      YCXOVSYAABFXEKVTUTWAUTYBXPVMWBWCXFQWDVQJWEWFBXFXCOCXEWQDWIWGWJABXCWRCJAWQ
+      BSZTFRWQDAXJYFIUTAYFWQFSABFWQKVTVHVJABRWQEMWHNWKWLWSXBULAWSBXEEUEZOPXBBWR
+      YGCOWQXEEWIWGBYGXAOGXEWTEWIWGWMWNWO $.
+  $}
+
 $( (End of Zhi Wang's mathbox.) $)
 $( End $[ set-mbox-zw.mm $] $)
 
