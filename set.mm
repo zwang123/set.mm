@@ -1110278,6 +1110278,859 @@ $)
       YEUWLAVUNVUOVUPVURYFUWMUWNUWO $.
   $}
 
+  ${
+    $d .x. f $.  $d B f $.  $d F f $.  $d G f $.  $d H f $.
+    psrcomul.p $e |- P = ( I mPwSer R ) $.
+    psrcomul.q $e |- Q = ( I mPwSer S ) $.
+    psrcomul.b $e |- B = ( Base ` P ) $.
+    psrcomul.m $e |- .x. = ( .r ` P ) $.
+    psrcomul.n $e |- .X. = ( .r ` Q ) $.
+    psrcomul.i $e |- ( ph -> I e. V ) $.
+    psrcomul.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
+    psrcomul.f $e |- ( ph -> F e. B ) $.
+    psrcomul.g $e |- ( ph -> G e. B ) $.
+    $( Applying a ring homomorphism to every coefficient commutes with
+       multiplication of formal power series.  Evaluate the ring homomorphism
+       of ~ psrcoeffrhm at the two series and at their product.  (Contributed
+       by Zhi Wang, 18-Dec-2026.) $)
+    psrcomul $p |- ( ph -> ( ( H o. F ) .X. ( H o. G ) ) = ( H o. ( F .x. G ) )
+      ) $=
+      ( vf ccom co cv cmpt cfv cvv eqid coeq2 coexd fvmptd3 oveq12d eqcomd wcel
+      crh wceq cmvr psrcoeffrhm simpld rhmmul syl3anc crg rhmrcl1 ringcl 3eqtrd
+      syl ) AKIUDZKJUDZHUEZIUCBKUCUFZUDZUGZUHZJVNUHZHUEZIJGUEZVNUHZKVRUDZAVQVKA
+      VOVIVPVJHAUCIVMVIBVNUIVNUJZVLIKUKUAAKIEFUQUEZBTUAULUMAUCJVMVJBVNUIWAVLJKU
+      KUBAKJWBBTUBULUMUNUOAVSVQAVNCDUQUEUPZIBUPZJBUPZVSVQURAWCVNLEUSUEUDLFUSUEU
+      RABCDEFUCKLVNMNOPWASTUTVAZUAUBIJCDGHVNBPQRVBVCUOAUCVRVMVTBVNUIWAVLVRKUKAC
+      VDUPZWDWEVRBUPAWCWGWFCDVNVEVHUAUBBCGIJPQVFVCZAKVRWBBTWHULUMVG $.
+  $}
+
+  ${
+    $d C k $.  $d T k $.  $d U k $.  $d V k $.  $d k ph $.
+    fprodifconst.t $e |- ( ph -> T e. Fin ) $.
+    fprodifconst.c $e |- ( ph -> C C_ T ) $.
+    fprodifconst.u $e |- ( ph -> U e. CC ) $.
+    fprodifconst.v $e |- ( ph -> V e. CC ) $.
+    $( A finite product whose factors take one constant value on a subset and
+       another on its complement is the product of the corresponding two
+       powers.  This is the multiplicative analogue of ~ fsumifconst .  Split
+       the index set by ~ fprodsplit and evaluate each part by ~ fprodconst .
+       (Contributed by Zhi Wang, 18-Dec-2026.) $)
+    fprodifconst $p |- ( ph -> prod_ k e. T if ( k e. C , U , V ) = ( ( U ^ ( #
+      ` C ) ) x. ( V ^ ( # ` ( T \ C ) ) ) ) ) $=
+      ( wcel cprod cmul co chash cfv wceq cc cfn eqtrd cv cif cdif cexp disjdif
+      cin c0 a1i cun undif sylib eqcomd ifcld adantr fprodsplit simpr prodeq2dv
+      wss wa iftrued ssfid fprodconst syl2anc wn eldifn adantl iffalsed oveq12d
+      diffi syl ) ACEUAZBKZDFUBZELBVMELZCBUCZVMELZMNDBOPUDNZFVOOPUDNZMNABVOVMCE
+      BVOUFUGQABCUEUHABVOUIZCABCURVSCQHBCUJUKULGAVMRKVKCKAVLDFRIJUMUNUOAVNVQVPV
+      RMAVNBDELZVQABVMDEAVLUSVLDFAVLUPUTUQABSKDRKVTVQQACBGHVAIBDEVBVCTAVPVOFELZ
+      VRAVOVMFEAVKVOKZUSVLDFWBVLVDAVKCBVEVFVGUQAVOSKZFRKWAVRQACSKWCGCBVIVJJVOFE
+      VBVCTVHT $.
+  $}
+
+  ${
+    $d A j k $.  $d F j k $.  $d X j k $.  $d k ph $.
+    fprodsubsgn.a $e |- ( ph -> A e. Fin ) $.
+    fprodsubsgn.x $e |- ( ph -> X e. RR ) $.
+    fprodsubsgn.f $e |- ( ph -> F : A --> RR ) $.
+    fprodsubsgn.n $e |- ( ph -> -. X e. ran F ) $.
+    $( Sign of a finite product of differences of real numbers.  When ` X `
+       differs from every value of the family ` F ` , the product of the
+       differences ` ( X - ( F `` k ) ) ` becomes positive after multiplication
+       by ` -u 1 ` raised to the number of indices whose value exceeds ` X ` .
+       For the values 2, 3 and 7 and the point 5 the differences are 3, 2 and
+       minus 2, and one value exceeds 5.  No ordering of the index set is
+       assumed, and repeated values are counted with their indices.  Multiply
+       each difference by ` -u 1 ` or ` 1 ` to make it positive and collect the
+       signs by ~ fprodifconst .  (Contributed by Zhi Wang, 18-Dec-2026.) $)
+    fprodsubsgn $p |- ( ph -> 0 < ( ( -u 1 ^ ( # ` { k e. A | X < ( F ` k ) } )
+      ) x. prod_ k e. A ( X - ( F ` k ) ) ) ) $=
+      ( vj c1 cfv clt wbr co cmul wcel crp adantr wceq cc0 cneg crab chash cexp
+      cv cmin cprod cif cc neg1cn a1i ax-1cn ifcld wa ffvelcdmda resubcld recnd
+      cr fprodmul cdif wss ssrab2 fprodifconst cz cfn cn0 diffi syl hashcl 1exp
+      nn0zd oveq2d ssfid expcld mulridd 3eqtrd oveq1d iftrued mulm1d negsubdi2d
+      eqtrd simpr wb fveq2 breq2d elrab baib adantl difrp syl2anc mpbid eqeltrd
+      biimpa wn iffalsed mullidd cle wne notbid lenltd mpbird crn ffnd fnfvelrn
+      nelne2 necomd ltlend mpbir2and pm2.61dan fprodrpcl eqeltrrd rpgt0d fveq2d
+      wfn cbvrabv ) AUAKUBZEJUFZDLZMNZJBUCZUDLZUEOZBECUFZDLZUGOZCUHZPOZMNUAXQEY
+      EMNZCBUCZUDLZUEOZYGPOZMNAYHABYDYAQZXQKUIZYFPOZCUHZYHRAYQBYOCUHZYGPOYHABYO
+      YFCFAYOUJQYDBQZAYNXQKUJXQUJQAUKULZKUJQAUMULZUNSAYSUOZYFUUBEYEAEUSQZYSGSZA
+      BUSYDDHUPZUQURZUTAYRYCYGPAYRYCKBYAVAZUDLZUEOZPOYCKPOYCAYABXQCKFYABVBAXTJB
+      VCULZYTUUAVDAUUIKYCPAUUHVEQUUIKTAUUHAUUGVFQZUUHVGQABVFQUUKFBYAVHVIUUGVJVI
+      VLUUHVKVIVMAYCAXQYBYTAYAVFQYBVGQABYAFUUJVNYAVJVIVOVPVQVRWBABYPCFUUBYNYPRQ
+      UUBYNUOZYPYEEUGOZRUULYPXQYFPOZYFUBZUUMUULYOXQYFPUULYNXQKUUBYNWCVSVRUUBUUN
+      UUOTYNUUBYFUUFVTSUUBUUOUUMTYNUUBEYEUUBEUUDURUUBYEUUEURWASVQUULYIUUMRQZUUB
+      YNYIYSYNYIWDAYNYSYIXTYIJYDBXRYDTXSYEEMXRYDDWEWFZWGWHWIZWNUUBYIUUPWDZYNUUB
+      UUCYEUSQZUUSUUDUUEEYEWJWKSWLWMUUBYNWOZUOZYPYFRUVBYPKYFPOZYFUVBYOKYFPUVBYN
+      XQKUUBUVAWCWPVRUUBUVCYFTUVAUUBYFUUFWQSWBUVBYEEMNZYFRQZUVBUVDYEEWRNZEYEWSZ
+      UVBUVFYIWOZUUBUVAUVHUUBYNYIUURWTWNUUBUVFUVHWDUVAUUBYEEUUEUUDXASXBUUBUVGUV
+      AUUBYEEUUBYEDXCZQZEUVIQWOZYEEWSUUBDBXOZYSUVJAUVLYSABUSDHXDSAYSWCBYDDXEWKA
+      UVKYSISYEEUVIXFWKXGSUUBUVDUVFUVGUOWDUVAUUBYEEUUEUUDXHSXIUUBUVDUVEWDZUVAUU
+      BUUTUUCUVMUUEUUDYEEWJWKSWLWMXJXKXLXMAYHYMUAMAYCYLYGPAYBYKXQUEAYAYJUDYAYJT
+      AXTYIJCBUUQXPULXNVMVRWFWL $.
+  $}
+
+  ${
+    $d C m y $.  $d C v y $.  $d R m y $.  $d R v y $.  $d S b w $.
+    $d S m y $.  $d S u z $.  $d S v y $.  $d m ph $.  $d m z $.  $d ph u x $.
+    $d ph v x $.
+    ubshrinkle.s $e |- ( ph -> S C_ RR ) $.
+    ubshrinkle.b $e |- ( ph -> E. b e. RR A. w e. S w <_ b ) $.
+    ubshrinkle.c $e |- ( ph -> C e. RR ) $.
+    ubshrinkle.c0 $e |- ( ph -> 0 <_ C ) $.
+    ubshrinkle.r $e |- ( ph -> R e. RR ) $.
+    ubshrinkle.r1 $e |- ( ph -> R < 1 ) $.
+    ubshrinkle.h $e |- ( ( ( ph /\ m e. RR ) /\ ( 0 <_ m /\ A. z e. S z <_ m )
+      ) -> A. y e. S ( y <_ ( R x. m ) \/ y <_ C ) ) $.
+    $( A set of real numbers that is bounded above is bounded by a nonnegative
+       ` C ` if every nonnegative upper bound ` m ` of the set can be improved
+       element by element: each element is at most ` ( R x. m ) ` or at most
+       ` C ` , for a fixed factor ` R ` less than one.  Apply the hypothesis to
+       the absolute value of the supremum.  A positive supremum would be at
+       most ` R ` times itself, so the supremum is at most ` C ` in either
+       case.  (Contributed by Zhi Wang, 18-Dec-2026.) $)
+    ubshrinkle $p |- ( ph -> A. x e. S x <_ C ) $=
+      ( cle wbr adantr vv vu cv wcel wa clt csup wss simpr sseldd wne wral wrex
+      cr c0 ne0i syl suprcl syl3anc suprub syl31anc cabs cfv cmul co cif abscld
+      recnd remulcld max1 syl2anc wi ifcld letr mpan2d max2 wo cc0 leabsd letrd
+      absge0d ralrimiva breq1 cbvralvw sylib jca wceq id breq2d ralbidv anbi12d
+      oveq2d orbi1d imbi12d ex rspcdva mpd orbi12d rspa mpjaod suprleub iftrued
+      wb mpbird breqtrd wn iffalsed c1 0red ltled absidd elrpd ltmul1dd eqbrtrd
+      1red mullidd ltnled mpbid con2d lenltd sylibrd syld pm2.61dan ) ABUCZFRSB
+      HAYDHUDZUEZYDHUNUFUGZFYFHUNYDAHUNUHZYEKTZAYEUIZUJYFYHHUOUKZEUCJUCRSEHULJU
+      NUMZYGUNUDZYIYFYEYKYJHYDUPUQZAYLYELTZJEHURUSZAFUNUDZYEMTZYFYHYKYLYEYDYGRS
+      YIYNYOYJJEHYDUTVAYFGYGVBVCZVDVEZFRSZYGFRSZYFUUAUEZYGUUAFYTVFZFRYFYGUUDRSZ
+      UUAYFUUEUAUCZUUDRSZUAHULZYFUUGUAHYFUUFHUDZUEZUUFYTRSZUUGUUFFRSZUUJUUKYTUU
+      DRSZUUGYFUUMUUIYFYTUNUDZYQUUMYFGYSAGUNUDZYEOTZYFYGYFYGYPVHZVGZVIZYRYTFVJV
+      KTUUJUUFUNUDZUUNUUDUNUDZUUKUUMUEUUGVLUUJHUNUUFYFYHUUIYITYFUUIUIZUJZYFUUNU
+      UIUUSTYFUVAUUIYFUUAFYTUNYRUUSVMZTZUUFYTUUDVNUSVOUUJUULFUUDRSZUUGYFUVFUUIY
+      FUUNYQUVFUUSYRYTFVPVKTUUJUUTYQUVAUULUVFUEUUGVLUVCYFYQUUIYRTUVEUUFFUUDVNUS
+      VOUUJUUKUULVQZUAHULZUUIUVGYFUVHUUIYFCUCZYTRSZUVIFRSZVQZCHULZUVHYFVRYSRSZD
+      UCZYSRSZDHULZUEZUVMYFUVNUVQYFYGUUQWAYFUBUCZYSRSZUBHULUVQYFUVTUBHYFUVSHUDZ
+      UEZUVSYGYSUWBHUNUVSYFYHUWAYITZYFUWAUIZUJYFYMUWAYPTYFYSUNUDUWAUURTUWBYHYKY
+      LUWAUVSYGRSUWCYFYKUWAYNTYFYLUWAYOTUWDJEHUVSUTVAYFYGYSRSUWAYFYGYPVSTVTWBUV
+      TUVPUBDHUVSUVOYSRWCWDWEWFYFVRIUCZRSZUVOUWERSZDHULZUEZUVIGUWEVDVEZRSZUVKVQ
+      ZCHULZVLZUVRUVMVLIUNYSUWEYSWGZUWIUVRUWMUVMUWOUWFUVNUWHUVQUWOUWEYSVRRUWOWH
+      ZWIUWOUWGUVPDHUWOUWEYSUVORUWPWIWJWKUWOUWLUVLCHUWOUWKUVJUVKUWOUWJYTUVIRUWO
+      UWEYSGVDUWPWLWIWMWJWNAUWNIUNULYEAUWNIUNAUWEUNUDUEUWIUWMQWOWBTUURWPWQUVLUV
+      GCUAHUVIUUFWGUVJUUKUVKUULUVIUUFYTRWCUVIUUFFRWCWRWDWETUVBUVGUAHWSVKWTWBYFY
+      HYKYLUVAUUEUUHXCYIYNYOUVDJEUAHUUDXAVAXDZTUUCUUAFYTYFUUAUIXBXEYFUUAXFZUEZY
+      GYTRSZUUBUWSYGUUDYTRYFUUEUWRUWQTUWSUUAFYTYFUWRUIXGXEYFUWTUUBVLUWRYFUWTYGV
+      RRSZUUBYFUWTVRYGUFSZXFUXAYFUXBUWTYFUXBUWTXFZYFUXBUEZYTYGUFSZUXCUXDYTXHYGV
+      DVEZYGUFUXDYTGYGVDVEUXFUFUXDYSYGGVDUXDYGYFYMUXBYPTZUXDVRYGYFVRUNUDZUXBYFX
+      IZTUXGYFUXBUIZXJXKWLUXDGXHYGYFUUOUXBUUPTUXDXOUXDYGUXGUXJXLYFGXHUFSZUXBAUX
+      KYEPTTXMXNUXDYGUXDYGUXGVHXPXEYFUXEUXCXCUXBYFYTYGUUSYPXQTXRWOXSYFYGVRYPUXI
+      XTYAYFUXAVRFRSZUUBAUXLYENTYFYMUXHYQUXAUXLUEUUBVLYPUXIYRYGVRFVNUSVOYBTWQYC
+      VTWB $.
+  $}
+
+  ${
+    pwp1nemulpw.p $e |- ( ph -> P e. ( ZZ>= ` 2 ) ) $.
+    pwp1nemulpw.e $e |- ( ph -> E e. NN0 ) $.
+    pwp1nemulpw.f $e |- ( ph -> F e. NN0 ) $.
+    pwp1nemulpw.d $e |- ( ph -> D e. NN ) $.
+    $( For an integer ` P ` that is at least two, the successor of a power of
+       ` P ` is never the successor of a power of ` P ` times a positive power
+       of ` P ` .  If the exponent ` E ` is positive, ` P ` divides the right
+       side and not the left.  If ` E ` is zero, the left side is two and the
+       right side is larger.  (Contributed by Zhi Wang, 18-Dec-2026.) $)
+    pwp1nemulpw $p |- ( ph -> ( ( P ^ E ) + 1 ) =/= ( ( ( P ^ F ) + 1 ) x. ( P
+      ^ D ) ) ) $=
+      ( wcel co c1 cc0 cdvds wbr cz c2 adantr clt cr cn cexp caddc cmul wceq wa
+      wne cuz cfv eluzelz syl iddvdsexp syl2anc wi cn0 zexpcl nnnn0d dvdsmultr2
+      peano2zd syl3anc mpd simpr breqtrrd wn cle eluz2gt1 1red ltnled mpbid 1nn
+      zred a1i dvdsle mtod wb 1zzd dvdsadd2b syl112anc pm2.65da neqned reexpcld
+      mtbid peano2re oveq2d exp0d eqtrd oveq1d 1p1e2 2re remulcld ltled expge1d
+      zcnd leadd1dd eqbrtrrd expgt1 0red 2pos ltletrd ltmulgt11 lelttrd eqbrtrd
+      ltned wo elnn0 sylib mpjaodan ) ADUAJZCDUBKZLUCKZCEUBKZLUCKZCBUBKZUDKZUGD
+      MUEZAXHUFZXJXNXPXJXNUEZCXJNOZXPXQUFCXNXJNXPCXNNOZXQAXSXHACXMNOZXSACPJZBUA
+      JZXTACQUHUIJZYAFQCUJUKZICBULUMAYAXLPJXMPJZXTXSUNYDAXKAYAEUOJXKPJYDHCEUPUM
+      USAYABUOJYEYDABIUQZCBUPUMCXLXMURUTVARRXPXQVBVCXPXRVDXQXPCLNOZXRAYGVDXHAYG
+      CLVEOZALCSOZYHVDAYCYIFCVFUKZALCAVGZACYDVKZVHVIAYALUAJZYGYHUNYDYMAVJVLCLVM
+      UMVNRXPYALPJXIPJZCXINOZYGXRVOAYAXHYDRZXPVPAYNXHAYADUOJZYNYDGCDUPUMRXPYAXH
+      YOYPAXHVBCDULUMCLXIVQVRWBRVSVTAXOUFZXJXNAXJTJZXOAXITJYSACDYLGWAXIWCUKRYRX
+      JQXNSYRXJLLUCKZQYRXILLUCYRXICMUBKZLYRDMCUBAXOVBWDAUUALUEXOACACYDWMWERWFWG
+      YTQUEZYRWHVLWFAQXNSOXOAQXLXNQTJAWIVLZAXKTJXLTJZACEYLHWAZXKWCUKZAXLXMUUFAC
+      BYLYFWAZWJAYTQXLVEUUBAWHVLALXKLYKUUEYKACEYLHALCYKYLYJWKWLWNWOZALXMSOZXLXN
+      SOZACTJYBYIUUIYLIYJCBWPUTAUUDXMTJMXLSOUUIUUJVOUUFUUGAMQXLAWQUUCUUFMQSOAWR
+      VLUUHWSXLXMWTUTVIXARXBXCAYQXHXOXDGDXEXFXG $.
+  $}
+
+  ${
+    pwp1mulpw11.p $e |- ( ph -> P e. ( ZZ>= ` 2 ) ) $.
+    pwp1mulpw11.e $e |- ( ph -> E e. NN0 ) $.
+    pwp1mulpw11.j $e |- ( ph -> J e. NN0 ) $.
+    pwp1mulpw11.f $e |- ( ph -> F e. NN0 ) $.
+    pwp1mulpw11.k $e |- ( ph -> K e. NN0 ) $.
+    $( For an integer ` P ` that is at least two, the product of a power of
+       ` P ` and the successor of a power of ` P ` determines both exponents.
+       If the exponents ` J ` and ` K ` of the plain powers differed,
+       cancelling the smaller power would contradict ~ pwp1nemulpw .  With
+       ` J = K ` the successor factors are equal, and ~ expcan gives
+       ` E = F ` .  (Contributed by Zhi Wang, 18-Dec-2026.) $)
+    pwp1mulpw11 $p |- ( ph -> ( ( ( ( P ^ E ) + 1 ) x. ( P ^ J ) ) = ( ( ( P ^
+      F ) + 1 ) x. ( P ^ K ) ) <-> ( E = F /\ J = K ) ) ) $=
+      ( cexp co c1 cmul wceq adantr oveq2d wcel mpbid caddc wa simpr clt wbr wn
+      cmin nn0cnd npcand eqcomd cc c2 cuz cfv cz eluzelz syl zcnd cn0 cn znnsub
+      wb nn0zd syl2anc nnnn0d expaddd expcld 1cnd addcld mulassd mulcld cc0 wne
+      eqtrd 0red 1red zred 0lt1 a1i eluz2gt1 lttrd gt0ne0d mulcan2d pwp1nemulpw
+      expne0d neneqd pm2.65da nn0red lttri3d mpbird addcan2d cr expcan syl31anc
+      jca ex simprl oveq1d simprr oveq12d impbid ) ABCLMZNUAMZBELMZOMZBDLMZNUAM
+      ZBFLMZOMZPZCDPZEFPZUBZAXJXMAXJUBZXKXLXNXBXFPZXKXNXCXGPZXOXNXEXGXDOMZPZXPX
+      NXEXIXQAXJUCZXNXQXIXNXDXHXGOXNEFBLXNXLEFUDUEZUFZFEUDUEZUFZUBZXNYAYCXNXTXC
+      XGBFEUGMZLMZOMZPZXNXTUBZXEYGXDOMZPYHYIXEXIYJXNXJXTXSQYIXIXGYFXDOMZOMZYJYI
+      XHYKXGOYIXHBYEEUAMZLMZYKYIYNXHYIYMFBLXNYMFPZXTAYOXJAFEAFKUHZAEIUHZUIQQRUJ
+      YIBYEEXNBUKSZXTAYRXJABABULUMUNSZBUOSGULBUPUQZURZQZQZXNEUSSZXTAUUDXJIQQYIY
+      EYIXTYEUTSZXNXTUCXNXTUUEVBZXTAUUFXJAEUOSZFUOSZUUFAEIVCZAFKVCZEFVAVDQQTZVE
+      ZVFVNRYIYJYLYIXGYFXDXNXGUKSZXTAUUMXJAXFNABDUUAJVGZAVHZVIZQZQZYIBYEUUCUULV
+      GZXNXDUKSZXTAUUTXJABEUUAIVGZQQZVJUJVNVNYIXCYGXDXNXCUKSZXTAUVCXJAXBNABCUUA
+      HVGZUUOVIZQZQYIXGYFUURUUSVKUVBXNXDVLVMZXTAUVGXJABEUUAABAVLNBAVOAVPABYTVQZ
+      VLNUDUEAVRVSAYSNBUDUEZGBVTUQZWAWBZUUIWEZQQWCTYIXCYGYIYEBCDXNYSXTAYSXJGQZQ
+      XNCUSSZXTAUVNXJHQZQXNDUSSZXTAUVPXJJQZQUUKWDWFWGXNYBXGXCBEFUGMZLMZOMZPZXNY
+      BUBZXIUVTXHOMZPUWAUWBXIXEUWCXNXIXEPYBXNXEXIXSUJQUWBXEXCUVSXHOMZOMZUWCUWBX
+      DUWDXCOUWBXDBUVRFUAMZLMZUWDUWBUWGXDUWBUWFEBLXNUWFEPZYBAUWHXJAEFYQYPUIQQRU
+      JUWBBUVRFXNYRYBUUBQZXNFUSSZYBAUWJXJKQQUWBUVRUWBYBUVRUTSZXNYBUCXNYBUWKVBZY
+      BAUWLXJAUUHUUGUWLUUJUUIFEVAVDQQTZVEZVFVNRUWBUWCUWEUWBXCUVSXHXNUVCYBUVFQZU
+      WBBUVRUWIUWNVGZXNXHUKSZYBAUWQXJABFUUAKVGQQZVJUJVNVNUWBXGUVTXHXNUUMYBUUQQU
+      WBXCUVSUWOUWPVKUWRXNXHVLVMZYBAUWSXJABFUUAUVKUUJWEQQWCTUWBXGUVTUWBUVRBDCXN
+      YSYBUVMQXNUVPYBUVQQXNUVNYBUVOQUWMWDWFWGWOAXLYDVBXJAEFAEIWHAFKWHWIQWJZRRUJ
+      VNAXRXPVBXJAXCXGXDUVEUUPUVAUVLWCQTAXPXOVBXJAXBXFNUVDUUNUUOWKQTAXOXKVBZXJA
+      BWLSCUOSDUOSUVIUXAUVHACHVCADJVCUVJBCDWMWNQTUWTWOWPAXMXJAXMUBZXCXGXDXHOUXB
+      XBXFNUAUXBCDBLAXKXLWQRWRUXBEFBLAXKXLWSRWTWPXA $.
+  $}
+
+  ${
+    pwaddpwb.p $e |- ( ph -> P e. ( ZZ>= ` 2 ) ) $.
+    pwaddpwb.i $e |- ( ph -> I e. NN0 ) $.
+    pwaddpwb.h $e |- ( ph -> H e. NN0 ) $.
+    pwaddpwb.e $e |- ( ph -> E e. NN0 ) $.
+    pwaddpwb.j $e |- ( ph -> J e. NN0 ) $.
+    $( A sum of two powers of an integer ` P ` that is at least two equals the
+       product of a power of ` P ` and the successor of a power of ` P `
+       exactly when the smaller exponent is ` J ` and the difference of the two
+       exponents is ` E ` .  Factor out the smaller power and apply
+       ~ pwp1mulpw11 .  (Contributed by Zhi Wang, 18-Dec-2026.) $)
+    pwaddpwb $p |- ( ph -> ( ( ( P ^ I ) + ( P ^ H ) ) = ( ( ( P ^ E ) + 1 ) x.
+      ( P ^ J ) ) <-> ( ( I = ( E + J ) /\ H = J ) \/ ( I = J /\ H = ( E + J )
+      ) ) ) ) $=
+      ( cexp co caddc c1 wceq adantr wcel expcld eqtrd cmul cle wbr cmin nn0cnd
+      wa wo npcand eqcomd cc c2 cuz cfv cz eluzelz syl zcnd cn0 simpr wb nn0sub
+      syl2anc mpbid adddird expaddd mullidd oveq12d oveq2d oveq1d simpld simprd
+      1cnd pwp1mulpw11 jca orcd addcomd ancomd cr nn0red letric mpjaodan simprl
+      olcd ex simprr nn0addcld 3eqtrd jaodan impbid ) ABELMZBDLMZNMZBCLMZONMBFL
+      MZUAMZPZECFNMZPZDFPZUFZEFPZDWQPZUFZUGZAWPXDAWPUFZDEUBUCZXDEDUBUCZXEXFUFZW
+      TXCXHWRWSXHEEDUDMZDNMZWQXHXJEXEXJEPZXFAXKWPAEDAEHUEZADIUEZUHQQZUIXHXICDFN
+      XHXICPZWSXHBXILMZONMWKUAMZWOPXOWSUFXHXQWLWOXHXQBXJLMZWKNMZWLXHXQXPWKUAMZO
+      WKUAMZNMXSXHXPOWKXHBXIXEBUJRZXFAYBWPABABUKULUMRZBUNRGUKBUOUPUQZQZQZXHXFXI
+      URRZXEXFUSXEXFYGUTZXFAYHWPADURRZEURRZYHIHDEVAVBQQVCZSXHVLXHBDYFXEYIXFAYIW
+      PIQQZSZVDXHXTXRYAWKNXHXRXTXHBXIDYFYLYKVEUIXHWKYMVFVGTXHXRWJWKNXHXJEBLXNVH
+      VITXEWPXFAWPUSZQTXHBXICDFXEYCXFAYCWPGQZQYKYLXECURRZXFAYPWPJQZQXEFURRZXFAY
+      RWPKQZQVMVCZVJXHXOWSYTVKZVGTUUAVNVOXEXGUFZXCWTUUBXBXAUUBXBXAUUBDDEUDMZENM
+      ZWQUUBUUDDXEUUDDPZXGAUUEWPADEXMXLUHQQZUIUUBUUCCEFNUUBUUCCPZXAUUBBUUCLMZON
+      MWJUAMZWOPUUGXAUFUUBUUIWKWJNMZWOUUBUUIBUUDLMZWJNMZUUJUUBUUIUUHWJUAMZOWJUA
+      MZNMUULUUBUUHOWJUUBBUUCXEYBXGYEQZUUBXGUUCURRZXEXGUSXEXGUUPUTZXGAUUQWPAYJY
+      IUUQHIEDVAVBQQVCZSUUBVLUUBBEUUOXEYJXGAYJWPHQQZSZVDUUBUUMUUKUUNWJNUUBUUKUU
+      MUUBBUUCEUUOUUSUURVEUIUUBWJUUTVFVGTUUBUUKWKWJNUUBUUDDBLUUFVHVITXEUUJWOPXG
+      XEUUJWLWOAUUJWLPWPAWKWJABDYDISABEYDHSVPQYNTQTUUBBUUCCEFXEYCXGYOQUURUUSXEY
+      PXGYQQXEYRXGYSQVMVCZVJUUBUUGXAUVAVKZVGTUVBVNVQWCAXFXGUGZWPADVRREVRRUVCADI
+      VSAEHVSDEVTVBQWAWDAXDWPAWTWPXCAWTUFZWLBWQLMZWNNMZWOUVDWJUVEWKWNNUVDEWQBLA
+      WRWSWBVHUVDDFBLAWRWSWEVHVGUVDWOUVFUVDWOWMWNUAMZOWNUAMZNMZUVFUVDWMOWNUVDBC
+      AYBWTYDQZAYPWTJQZSUVDVLUVDBFUVJAYRWTKQZSZVDUVDUVGUVEUVHWNNUVDUVEUVGUVDBCF
+      UVJUVLUVKVEUIUVDWNUVMVFVGTUITAXCUFZWLWNUVENMZUVFWOUVNWJWNWKUVENUVNEFBLAXA
+      XBWBVHUVNDWQBLAXAXBWEVHVGAUVOUVFPXCAWNUVEABFYDKSABWQYDACFJKWFSVPQUVNWOUVF
+      UVNWOUVIUVFUVNWMOWNUVNBCAYBXCYDQZAYPXCJQZSUVNVLUVNBFUVPAYRXCKQZSZVDUVNUVG
+      UVEUVHWNNUVNUVEUVGUVNBCFUVPUVRUVQVEUIUVNWNUVSVFVGTUIWGWHWDWI $.
+  $}
+
+  ${
+    $d B k $.  $d C k $.  $d G k $.  $d T k $.  $d X k $.  $d Y k $.
+    $d k ph $.
+    gsumifconst.b $e |- B = ( Base ` G ) $.
+    gsumifconst.p $e |- .+ = ( +g ` G ) $.
+    gsumifconst.m $e |- .x. = ( .g ` G ) $.
+    gsumifconst.g $e |- ( ph -> G e. CMnd ) $.
+    gsumifconst.t $e |- ( ph -> T e. Fin ) $.
+    gsumifconst.c $e |- ( ph -> C C_ T ) $.
+    gsumifconst.x $e |- ( ph -> X e. B ) $.
+    gsumifconst.y $e |- ( ph -> Y e. B ) $.
+    $( A finite sum in a commutative monoid whose terms take one constant value
+       on a subset and another on its complement is the sum of the
+       corresponding two multiples.  This is the analogue of ~ fsumifconst and
+       ~ fprodifconst for group sums.  Split the index set by
+       ~ gsummptfidmsplit and evaluate each part by ~ gsumconst .  (Contributed
+       by Zhi Wang, 18-Dec-2026.) $)
+    gsumifconst $p |- ( ph -> ( G gsum ( k e. T |-> if ( k e. C , X , Y ) ) ) =
+      ( ( ( # ` C ) .x. X ) .+ ( ( # ` ( T \ C ) ) .x. Y ) ) ) $=
+      ( wcel co cv cif cmpt cgsu cdif chash cfv ifcld adantr cin c0 disjdif a1i
+      wceq cun wss undif sylib eqcomd gsummptfidmsplit iftrued mpteq2dva oveq2d
+      wa simpr cmnd cfn ccmn cmnmnd syl ssfid gsumconst syl3anc eqtrd wn eldifn
+      adantl iffalsed diffi oveq12d ) AHGEGUAZCSZIJUBZUCUDTHGCWCUCZUDTZHGECUEZW
+      CUCZUDTZDTCUFUGIFTZWFUFUGJFTZDTAEBCWFDGHWCKLNOAWCBSWAESAWBIJBQRUHUICWFUJU
+      KUNACEULUMACWFUOZEACEUPWKEUNPCEUQURUSUTAWEWIWHWJDAWEHGCIUCZUDTZWIAWDWLHUD
+      AGCWCIAWBVDWBIJAWBVEVAVBVCAHVFSZCVGSIBSWMWIUNAHVHSWNNHVIVJZAECOPVKQCBFGHI
+      KMVLVMVNAWHHGWFJUCZUDTZWJAWGWPHUDAGWFWCJAWAWFSZVDWBIJWRWBVOAWAECVPVQVRVBV
+      CAWNWFVGSZJBSWQWJUNWOAEVGSWSOECVSVJRWFBFGHJKMVLVMVNVTVN $.
+  $}
+
+  ${
+    $d .0. a k $.  $d .0. b k $.  $d .1. a k $.  $d .1. b k $.  $d A a k $.
+    $d A j k $.  $d C b k $.  $d C j k $.  $d D a k $.  $d D b k $.
+    $d D j k y $.  $d F k $.  $d G k $.  $d I h k y $.  $d R a k $.
+    $d R b k $.  $d S k $.  $d X b k $.  $d X h k y $.  $d X j k y $.
+    $d a k ph $.  $d b k ph $.
+    psrmulcnt.s $e |- S = ( I mPwSer R ) $.
+    psrmulcnt.t $e |- .xb = ( .r ` S ) $.
+    psrmulcnt.d $e |- D = { h e. ( NN0 ^m I ) | ( `' h " NN ) e. Fin } $.
+    psrmulcnt.u $e |- .1. = ( 1r ` R ) $.
+    psrmulcnt.z $e |- .0. = ( 0g ` R ) $.
+    psrmulcnt.m $e |- .x. = ( .g ` R ) $.
+    psrmulcnt.f $e |- F = ( a e. D |-> if ( a e. A , .1. , .0. ) ) $.
+    psrmulcnt.g $e |- G = ( b e. D |-> if ( b e. C , .1. , .0. ) ) $.
+    psrmulcnt.r $e |- ( ph -> R e. Ring ) $.
+    psrmulcnt.i $e |- ( ph -> I e. V ) $.
+    psrmulcnt.x $e |- ( ph -> X e. D ) $.
+    $( The product of two indicator power series counts splittings.  For sets
+       ` A ` and ` C ` of exponents, the coefficient of the product at an
+       exponent ` X ` is the unit of the ring repeated as many times as ` X `
+       splits into a summand in ` A ` and a summand in ` C ` .  For one
+       variable and the indicator series of the set containing 1 and 3 in both
+       factors, the product has coefficient two at exponent 4, from the
+       splittings 1 plus 3 and 3 plus 1.  Evaluate ~ psrmulval termwise and
+       collect the terms by ~ gsumifconst .  (Contributed by Zhi Wang,
+       18-Dec-2026.) $)
+    psrmulcnt $p |- ( ph -> ( ( F .xb G ) ` X ) = ( ( # ` { j e. { y e. D | y
+      oR <_ X } | ( j e. A /\ ( X oF - j ) e. C ) } ) .x. .1. ) ) $=
+      ( vk co cfv cv cle cofr wbr crab wcel cmin cof cif cmpt cgsu chash cplusg
+      wa cdif cmulr cbs eqid cmap wf crg ringidcl syl ifcld adantr fmpttd feq1i
+      ring0cl sylibr cvv fvex a1i ccnv cn cima cfn cn0 ovex rabex elmapd mpbird
+      eqeltri psrbas eleqtrrd psrmulval wceq eleq1w ifbid elrabi adantl fvmptd3
+      eleq1 simpr psrbagconcl syl2anc oveq12d ovif ringlidm ringlz ifeq12d ifan
+      3eqtrd eqcomi eqtrd wb id oveq2d eleq1d anbi12d elrab baib mpteq2dva ccmn
+      bicomd ringcmn psrbaglefi ssrab2 gsumifconst cmnd ringmnd hashcl mulgnn0z
+      wss diffi ssfid mulgnn0cl syl3anc mndrid ) AQMNHUMUNZFULBUOQUPUQURZBEUSZU
+      LUOZLUOZCUTZQUUGVAVBZUMZDUTZVHZLUUEUSZUTZJRVCZVDZVEUMZUUMVFUNZJIUMZUUEUUM
+      VIZVFUNZRIUMZFVGUNZUMZUUSAUUCFULUUEUUFMUNZQUUFUUIUMZNUNZFVJUNZUMZVDZVEUMU
+      UQABGVKUNZEFGHUVHKULMNOQUAUVKVLZUVHVLZUBUCAMFVKUNZEVMUMZUVKAMUVOUTEUVNMVN
+      ZAEUVNSESUOZCUTZJRVCZVDZVNUVPASEUVSUVNAUVSUVNUTUVQEUTAUVRJRUVNAFVOUTZJUVN
+      UTZUIUVNFJUVNVLZUDVPVQZAUWARUVNUTZUIUVNFRUWCUEWBVQZVRVSVTEUVNMUVTUGWAWCAU
+      VNEMWDWDUVNWDUTAFVKWEWFZEWDUTAEKUOWGWHWIWJUTZKWKOVMUMZUSWDUCUWHKUWIWKOVMW
+      LWMWPWFZWNWOAUVKEFGKOUVNPUAUWCUCUVLUJWQZWRANUVOUVKANUVOUTEUVNNVNZAEUVNTET
+      UOZDUTZJRVCZVDZVNUWLATEUWOUVNAUWOUVNUTUWMEUTAUWNJRUVNUWDUWFVRVSVTEUVNNUWP
+      UHWAWCAUVNENWDWDUWGUWJWNWOUWKWRUKWSAUVJUUPFVEAULUUEUVIUUOAUUFUUEUTZVHZUVI
+      UUFCUTZUVFDUTZVHZJRVCZUUOUWRUVIUWSUWTJRVCZRVCZUXBUWRUVIUWSJRVCZUXCUVHUMZU
+      WSJUXCUVHUMZRUXCUVHUMZVCZUXDUWRUVEUXEUVGUXCUVHUWRSUUFUVSUXEEMUVNUGUVQUUFW
+      TUVRUWSJRSULCXAXBUWQUUFEUTAUUDBUUFEXCXDUWRUWSJRUVNAUWBUWQUWDVSZAUWEUWQUWF
+      VSZVRXEUWRTUVFUWOUXCENUVNUHUWMUVFWTUWNUWTJRUWMUVFDXFXBUWRUVFUUEUTZUVFEUTU
+      WRQEUTZUWQUXLAUXMUWQUKVSAUWQXGBEUUEKQOUUFUCUUEVLXHXIUUDBUVFEXCVQUWRUWTJRU
+      VNUXJUXKVRZXEXJUXFUXIWTUWRUWSJRUXCUVHXKWFUWRUWSUXGUXCUXHRUWRUWAUXCUVNUTZU
+      XGUXCWTAUWAUWQUIVSZUXNUVNFUVHJUXCUWCUVMUDXLXIUWRUWAUXOUXHRWTUXPUXNUVNFUVH
+      UXCRUWCUVMUEXMXIXNXPUXDUXBWTUWRUXBUXDUWSUWTJRXOXQWFXRUWRUXAUUNJRUWRUUNUXA
+      UWQUUNUXAXSAUUNUWQUXAUULUXALUUFUUEUUGUUFWTZUUHUWSUUKUWTLULCXAUXQUUJUVFDUX
+      QUUGUUFQUUIUXQXTYAYBYCYDYEXDYHXBXRYFYAXRAUVNUUMUVCUUEIULFJRUWCUVCVLZUFAUW
+      AFYGUTUIFYIVQAUXMUUEWJUTZUKBEKQOUCYJVQZUUMUUEYQAUULLUUEYKWFZUWDUWFYLAUVDU
+      USRUVCUMZUUSAUVBRUUSUVCAFYMUTZUVAWKUTZUVBRWTAUWAUYCUIFYNVQZAUUTWJUTZUYDAU
+      XSUYFUXTUUEUUMYRVQUUTYOVQUVNIFUVARUWCUFUEYPXIYAAUYCUUSUVNUTZUYBUUSWTUYEAU
+      YCUURWKUTZUWBUYGUYEAUUMWJUTUYHAUUEUUMUXTUYAYSUUMYOVQUWDUVNIFUURJUWCUFYTUU
+      AUVNUVCFUUSRUWCUXRUEUUBXIXRXP $.
+  $}
+
+  ${
+    $d .0. a x $.  $d .0. b x $.  $d .1. a x $.  $d .1. b x $.  $d .xb k $.
+    $d A a x $.  $d A j x $.  $d B k x $.  $d C b x $.  $d C j x $.
+    $d F k x $.  $d G k x $.  $d N a x $.  $d N b x $.  $d N j x $.
+    $d N k x $.  $d R k x $.  $d a ph x $.  $d b ph x $.  $d k ph x $.
+    coe1mulcnt.s $e |- S = ( PwSer1 ` R ) $.
+    coe1mulcnt.t $e |- .xb = ( .r ` S ) $.
+    coe1mulcnt.b $e |- B = ( Base ` S ) $.
+    coe1mulcnt.u $e |- .1. = ( 1r ` R ) $.
+    coe1mulcnt.z $e |- .0. = ( 0g ` R ) $.
+    coe1mulcnt.m $e |- .x. = ( .g ` R ) $.
+    coe1mulcnt.r $e |- ( ph -> R e. Ring ) $.
+    coe1mulcnt.f $e |- ( ph -> F e. B ) $.
+    coe1mulcnt.g $e |- ( ph -> G e. B ) $.
+    coe1mulcnt.fa $e |- ( ph -> ( coe1 ` F ) = ( a e. NN0 |-> if ( a e. A , .1.
+      , .0. ) ) ) $.
+    coe1mulcnt.gc $e |- ( ph -> ( coe1 ` G ) = ( b e. NN0 |-> if ( b e. C , .1.
+      , .0. ) ) ) $.
+    coe1mulcnt.n $e |- ( ph -> N e. NN0 ) $.
+    $( The product of two univariate power series with indicator coefficients
+       counts representations as a sum.  If the coefficients of the factors are
+       the ring unit exactly on the sets ` A ` and ` C ` of exponents, the
+       coefficient of the product at ` N ` is the unit repeated once for each
+       ` j ` in ` A ` with ` ( N - j ) ` in ` C ` .  This is the one-variable
+       form of ~ psrmulcnt , read through ~ coe1mul2 .  (Contributed by Zhi
+       Wang, 18-Dec-2026.) $)
+    coe1mulcnt $p |- ( ph -> ( ( coe1 ` ( F .xb G ) ) ` N ) = ( ( # ` { j e. (
+      0 ... N ) | ( j e. A /\ ( N - j ) e. C ) } ) .x. .1. ) ) $=
+      ( vx vk co cco1 cfv cc0 cfz cv wcel cmin wa crab cif cmpt cgsu chash cdif
+      cplusg cmulr cn0 cvv wceq id oveq2d oveq1d fveq2d mpteq12dv eqid coe1mul2
+      crg syl3anc ovexd fvmptd4 cbs eleq1w ifbid adantr elfznn0 adantl ringidcl
+      syl ring0cl ifcld eleq1 simpr fznn0sub2 oveq12d ovif a1i ringlidm syl2anc
+      ringlz ifeq12d 3eqtrd ifan eqcomi eqtrd wb eleq1d anbi12d elrab mpteq2dva
+      baib bicomd ccmn ringcmn fzfid wss ssrab2 gsumifconst cmnd ringmnd hashcl
+      cfn diffi mulgnn0z ssfid mulgnn0cl mndrid ) AMKLGUKULUMZUMZEUIUNMUOUKZUIU
+      PZJUPZBUQZMYLURUKZDUQZUSZJYJUTZUQZINVAZVBZVCUKZYQVDUMZIHUKZYJYQVEZVDUMZNH
+      UKZEVFUMZUKZUUCAYIEUIYJYKKULUMZUMZMYKURUKZLULUMZUMZEVGUMZUKZVBZVCUKZUUAAU
+      JMEUIUNUJUPZUOUKZUUJUURYKURUKZUULUMZUUNUKZVBZVCUKZUUQVHYHVIUURMVJZUVCUUPE
+      VCUVEUIUUSUVBYJUUOUVEUURMUNUOUVEVKZVLUVEUVAUUMUUJUUNUVEUUTUUKUULUVEUURMYK
+      URUVFVMVNVLVOVLAEVRUQZKCUQLCUQYHUJVHUVDVBVJUCUDUEUICEFGUUNUJKLQRUUNVPZSVQ
+      VSUHAEUUPVCVTWAAUUPYTEVCAUIYJUUOYSAYKYJUQZUSZUUOYKBUQZUUKDUQZUSZINVAZYSUV
+      JUUOUVKUVLINVAZNVAZUVNUVJUUOUVKINVAZUVOUUNUKZUVKIUVOUUNUKZNUVOUUNUKZVAZUV
+      PUVJUUJUVQUUMUVOUUNUVJOYKOUPZBUQZINVAZUVQVHUUIEWBUMZUWBYKVJUWCUVKINOUIBWC
+      WDAUUIOVHUWDVBVJUVIUFWEUVIYKVHUQAYKMWFWGUVJUVKINUWEAIUWEUQZUVIAUVGUWFUCUW
+      EEIUWEVPZTWHWIZWEZANUWEUQZUVIAUVGUWJUCUWEENUWGUAWJWIZWEZWKWAUVJPUUKPUPZDU
+      QZINVAZUVOVHUULUWEUWMUUKVJUWNUVLINUWMUUKDWLWDAUULPVHUWOVBVJUVIUGWEUVJUUKY
+      JUQZUUKVHUQUVJUVIUWPAUVIWMYKMWNWIUUKMWFWIUVJUVLINUWEUWIUWLWKZWAWOUVRUWAVJ
+      UVJUVKINUVOUUNWPWQUVJUVKUVSUVOUVTNUVJUVGUVOUWEUQZUVSUVOVJAUVGUVIUCWEZUWQU
+      WEEUUNIUVOUWGUVHTWRWSUVJUVGUWRUVTNVJUWSUWQUWEEUUNUVONUWGUVHUAWTWSXAXBUVPU
+      VNVJUVJUVNUVPUVKUVLINXCXDWQXEUVJUVMYRINUVJYRUVMUVIYRUVMXFAYRUVIUVMYPUVMJY
+      KYJYLYKVJZYMUVKYOUVLJUIBWCUWTYNUUKDUWTYLYKMURUWTVKVLXGXHXIXKWGXLWDXEXJVLX
+      EAUWEYQUUGYJHUIEINUWGUUGVPZUBAUVGEXMUQUCEXNWIAUNMXOZYQYJXPAYPJYJXQWQZUWHU
+      WKXRAUUHUUCNUUGUKZUUCAUUFNUUCUUGAEXSUQZUUEVHUQZUUFNVJAUVGUXEUCEXTWIZAUUDY
+      BUQZUXFAYJYBUQUXHUXBYJYQYCWIUUDYAWIUWEHEUUENUWGUBUAYDWSVLAUXEUUCUWEUQZUXD
+      UUCVJUXGAUXEUUBVHUQZUWFUXIUXGAYQYBUQUXJAYJYQUXBUXCYEYQYAWIUWHUWEHEUUBIUWG
+      UBYFVSUWEUUGEUUCNUWGUXAUAYGWSXEXB $.
+  $}
+
+  ${
+    $d E h i $.  $d J h i $.  $d N h i $.  $d P h i $.  $d U h i $.
+    $d W h i $.  $d X h i $.  $d h i ph $.
+    pwaddpwrepb.a $e |- A = ran ( i e. U |-> ( P ^ i ) ) $.
+    pwaddpwrepb.c $e |- C = ran ( h e. W |-> ( P ^ h ) ) $.
+    pwaddpwrepb.n $e |- N = ( ( ( P ^ E ) + 1 ) x. ( P ^ J ) ) $.
+    pwaddpwrepb.p $e |- ( ph -> P e. ( ZZ>= ` 2 ) ) $.
+    pwaddpwrepb.e $e |- ( ph -> E e. NN0 ) $.
+    pwaddpwrepb.j $e |- ( ph -> J e. NN0 ) $.
+    pwaddpwrepb.u $e |- ( ph -> U C_ NN0 ) $.
+    pwaddpwrepb.w $e |- ( ph -> W C_ NN0 ) $.
+    $( Representations of ` N ` , a power of ` P ` times the successor of a
+       power of ` P ` , as a sum of two powers of ` P ` with exponents in
+       prescribed sets, for an integer ` P ` that is at least two.  A number
+       ` X ` is a power with exponent in ` U ` such that ` ( N - X ) ` is a
+       power with exponent in ` W ` exactly when ` X ` is ` ( P ^ ( E + J ) ) `
+       with ` ( E + J ) ` in ` U ` and ` J ` in ` W ` , or ` X ` is
+       ` ( P ^ J ) ` with ` J ` in ` U ` and ` ( E + J ) ` in ` W ` .  Apply
+       ~ pwaddpwb to the two exponents.  (Contributed by Zhi Wang,
+       18-Dec-2026.) $)
+    pwaddpwrepb $p |- ( ph -> ( ( X e. A /\ ( N - X ) e. C ) <-> ( ( ( ( E + J
+      ) e. U /\ J e. W ) /\ X = ( P ^ ( E + J ) ) ) \/ ( ( J e. U /\ ( E + J )
+      e. W ) /\ X = ( P ^ J ) ) ) ) ) $=
+      ( wcel cmin co wa caddc cexp wceq wo wrex cmpt crn simprl a1i eleqtrd cvv
+      cv wb elex syl eqid elrnmpt mpbid simprr jca reeanv sylibr wi c1 cmul cuz
+      cc c2 cfv cz eluzelz zcnd adantr cn0 sseldd expcld addcomd oveq12d eqcomd
+      1cnd addcld mulcld eqeltrid eqeltrd npcand 3eqtrd eqtrd pwaddpwb eqeltrrd
+      wss oveq2d ex orim12d rexlimdvva simpld oveq2 eqeq2d rspcev syl2anc ovexd
+      mpd mpbird eleqtrrd simprd adddird expaddd mullidd nn0addcld pncan2d jaod
+      pncand impbid ) ALBUAZJLUBUCZCUAZUDZHIUEUCZEUAZIKUAZUDZLDYAUFUCZUGZUDZIEU
+      AZYAKUAZUDZLDIUFUCZUGZUDZUHZAXTYNAXTUDZLDGUPZUFUCZUGZXRDFUPZUFUCZUGZUDZFK
+      UIGEUIZYNYOYRGEUIZUUAFKUIZUDUUCYOUUDUUEYOLGEYQUJZUKZUAZUUDYOLBUUGAXQXSULZ
+      BUUGUGZYOMUMUNYOLUOUAZUUHUUDUQZYOXQUUKUUILBURUSGEYQLUUFUOUUFUTVAZUSVBYOXR
+      FKYTUJZUKZUAZUUEYOXRCUUOAXQXSVCZCUUOUGZYONUMUNYOXRUOUAZUUPUUEUQZYOXSUUSUU
+      QXRCURUSFKYTXRUUNUOUUNUTVAZUSVBVDYRUUAGFEKVEVFAUUCYNVGXTAUUBYNGFEKAYPEUAZ
+      YSKUAZUDZUDZUUBYNUVEUUBUDZYPYAUGZYSIUGZUDZYPIUGZYSYAUGZUDZUHZYNUVFYQYTUEU
+      CZDHUFUCZVHUEUCZYKVIUCZUGZUVMUVFUVNJUVQUVFUVNYTYQUEUCZXRLUEUCZJUVEUVNUVSU
+      GUUBUVEYQYTUVEDYPADVKUAUVDADADVLVJVMUAZDVNUAPVLDVOUSVPZVQZUVEEVRYPAEVRWNU
+      VDSVQAUVBUVCULZVSZVTZUVEDYSUWCUVEKVRYSAKVRWNUVDTVQAUVBUVCVCZVSZVTWAVQUVFU
+      VTUVSUVFXRYTLYQUEUVEYRUUAVCUVEYRUUAULZWBWCUVFJLUVEJVKUAZUUBAUWJUVDAJUVQVK
+      OAUVPYKAUVOVHADHUWBQVTZAWDZWEADIUWBRVTZWFWGVQVQUVFLYQVKUWIUVEYQVKUAUUBUWF
+      VQWHWIWJUVEJUVQUGZUUBAUWNUVDUWNAOUMZVQVQWKUVEUVRUVMUQUUBUVEDHYSYPIAUWAUVD
+      PVQUWEUWHAHVRUAUVDQVQAIVRUAUVDRVQWLVQVBUVFUVIYGUVLYMUVFUVIYGUVFUVIUDZYDYF
+      UWPYBYCUWPYPYAEUVFUVGUVHULZUVFUVBUVIUVEUVBUUBUWDVQZVQWMUWPYSIKUVFUVGUVHVC
+      UVFUVCUVIUVEUVCUUBUWGVQZVQWMVDUWPLYQYEUVFYRUVIUWIVQUWPYPYADUFUWQWOWKVDWPU
+      VFUVLYMUVFUVLUDZYJYLUWTYHYIUWTYPIEUVFUVJUVKULZUVFUVBUVLUWRVQWMUWTYSYAKUVF
+      UVJUVKVCUVFUVCUVLUWSVQWMVDUWTLYQYKUVFYRUVLUWIVQUWTYPIDUFUXAWOWKVDWPWQXEWP
+      WRVQXEWPAYGXTYMAYGXTAYGUDZXQXSUXBLUUGBUXBUUHUUDUXBYBYFUUDUXBYBYCAYDYFULZW
+      SAYDYFVCZYRYFGYAEUVGYQYELYPYADUFWTXAXBXCUXBUUKUULUXBLYEUOUXDUXBDYAUFXDWHU
+      UMUSXFUUJUXBMUMXGUXBXRUUOCUXBUUPUUEUXBYCXRYKUGZUUEUXBYBYCUXCXHUXBXRYEYKUE
+      UCZYEUBUCZYKUXBJUXFLYEUBAJUXFUGZYGAJUVQUVOYKVIUCZVHYKVIUCZUEUCUXFUWOAUVOV
+      HYKUWKUWLUWMXIAUXIYEUXJYKUEAYEUXIADHIUWBRQXJWCAYKUWMXKWBWJZVQUXDWBAUXGYKU
+      GYGAYEYKADYAUWBAHIQRXLVTZUWMXMVQWKUUAUXEFIKUVHYTYKXRYSIDUFWTXAXBXCUXBUUSU
+      UTUXBJLUBXDUVAUSXFUURUXBNUMXGVDWPAYMXTAYMUDZXQXSUXMLUUGBUXMUUHUUDUXMYHYLU
+      UDUXMYHYIAYJYLULZWSAYJYLVCZYRYLGIEUVJYQYKLYPIDUFWTXAXBXCUXMUUKUULUXMLYKUO
+      UXOUXMDIUFXDWHUUMUSXFUUJUXMMUMXGUXMXRUUOCUXMUUPUUEUXMYIXRYEUGZUUEUXMYHYIU
+      XNXHUXMXRUXFYKUBUCZYEUXMJUXFLYKUBAUXHYMUXKVQUXOWBAUXQYEUGYMAYEYKUXLUWMXOV
+      QWKUUAUXPFYAKUVKYTYEXRYSYADUFWTXAXBXCUXMUUSUUTUXMJLUBXDUVAUSXFUURUXMNUMXG
+      VDWPXNXP $.
+  $}
+
+  ${
+    $d .0. a $.  $d .0. b $.  $d .1. a $.  $d .1. b $.  $d A a $.  $d A j x $.
+    $d C b $.  $d C j x $.  $d E h i x $.  $d J h i x $.  $d N a $.  $d N b $.
+    $d N h i x $.  $d N j x $.  $d P h i x $.  $d U h i x $.  $d W h i x $.
+    $d a ph $.  $d b ph $.  $d h i ph x $.
+    coe1pwmulcnt.s $e |- S = ( PwSer1 ` R ) $.
+    coe1pwmulcnt.t $e |- .xb = ( .r ` S ) $.
+    coe1pwmulcnt.b $e |- B = ( Base ` S ) $.
+    coe1pwmulcnt.u $e |- .1. = ( 1r ` R ) $.
+    coe1pwmulcnt.z $e |- .0. = ( 0g ` R ) $.
+    coe1pwmulcnt.m $e |- .x. = ( .g ` R ) $.
+    coe1pwmulcnt.a $e |- A = ran ( i e. U |-> ( P ^ i ) ) $.
+    coe1pwmulcnt.c $e |- C = ran ( h e. W |-> ( P ^ h ) ) $.
+    coe1pwmulcnt.n $e |- N = ( ( ( P ^ E ) + 1 ) x. ( P ^ J ) ) $.
+    coe1pwmulcnt.r $e |- ( ph -> R e. Ring ) $.
+    coe1pwmulcnt.f $e |- ( ph -> F e. B ) $.
+    coe1pwmulcnt.g $e |- ( ph -> G e. B ) $.
+    coe1pwmulcnt.fa $e |- ( ph -> ( coe1 ` F ) = ( a e. NN0 |-> if ( a e. A ,
+      .1. , .0. ) ) ) $.
+    coe1pwmulcnt.gc $e |- ( ph -> ( coe1 ` G ) = ( b e. NN0 |-> if ( b e. C ,
+      .1. , .0. ) ) ) $.
+    coe1pwmulcnt.p $e |- ( ph -> P e. ( ZZ>= ` 2 ) ) $.
+    coe1pwmulcnt.e $e |- ( ph -> E e. NN0 ) $.
+    coe1pwmulcnt.j $e |- ( ph -> J e. NN0 ) $.
+    coe1pwmulcnt.uu $e |- ( ph -> U C_ NN0 ) $.
+    coe1pwmulcnt.ww $e |- ( ph -> W C_ NN0 ) $.
+    $( Coefficient of a product of two univariate power series supported on
+       powers of an integer ` P ` that is at least two.  The first factor has
+       the ring unit as coefficient exactly at the powers of ` P ` with
+       exponent in ` U ` , the second at those with exponent in ` W ` .  At a
+       power of ` P ` times the successor of a power of ` P ` , the coefficient
+       of the product is the ring unit repeated once for each admissible
+       splitting: the first factor contributes ` ( P ^ ( E + J ) ) ` when
+       ` ( E + J ) ` is in ` U ` and ` J ` in ` W ` , and ` ( P ^ J ) ` when
+       ` J ` is in ` U ` and ` ( E + J ) ` in ` W ` .  For ` E = 0 ` the two
+       splittings coincide and are counted once.  Combine ~ coe1mulcnt with
+       ~ pwaddpwrepb .  (Contributed by Zhi Wang, 18-Dec-2026.) $)
+    coe1pwmulcnt $p |- ( ph -> ( ( coe1 ` ( F .xb G ) ) ` N ) = ( ( # ` ( if (
+      ( ( E + J ) e. U /\ J e. W ) , { ( P ^ ( E + J ) ) } , (/) ) u. if ( ( J
+      e. U /\ ( E + J ) e. W ) , { ( P ^ J ) } , (/) ) ) ) .x. .1. ) ) $=
+      ( vj vx co cco1 cfv cv wcel cmin wa cc0 cfz crab chash caddc cexp csn cif
+      c0 cun c1 cmul cn0 c2 cuz eluzge2nn0 nn0expcl syl2anc peano2nn0 nn0mulcld
+      syl eqeltrid coe1mulcnt wceq wo wb eleq1w oveq2d eleq1d anbi12d elrab a1i
+      id cle wbr wss cmpt crn wral adantr simpr ralrimiva eqid rnmptss eqsstrid
+      sseldd simprl simprr nn0sub mpbird w3a elfz2nn0 mpbir3and pm4.71rd bitr4d
+      ex pwaddpwrepb bitrd elif0 velsn anbi2i bitri orbi12i eqrdv fveq2d oveq1d
+      elun eqtrd ) AROPHVDVEVFVFVBVGZBVHZRYSVIVDZDVHZVJZVBVKRVLVDZVMZVNVFZKIVDN
+      QVOVDZJVHQSVHVJZEUUGVPVDZVQZVSVRZQJVHUUGSVHVJZEQVPVDZVQZVSVRZVTZVNVFZKIVD
+      ABCDFGHIKVBOPRTUAUBUCUDUEUFUGUHULUMUNUOUPARENVPVDZWAVOVDZUUMWBVDWCUKAUUSU
+      UMAUURWCVHZUUSWCVHAEWCVHZNWCVHUUTAEWDWEVFVHUVAUQEWFWKZURENWGWHUURWIWKAUVA
+      QWCVHUUMWCVHUVBUSEQWGWHWJWLZWMAUUFUUQKIAUUEUUPVNAVCUUEUUPAVCVGZUUEVHZUUHU
+      VDUUIWNZVJZUULUVDUUMWNZVJZWOZUVDUUPVHZAUVEUVDBVHZRUVDVIVDZDVHZVJZUVJAUVEU
+      VDUUDVHZUVOVJZUVOUVEUVQWPAUUCUVOVBUVDUUDYSUVDWNZYTUVLUUBUVNVBVCBWQUVRUUAU
+      VMDUVRYSUVDRVIUVRXCWRWSWTXAXBAUVOUVPAUVOUVPAUVOVJZUVPUVDWCVHZRWCVHZUVDRXD
+      XEZUVSBWCUVDABWCXFUVOABMJEMVGZVPVDZXGZXHZWCUIAUWDWCVHZMJXIUWFWCXFAUWGMJAU
+      WCJVHZVJZUVAUWCWCVHUWGAUVAUWHUVBXJUWIJWCUWCAJWCXFUWHUTXJAUWHXKXPEUWCWGWHX
+      LMJUWDWCUWEUWEXMXNWKXOXJAUVLUVNXQXPZAUWAUVOUVCXJZUVSUWBUVMWCVHZUVSDWCUVMA
+      DWCXFUVOADLSELVGZVPVDZXGZXHZWCUJAUWNWCVHZLSXIUWPWCXFAUWQLSAUWMSVHZVJZUVAU
+      WMWCVHUWQAUVAUWRUVBXJUWSSWCUWMASWCXFUWRVAXJAUWRXKXPEUWMWGWHXLLSUWNWCUWOUW
+      OXMXNWKXOXJAUVLUVNXRXPUVSUVTUWAUWBUWLWPUWJUWKUVDRXSWHXTUVPUVTUWAUWBYAWPUV
+      SUVDRYBXBYCYFYDYEABDEJLMNQRSUVDUIUJUKUQURUSUTVAYGYHUVKUVJWPAUVKUVDUUKVHZU
+      VDUUOVHZWOUVJUVDUUKUUOYQUWTUVGUXAUVIUWTUUHUVDUUJVHZVJUVGUUHUVDUUJYIUXBUVF
+      UUHVCUUIYJYKYLUXAUULUVDUUNVHZVJUVIUULUVDUUNYIUXCUVHUULVCUUMYJYKYLYMYLXBYE
+      YNYOYPYR $.
+  $}
+
+  ${
+    $d M k $.  $d N k $.  $d P k $.  $d k ph $.
+    fsumfldivpwle.n $e |- ( ph -> N e. RR ) $.
+    fsumfldivpwle.n0 $e |- ( ph -> 0 <_ N ) $.
+    fsumfldivpwle.p $e |- ( ph -> P e. RR ) $.
+    fsumfldivpwle.p1 $e |- ( ph -> 1 < P ) $.
+    fsumfldivpwle.m $e |- ( ph -> M e. NN0 ) $.
+    $( A geometric bound for sums of integer parts.  For a nonnegative real
+       ` N ` and a real ` P ` greater than one, the integer parts of the
+       quotients of ` N ` by the first ` M ` powers of ` P ` add up to at most
+       ` ( N / ( P - 1 ) ) ` .  Drop the integer parts by ~ flle and sum the
+       geometric progression by ~ geoserg .  (Contributed by Zhi Wang,
+       19-Dec-2026.) $)
+    fsumfldivpwle $p |- ( ph -> sum_ k e. ( 1 ... M ) ( |_ ` ( N / ( P ^ k ) )
+      ) <_ ( N / ( P - 1 ) ) ) $=
+      ( c1 co cdiv cmin wcel adantr wbr cle cmul eqtrd cfz cv cfl cfv csu fzfid
+      cexp wa crp cc0 0red 1red clt 0lt1 a1i lttrd elrpd elfznn adantl rpexpcld
+      cr cn nnzd rerpdivcld reflcl syl fsumrecl resubcld posdifd mpbid redivcld
+      gt0ne0d flle fsumle caddc cc recnd rpcnd rpne0d divrecd wne eqcomd oveq2d
+      exprecd sumeq2dv rpreccld nnnn0d expcld fsummulc2 cfzo wceq nn0zd sumeq1d
+      cz fzval3 rpred recgt1d ltned cn0 1nn0 cuz nn0p1nn sylib geoserg reexpcld
+      elnnuz peano2nn0 wb difrp syl2anc oveq1d rpge0d expge0d subge02d lediv1dd
+      exp1d eqbrtrd lemul2ad divcan5d recidd 1cnd subdid mulridd oveq12d subcld
+      breqtrd letrd ) AKDUALZEBCUBZUGLZMLZUCUDZCUEYHYKCUEZEBKNLZMLZAYHYLCAKDUFZ
+      AYIYHOZUHZYKVAOZYLVAOYREYJAEVAOYQFPYRBYIABUIOYQABHAUJKBAUKAULZHUJKUMQAUNU
+      OIUPUQZPYRYIYQYIVBOAYIDURUSZVCZUTZVDZYKVEVFZVGAYHYKCYPUUEVGAEYNFABKHYTVHA
+      YNAKBUMQZUJYNUMQIAKBYTHVIVJVLZVKAYHYLYKCYPUUFUUEYRYSYLYKRQUUEYKVMVFVNAYME
+      KBMLZKUUINLZMLZSLZYORAYMEUUIKUGLZUUIDKVOLZUGLZNLZUUJMLZSLZUULRAYMEYHUUIYI
+      UGLZCUEZSLZUURAYMYHEUUSSLZCUEZUVAAYHYKUVBCYRYKEKYJMLZSLUVBYREYJAEVPOYQAEF
+      VQZPYRYJUUDVRYRYJUUDVSVTYRUVDUUSESYRUUSUVDYRBYIABVPOYQABHVQZPABUJWAYQABUU
+      AVSZPUUCWDWBWCTWEAUVAUVCAYHUUSECYPUVEYRUUIYIAUUIVPOYQAUUIABUUAWFZVRZPYRYI
+      UUBWGWHWIWBTAUUTUUQESAUUTKUUNWJLZUUSCUEUUQAYHUVJUUSCADWNOYHUVJWKADJWLKDWO
+      VFWMAUUICKUUNUVIAUUIKAUUIUVHWPZAUUGUUIKUMQZIABUUAWQVJZWRKWSOAWTUOZAUUNVBO
+      ZUUNKXAUDOADWSOZUVOJDXBVFUUNXFXCXDTWCTAUUQUUKEAUUPUUJAUUMUUOAUUIKUVKUVNXE
+      AUUIUUNUVKAUVPUUNWSOJDXGVFZXEZVHAUVLUUJUIOZUVMAUUIVAOKVAOUVLUVSXHUVKYTUUI
+      KXIXJVJZVDAUUIUUJUVKUVTVDFGAUUQUUIUUONLZUUJMLUUKRAUUPUWAUUJMAUUMUUIUUONAU
+      UIUVIXPXKXKAUWAUUIUUJAUUIUUOUVKUVRVHUVKUVTAUJUUORQUWAUUIRQAUUIUUNUVKUVQAU
+      UIUVHXLXMAUUIUUOUVKUVRXNVJXOXQXRXQAUULEKYNMLZSLZYOAUUKUWBESAUUKBUUISLZBUU
+      JSLZMLZUWBAUWFUUKAUUIUUJBUVIAUUJUVTVRUVFAUUJUVTVSUVGXSWBAUWDKUWEYNMABUVFU
+      VGXTZAUWEBKSLZUWDNLYNABKUUIUVFAYAZUVIYBAUWHBUWDKNABUVFYCUWGYDTYDTWCAYOUWC
+      AEYNUVEABKUVFUWIYEUUHVTWBTYFYG $.
+  $}
+
+  ${
+    $d N k $.  $d P k $.
+    $( Upper bound for the prime count of a factorial: the exponent of the
+       prime ` P ` in ` ( ! `` N ) ` is at most ` ( N / ( P - 1 ) ) ` .  Bound
+       the sum of integer parts in ~ pcfac by ~ fsumfldivpwle .  (Contributed
+       by Zhi Wang, 19-Dec-2026.) $)
+    pcfacub $p |- ( ( N e. NN0 /\ P e. Prime ) -> ( P pCnt ( ! ` N ) ) <_ ( N /
+      ( P - 1 ) ) ) $=
+      ( vk cn0 wcel cprime wa cfa cfv cpc co c1 cfz cexp cdiv cfl csu cmin syl
+      cv cle cuz wceq simpl cz nn0zd uzid simpr pcfac syl3anc nn0red nn0ge0d cn
+      prmnn nnred clt wbr prmgt1 fsumfldivpwle eqbrtrd ) BDEZAFEZGZABHIJKZLBMKB
+      ACTNKOKPICQZBALRKOKUAVCVABBUBIEZVBVDVEUCVAVBUDZVCBUEEVFVCBVGUFBUGSVAVBUHZ
+      ACBBUIUJVCACBBVCBVGUKVCBVGULVCAVCVBAUMEVHAUNSUOVCVBLAUPUQVHAURSVGUSUT $.
+  $}
+
+  ${
+    $d A k $.  $d M k $.  $d P k $.  $d k ph $.
+    fsumdivpw.a $e |- ( ph -> A e. CC ) $.
+    fsumdivpw.p $e |- ( ph -> P e. CC ) $.
+    fsumdivpw.p0 $e |- ( ph -> P =/= 0 ) $.
+    fsumdivpw.p1 $e |- ( ph -> P =/= 1 ) $.
+    fsumdivpw.m $e |- ( ph -> M e. NN0 ) $.
+    $( Sum of a finite geometric progression of quotients: the quotients of
+       ` A ` by the first ` M ` powers of a complex number ` P ` other than
+       zero and one add up to ` ( ( A - ( A / ( P ^ M ) ) ) / ( P - 1 ) ) ` .
+       For ` P = 2 ` this is ~ geo2sum .  Sum the powers of the reciprocal by
+       ~ geoserg .  (Contributed by Zhi Wang, 19-Dec-2026.) $)
+    fsumdivpw $p |- ( ph -> sum_ k e. ( 1 ... M ) ( A / ( P ^ k ) ) = ( ( A - (
+      A / ( P ^ M ) ) ) / ( P - 1 ) ) ) $=
+      ( c1 co cexp cdiv csu cmin cmul wcel eqcomd eqtrd cfz cv wa adantr elfznn
+      adantl nnnn0d expcld cc0 wne nnzd expne0d divrecd exprecd oveq2d sumeq2dv
+      cc cn fzfid reccld fsummulc2 caddc cfzo cz wceq nn0zd fzval3 sumeq1d 1cnd
+      syl divmuld mulridd eqeq1d bitrd necon3bid mpbird cn0 a1i cuz cfv nn0p1nn
+      elnnuz sylib geoserg subdird mullidd expp1d oveq12d oveq1d subcld subne0d
+      1nn0 exp1d necomd divassd divcan5d recidd subdid 3eqtrd ) AKEUALZBCDUBZML
+      ZNLZDOZBKKCNLZEMLZPLZQLZCKPLZNLZBBCEMLZNLZPLZXINLZAXDBWTXEXAMLZDOZQLZBXGX
+      INLZQLZXJAXDWTBXOQLZDOZXQAWTXCXTDAXAWTRZUCZXCBKXBNLZQLXTYCBXBABUQRYBFUDYC
+      CXAACUQRYBGUDZYCXAYBXAURRAXAEUEUFZUGZUHYCCXAYEACUIUJYBHUDZYCXAYFUKZULUMYC
+      YDXOBQYCXOYDYCCXAYEYHYIUNSUOTUPAXQYAAWTXOBDAKEUSFYCXEXAAXEUQRYBACGHUTZUDY
+      GUHVASTAXPXRBQAXPXEKMLZXEEKVBLZMLZPLZKXEPLZNLZXRAXPKYLVCLZXODOYPAWTYQXODA
+      EVDRWTYQVEAEJVFZKEVGVJVHAXEDKYLYJAXEKUJCKUJIAXEKCKAXEKVECKQLZKVECKVEAKCKA
+      VIZGYTHVKAYSCKACGVLZVMVNVOVPZKVQRAWLVRAYLURRZYLKVSVTRAEVQRUUCJEWAVJYLWBWC
+      WDTAYPXGKXINLZQLZXRAYPXGXEQLZYONLXGXEYONLZQLUUEAYNUUFYONAUUFYNAUUFKXEQLZX
+      FXEQLZPLYNAKXFXEYTAXEEYJJUHZYJWEAUUHYKUUIYMPAUUHXEYKAXEYJWFAYKXEAXEYJWMST
+      AYMUUIAXEEYJJWGSWHTSWIAXGXEYOAKXFYTUUJWJZYJAKXEYTYJWJZAKXEYTYJAXEKUUBWNWK
+      ZWOAUUGUUDXGQAUUGCXEQLZCYOQLZNLZUUDAUUPUUGAXEYOCYJUULGUUMHWPSAUUNKUUOXINA
+      CGHWQZAUUOYSUUNPLXIACKXEGYTYJWRAYSCUUNKPUUAUUQWHTWHTUOWSAXRUUEAXGXIUUKACK
+      GYTWJZACKGYTIWKZUMSTTUOAXJXSABXGXIFUUKUURUUSWOSWSAXNXJAXMXHXINAXHXMAXHBKQ
+      LZBXFQLZPLXMABKXFFYTUUJWRAUUTBUVAXLPABFVLAXLUVAAXLBKXKNLZQLUVAABXKFACEGJU
+      HACEGHYRULUMAUVBXFBQAXFUVBACEGHYRUNSUOTSWHTSWIST $.
+  $}
+
+  ${
+    $d K k $.  $d N k $.  $d P k $.  $d k ph $.
+    fsumfldivpwge.n $e |- ( ph -> N e. NN0 ) $.
+    fsumfldivpwge.p $e |- ( ph -> P e. ( ZZ>= ` 2 ) ) $.
+    fsumfldivpwge.kk $e |- ( ph -> K e. NN0 ) $.
+    fsumfldivpwge.l $e |- ( ph -> N < ( P ^ K ) ) $.
+    $( A lower bound for sums of integer parts.  For a nonnegative integer
+       ` N ` less than the power ` ( P ^ K ) ` of an integer ` P ` that is at
+       least two, the integer parts of the quotients of ` N ` by the first
+       ` K ` powers of ` P ` add up to at least ` ( ( N / ( P - 1 ) ) - K ) ` .
+       Each integer part is at least the quotient of ` ( N + 1 ) ` by the same
+       power minus one, and ~ fsumdivpw sums these quotients.  Compare the
+       upper bound ~ fsumfldivpwle .  (Contributed by Zhi Wang,
+       19-Dec-2026.) $)
+    fsumfldivpwge $p |- ( ph -> ( ( N / ( P - 1 ) ) - K ) <_ sum_ k e. ( 1 ...
+      K ) ( |_ ` ( N / ( P ^ k ) ) ) ) $=
+      ( c1 cmin co cdiv wbr wcel cr syl2anc rerpdivcld adantr cle caddc cv cexp
+      cfz csu cfl cfv nn0red clt crp c2 cuz eluz2gt1 syl wb 1red cn nnred difrp
+      eluz2nn mpbid resubcld fzfid nn0zd peano2zd elfznn adantl nnnn0d nnexpcld
+      zred nnrpd fsumrecl flcld nn0cnd 1cnd pncand nnzd zltp1le divle1le mpbird
+      wa cz lesub2dd eqbrtrrd lediv1dd lesub1dd recnd fsumsub zcnd nncnd nnne0d
+      cc gtned fsumdivpw chash cmul cfn fsumconst hashfz1 oveq1d mulridd 3eqtrd
+      cn0 oveq12d eqtrd breqtrrd flltp1 ltdivmul2d zmulcld ledivmul2d lesubaddd
+      wceq fsumle letrd ) AEBJKLZMLZDKLZJDUDLZEJUALZBCUBZUCLZMLZJKLZCUEZXREYAML
+      ZUFUGZCUEAXPDAEXOAEFUHZAJBUINZXOUJOZABUKULUGOZYHGBUMUNZAJPOZBPOYHYIUOAUPZ
+      ABAYJBUQOZGBUTUNZURJBUSQVAZRZADHUHZVBAXRYCCAJDVCZAXTXROZWAZYBJUUAXSYAAXSP
+      OZYTAXSAEAEFVDZVEZVJZSZUUAYAUUABXTAYNYTYOSUUAXTYTXTUQOAXTDVFVGVHVIZVKZRZA
+      YLYTYMSZVBZVLAXRYFCYSUUAYFUUAYEUUAEYAAEPOYTYGSZUUHRZVMZVJZVLAXQXSXSBDUCLZ
+      MLZKLZXOMLZDKLZYDTAXPUUSDYQAUURXOAXSUUQUUEAXSUUPUUEAUUPABDYOHVIZVKZRZVBZY
+      PRYRAEUURXOYGUVDYPAXSJKLEUURTAEJAEFVNAVOZVPAUUQJXSUVCYMUUEAUUQJTNZXSUUPTN
+      ZAEUUPUINZUVGIAEWBOZUUPWBOUVHUVGUOUUCAUUPUVAVQEUUPVRQVAAUUBUUPUJOUVFUVGUO
+      UUEUVBXSUUPVSQVTWCWDWEWFAYDXRYBCUEZXRJCUEZKLUUTAXRYBJCYSUUAYBUUIWGAJWLOZY
+      TUVESWHAUVJUUSUVKDKAXSBCDAXSUUDWIABYOWJABYOWKAJBYMYKWMHWNAUVKXRWOUGZJWPLZ
+      DJWPLDAXRWQOUVLUVKUVNXLYSUVEXRJCWRQAUVMDJWPADXCOUVMDXLHDWSUNWTADADHVNXAXB
+      XDXEXFAXRYCYFCYSUUKUUOUUAYCYFTNYBYFJUALZTNZUUAUVPXSUVOYAWPLZTNZUUAEUVQUIN
+      ZUVRUUAYEUVOUINZUVSUUAYEPOUVTUUMYEXGUNUUAEUVOYAUULUUAUVOUUAYFUUNVEZVJZUUH
+      XHVAUUAUVIUVQWBOUVSUVRUOAUVIYTUUCSUUAUVOYAUWAUUAYAUUGVQXIEUVQVRQVAUUAXSUV
+      OYAUUFUWBUUHXJVTUUAYBJYFUUIUUJUUOXKVTXMXN $.
+  $}
+
+  ${
+    $d K k $.  $d N k $.  $d P k $.  $d k ph $.
+    pcfaclb.n $e |- ( ph -> N e. NN0 ) $.
+    pcfaclb.p $e |- ( ph -> P e. Prime ) $.
+    pcfaclb.kk $e |- ( ph -> K e. NN0 ) $.
+    pcfaclb.l $e |- ( ph -> N < ( P ^ K ) ) $.
+    $( Lower bound for the prime count of a factorial: if ` N ` is less than
+       ` ( P ^ K ) ` , the exponent of the prime ` P ` in ` ( ! `` N ) ` is at
+       least ` ( ( N / ( P - 1 ) ) - K ) ` .  Keep the first ` K ` terms of the
+       sum in ~ pcfac and apply ~ fsumfldivpwge .  The matching upper bound is
+       ~ pcfacub .  (Contributed by Zhi Wang, 19-Dec-2026.) $)
+    pcfaclb $p |- ( ph -> ( ( N / ( P - 1 ) ) - K ) <_ ( P pCnt ( ! ` N ) ) )
+      $=
+      ( vk c1 co cfv cle wbr wcel syl cr syl2anc rerpdivcld adantr cmin cdiv cv
+      caddc cfz cexp cfl csu cfa cpc nn0red clt crp cprime prmgt1 wb 1red prmnn
+      cn nnred difrp mpbid resubcld fzfid elfznn adantl nnexpcld nnrpd fsumrecl
+      wa nnnn0d reflcl c2 cuz prmuz2 fsumfldivpwge cc0 nn0ge0d divge0d flge0nn0
+      cn0 wss cz nn0zd uzid uzaddcl fzss2 fsumless letrd wceq zaddcld nn0addge2
+      w3a eluz2 a1i mpbir3and pcfac syl3anc breqtrrd ) ADBJUAKZUBKZCUAKZJCDUDKZ
+      UEKZDBIUCZUFKZUBKZUGLZIUHZBDUILUJKZMAXBJCUEKZXHIUHXIAXACADWTADEUKZAJBULNZ
+      WTUMOZABUNOZXMFBUOPAJQOBQOXMXNUPAUQABAXOBUSOZFBURPZUTJBVARVBSACGUKVCAXKXH
+      IAJCVDAXEXKOZVJZXGQOZXHQOZXSDXFADQOZXRXLTXSXFXSBXEAXPXRXQTXSXEXRXEUSOZAXE
+      CVEVFVKVGVHSXGVLZPVIAXDXHIAJXCVDZAXEXDOZVJZXTYAYGDXFAYBYFXLTZYGXFYGBXEAXP
+      YFXQTYGXEYFYCAXEXCVEVFVKVGVHZSZYDPZVIABICDEAXOBVMVNLOFBVOPGHVPAXDXHXKIYEY
+      KYGXHYGXTVQXGMNXHWAOYJYGDXFYHYIAVQDMNYFADEVRTVSXGVTRVRAXCCVNLZOZXKXDWBACY
+      LOZDWAOZYMACWCOYNACGWDZCWEPEDCCWFRCJXCWGPWHWIAYOXCDVNLOZXOXJXIWJEAYQDWCOZ
+      XCWCOZDXCMNZADEWDZACDYPUUAWKAYBCWAOYTXLGDCWLRYQYRYSYTWMUPADXCWNWOWPFBIXCD
+      WQWRWS $.
+  $}
+
+  ${
+    $d K k $.  $d M k $.  $d N k $.  $d P k $.  $d k ph $.
+    fsumfldivpwle1.n $e |- ( ph -> N e. NN ) $.
+    fsumfldivpwle1.p $e |- ( ph -> P e. ( ZZ>= ` 2 ) ) $.
+    fsumfldivpwle1.kk $e |- ( ph -> K e. NN0 ) $.
+    fsumfldivpwle1.m $e |- ( ph -> M e. ( ZZ>= ` K ) ) $.
+    fsumfldivpwle1.lo $e |- ( ph -> ( P ^ K ) <_ N ) $.
+    fsumfldivpwle1.hi $e |- ( ph -> N < ( P ^ ( K + 1 ) ) ) $.
+    $( A sharper geometric bound for sums of integer parts.  For a positive
+       integer ` N ` between the consecutive powers ` ( P ^ K ) ` and
+       ` ( P ^ ( K + 1 ) ) ` of an integer ` P ` that is at least two, the
+       integer parts of the quotients of ` N ` by the first ` M ` powers of
+       ` P ` add up to at most ` ( ( N - 1 ) / ( P - 1 ) ) ` , for every ` M `
+       from ` K ` on.  The terms beyond ` K ` vanish by ~ divfl0 , and
+       ~ fsumdivpw sums the quotients up to ` K ` .  Compare ~ fsumfldivpwle ,
+       which has ` N ` in place of ` ( N - 1 ) ` and needs no integrality.
+       (Contributed by Zhi Wang, 19-Dec-2026.) $)
+    fsumfldivpwle1 $p |- ( ph -> sum_ k e. ( 1 ... M ) ( |_ ` ( N / ( P ^ k ) )
+      ) <_ ( ( N - 1 ) / ( P - 1 ) ) ) $=
+      ( c1 co cle wcel syl cr adantr wbr cfz cexp cdiv cfl cfv csu cmin cuz wss
+      cv fzss2 wa nnred cn c2 eluz2nn elfznn adantl nnnn0d nnexpcld nnrpd flcld
+      rerpdivcld zred recnd cdif clt cc0 wceq caddc peano2nn0 reexpcld wn simpr
+      cn0 eldif sylib simpld eluz2gt1 ltled cz nn0zd peano2zd elfzelz simprd wb
+      1red elfzuz elfz5 syl2anc mtbid nn0red ltnled zltp1le mpbid w3a eluz2 a1i
+      mpbird mpbir3and leexp2ad divfl0 fzfid fsumss fsumrecl resubcld crp difrp
+      ltletrd flle fsumle nncnd nnne0d gtned fsumdivpw divge1 lesub2dd lediv1dd
+      syl3anc eqbrtrd letrd eqbrtrrd ) AMDUANZFBCUJZUBNZUCNZUDUEZCUFZMEUANZYGCU
+      FFMUGNZBMUGNZUCNZOAYCYIYGCAEDUHUEPYCYIUIJDMEUKQAYDYCPZULZYGYNYGYNYFYNFYEA
+      FRPZYMAFGUMZSYNYEYNBYDABUNPZYMABUOUHUEPZYQHBUPQZSYNYDYMYDUNPZAYDDUQURUSUT
+      VAVCZVBVDZVEAYDYIYCVFPZULZFYEVGTZYGVHVIZUUDFBDMVJNZUBNZYEAYOUUCYPSAUUHRPU
+      UCABUUGABYSUMZADVOPUUGVOPIDVKQVLSUUDYEUUDBYDAYQUUCYSSUUDYDUUDYDYIPZYTUUDU
+      UJYMVMZUUDUUCUUJUUKULAUUCVNYDYIYCVPVQZVRZYDEUQQUSUTZUMAFUUHVGTUUCLSUUDBUU
+      GYDABRPZUUCUUISAMBOTUUCAMBAWGZUUIAYRMBVGTZHBVSQZVTSUUDYDUUGUHUEPZUUGWAPZY
+      DWAPZUUGYDOTZAUUTUUCADADIWBZWCSUUDUUJUVAUUMYDMEWDQZUUDDYDVGTZUVBUUDUVEYDD
+      OTZVMUUDYMUVFUUDUUJUUKUULWEUUDYDMUHUEPZDWAPZYMUVFWFUUDUUJUVGUUMYDMEWHQAUV
+      HUUCUVCSZYDMDWIWJWKUUDDYDADRPUUCADIWLSUUDYDUVDVDWMWSUUDUVHUVAUVEUVBWFUVIU
+      VDDYDWNWJWOUUSUUTUVAUVBWPWFUUDUUGYDWQWRWTXAXIUUDFVOPZYEUNPUUEUUFWFAUVJUUC
+      AFGUSSUUNFYEXBWJWOAMEXCXDAYHYCYFCUFZYLAYCYGCAMDXCZUUBXEAYCYFCUVLUUAXEAYJY
+      KAFMYPUUPXFZAUUQYKXGPZUURAMRPUUOUUQUVNWFUUPUUIMBXHWJWOZVCAYCYGYFCUVLUUBUU
+      AYNYFRPYGYFOTUUAYFXJQXKAUVKFFBDUBNZUCNZUGNZYKUCNYLOAFBCDAFGXLABYSXLABYSXM
+      AMBUUPUURXNIXOAUVRYJYKAFUVQYPAFUVPYPAUVPABDYSIUTVAZVCZXFUVMUVOAMUVQFUUPUV
+      TYPAUVPXGPYOUVPFOTMUVQOTUVSYPKUVPFXPXSXQXRXTYAYB $.
+  $}
+
+  ${
+    $d N j k $.  $d P j k $.
+    $( Sharp upper bound for the prime count of the factorial of a positive
+       integer: the exponent of the prime ` P ` in ` ( ! `` N ) ` is at most
+       ` ( ( N - 1 ) / ( P - 1 ) ) ` .  Choose the power of ` P ` just below
+       ` N ` by ~ expgrid and bound the sum in ~ pcfac by ~ fsumfldivpwle1 .
+       Compare ~ pcfacub , which also covers ` N = 0 ` .  (Contributed by Zhi
+       Wang, 19-Dec-2026.) $)
+    pcfacub1 $p |- ( ( N e. NN /\ P e. Prime ) -> ( P pCnt ( ! ` N ) ) <_ ( ( N
+      - 1 ) / ( P - 1 ) ) ) $=
+      ( vk vj cn wcel wa cv cexp co cle wbr c1 clt cfv cmin cc0 cuz syl adantr
+      cprime caddc cfa cpc cdiv simpr prmnn nnred prmgt1 0zd simpl nncnd nnge1d
+      exp0d eqbrtrd expgrid cfz cfl csu wceq cn0 nnnn0d nnzd uzid pcfac syl3anc
+      cz c2 prmuz2 simprl elnn0uz sylibr nn0zd nn0red reexpcld bernneq3 syl2anc
+      cr simprr simpld ltletrd ltled w3a wb a1i mpbir3and simprd fsumfldivpwle1
+      eluz2 rexlimddv ) BEFZAUAFZGZACHZIJZBKLZBAWNMUBJIJNLZGZABUCOUDJZBMPJAMPJU
+      EJZKLCQROZWMBACQWMAWMWLAEFWKWLUFZAUGSZUHZWMWLMANLXBAUISWMUJWMBWKWLUKZUHZW
+      MAQIJMBKWMAWMAXCULUNWMBXEUMUOUPWMWNXAFZWRGZGZWSMBUQJBADHIJUEJURODUSZWTKWM
+      WSXJUTZXHWMBVAFBBROFZWLXKWMBXEVBWMBVGFZXLWMBXEVCZBVDSXBADBBVEVFTXIADWNBBW
+      MWKXHXETWMAVHROFZXHWMWLXOXBAVISTZXIXGWNVAFZWMXGWRVJWNVKVLZXIBWNROFZWNVGFZ
+      XMWNBKLZXIWNXRVMWMXMXHXNTXIWNBXIWNXRVNZWMBVRFXHXFTZXIWNWOBYBXIAWNWMAVRFXH
+      XDTXRVOYCXIXOXQWNWONLXPXRAWNVPVQXIWPWQWMXGWRVSZVTZWAWBXSXTXMYAWCWDXIWNBWI
+      WEWFYEXIWPWQYDWGWHUOWJ $.
+  $}
+
+  ${
+    $( The exponent of a prime ` P ` in a positive integer ` N ` is at most
+       ` ( ( N - 1 ) / ( P - 1 ) ) ` .  It is at most the exponent of ` P ` in
+       the factorial of ` N ` , which ~ pcfacub1 bounds.  (Contributed by Zhi
+       Wang, 19-Dec-2026.) $)
+    pcledivm1 $p |- ( ( N e. NN /\ P e. Prime ) -> ( P pCnt N ) <_ ( ( N - 1 )
+      / ( P - 1 ) ) ) $=
+      ( cn wcel cprime wa cpc co cfv c1 cmin pccld nn0red syl nnred wbr syl2anc
+      cr cz nnzd cfa cdiv simpr simpl cn0 nnnn0d faccl 1red resubcld clt prmgt1
+      crp prmnn difrp mpbid rerpdivcld cdvds cle uzid dvdsfac pcdvdstr syl13anc
+      wb cuz pcfacub1 letrd ) BCDZAEDZFZABGHZABUAIZGHZBJKHZAJKHZUBHVIVJVIABVGVH
+      UCZVGVHUDZLMVIVLVIAVKVOVIBUEDVKCDVIBVPUFBUGNZLMVIVMVNVIBJVIBVPOVIUHZUIVIJ
+      AUJPZVNULDZVIVHVSVOAUKNVIJRDARDVSVTVCVRVIAVIVHACDVOAUMNOJAUNQUOUPVIVHBSDZ
+      VKSDBVKUQPZVJVLURPVOVIBVPTZVIVKVQTVIVGBBVDIDZWBVPVIWAWDWCBUSNBBUTQBVKAVAV
+      BABVEVF $.
+  $}
+
+  ${
+    $d A k $.  $d F k $.  $d X k $.  $d k ph $.
+    fprodsubabs.a $e |- ( ph -> A e. Fin ) $.
+    fprodsubabs.x $e |- ( ph -> X e. RR ) $.
+    fprodsubabs.f $e |- ( ph -> F : A --> RR ) $.
+    fprodsubabs.n $e |- ( ph -> -. X e. ran F ) $.
+    $( Absolute value of a finite product of differences of real numbers.  When
+       ` X ` differs from every value of the family ` F ` , the absolute value
+       of the product of the differences ` ( X - ( F `` k ) ) ` is the product
+       itself times ` -u 1 ` raised to the number of indices whose value
+       exceeds ` X ` .  The right side is positive by ~ fprodsubsgn and has the
+       same absolute value as the product.  (Contributed by Zhi Wang,
+       19-Dec-2026.) $)
+    fprodsubabs $p |- ( ph -> ( abs ` prod_ k e. A ( X - ( F ` k ) ) ) = ( ( -u
+      1 ^ ( # ` { k e. A | X < ( F ` k ) } ) ) x. prod_ k e. A ( X - ( F ` k )
+      ) ) ) $=
+      ( cfv co cabs c1 cexp cmul cc wcel a1i cr wceq cv cmin cprod cneg clt wbr
+      chash neg1cn cfn cn0 wss ssrab2 ssfid hashcl syl expcld adantr ffvelcdmda
+      crab wa resubcld fprodrecl recnd absmuld absexpd ax-1cn absneg ax-mp abs1
+      eqtri oveq1d cz nn0zd 1exp 3eqtrd abscld mullidd eqcomd reexpcld remulcld
+      neg1rr cc0 0red fprodsubsgn ltled absidd eqtrd ) ABECUAZDJZUBKZCUCZLJZMUD
+      ZEWIUEUFZCBUSZUGJZNKZWKOKZLJZWRAWSWLAWSWQLJZWLOKMWLOKWLAWQWKAWMWPWMPQAUHR
+      ZAWOUIQWPUJQABWOFWOBUKAWNCBULRUMWOUNUOZUPAWKABWJCFAWHBQZUTEWIAESQXCGUQABS
+      WHDHURVAVBZVCZVDAWTMWLOAWTWMLJZWPNKMWPNKZMAWMWPXAXBVEAXFMWPNXFMTAXFMLJZMM
+      PQXFXHTVFMVGVHVIVJRVKAWPVLQXGMTAWPXBVMWPVNUOVOVKAWLAWLAWKXEVPVCVQVOVRAWRA
+      WQWKAWMWPWMSQAWARXBVSXDVTZAWBWRAWCXIABCDEFGHIWDWEWFWG $.
+  $}
+
+  ${
+    $d A i j k $.  $d A i k m $.  $d B i j k $.  $d B i k m $.  $d C i j k $.
+    $d C i k m $.  $d i k ph $.
+    expmuladdnbnd.a $e |- ( ph -> A e. RR ) $.
+    expmuladdnbnd.c $e |- ( ph -> C e. RR ) $.
+    expmuladdnbnd.b $e |- ( ph -> B e. RR ) $.
+    expmuladdnbnd.b1 $e |- ( ph -> 1 < B ) $.
+    $( A power of a real number ` B ` greater than one eventually exceeds any
+       affine function of the exponent: from some positive integer ` j ` on,
+       ` ( ( A x. k ) + C ) ` is less than ` ( B ^ k ) ` .  For positive ` k `
+       the constant ` C ` is at most its absolute value times ` k ` , so
+       ~ expmulnbnd applies to the sum of ` A ` and that absolute value.
+       (Contributed by Zhi Wang, 19-Dec-2026.) $)
+    expmuladdnbnd $p |- ( ph -> E. j e. NN A. k e. ( ZZ>= ` j ) ( ( A x. k ) +
+      C ) < ( B ^ k ) ) $=
+      ( vm vi cfv co cmul clt wbr cr wcel adantr cabs caddc cv cexp cuz wral cn
+      wrex cn0 c1 recnd abscld readdcld expmulnbnd syl3anc simprl nn0p1nn simpr
+      syl eluznn syl2anc nnred remulcld nnnn0d reexpcld cle leabsd mulridd 1red
+      wa cc cc0 absge0d lemul2ad eqbrtrrd letrd leadd2dd nncnd adddird breqtrrd
+      nnge1d wceq id oveq2d breq12d simprr cz nn0zd peano2uzr rspcdva ralrimiva
+      lelttrd fveq2 raleqdv rspcev rexlimddv ) ABDUAMZUBNZKUCZONZCWSUDNZPQZKLUC
+      ZUEMZUFZBFUCZONZDUBNZCXFUDNZPQZFEUCZUEMZUFZEUGUHZLUIAWRRSZCRSZUJCPQXELUIU
+      HABWQGADADHUKZULZUMZIJWRCLKUNUOAXCUISZXEVJZVJZXCUJUBNZUGSZXJFYCUEMZUFZXNY
+      BXTYDAXTXEUPZXCUQUSZYBXJFYEYBXFYESZVJZXHWRXFONZXIYJXGDYJBXFYBBRSZYIAYLYAG
+      TTYJXFYJYDYIXFUGSYBYDYIYHTYBYIURZXFYCUTVAZVBZVCZYBDRSZYIAYQYAHTTZUMYJWRXF
+      YBXOYIAXOYAXSTTYOVCYJCXFYBXPYIAXPYAITTYJXFYNVDVEYJXHXGWQXFONZUBNYKVFYJDYS
+      XGYRYJWQXFYBWQRSZYIAYTYAXRTTZYOVCZYPYJDWQYSYRUUAUUBYBDWQVFQZYIAUUCYAADHVG
+      TTYJWQUJONWQYSVFYJWQYBWQVKSZYIAUUDYAAWQXRUKTTZVHYJUJXFWQYJVIYOUUAYBVLWQVF
+      QZYIAUUFYAADXQVMTTYJXFYNWAVNVOVPVQYJBWQXFYBBVKSZYIAUUGYAABGUKTTUUEYJXFYNV
+      RVSVTYJXBYKXIPQKXDXFWSXFWBZWTYKXAXIPUUHWSXFWROUUHWCZWDUUHWSXFCUDUUIWDWEYB
+      XEYIAXTXEWFTYJXCWGSZYIXFXDSYBUUJYIYBXCYGWHTYMXCXFWIVAWJWLWKXMYFEYCUGXKYCW
+      BXJFXLYEXKYCUEWMWNWOVAWP $.
+  $}
+
 $( (End of Zhi Wang's mathbox.) $)
 $( End $[ set-mbox-zw.mm $] $)
 
