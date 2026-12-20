@@ -1114067,6 +1114067,492 @@ $)
       QWIWHIJUMARVMVNVR $.
   $}
 
+  ${
+    efubmul.f $e |- ( ph -> F e. CC ) $.
+    efubmul.g $e |- ( ph -> G e. CC ) $.
+    efubmul.l $e |- ( ph -> L e. RR ) $.
+    efubmul.m $e |- ( ph -> M e. RR ) $.
+    efubmul.a $e |- ( ph -> ( abs ` F ) <_ ( exp ` L ) ) $.
+    efubmul.b $e |- ( ph -> ( abs ` G ) <_ ( exp ` M ) ) $.
+    $( Upper exponents add under products: if the absolute values of ` F ` and
+       ` G ` are at most ` ( exp `` L ) ` and ` ( exp `` M ) ` , the absolute
+       value of the product is at most ` ( exp `` ( L + M ) ) ` .  The first
+       rule of a calculus that bounds sizes on a logarithmic scale; see
+       ~ eflbmul for lower exponents.  (Contributed by Zhi Wang,
+       20-Dec-2026.) $)
+    efubmul $p |- ( ph -> ( abs ` ( F x. G ) ) <_ ( exp ` ( L + M ) ) ) $=
+      ( cmul co cabs cfv ce cle cc wcel wceq caddc absmul syl2anc reefcld recnd
+      abscld absge0d lemul12ad eqbrtrd efadd breqtrrd ) ABCLMNOZDPOZEPOZLMZDEUA
+      MPOZQAULBNOZCNOZLMZUOQABRSCRSULUSTFGBCUBUCAUQUMURUNABFUFADHUDACGUFAEIUDAB
+      FUGACGUGJKUHUIADRSERSUPUOTADHUEAEIUEDEUJUCUK $.
+  $}
+
+  ${
+    eflbmul.f $e |- ( ph -> F e. RR ) $.
+    eflbmul.g $e |- ( ph -> G e. RR ) $.
+    eflbmul.l $e |- ( ph -> L e. RR ) $.
+    eflbmul.m $e |- ( ph -> M e. RR ) $.
+    eflbmul.a $e |- ( ph -> ( exp ` L ) <_ F ) $.
+    eflbmul.b $e |- ( ph -> ( exp ` M ) <_ G ) $.
+    $( Lower exponents add under products: if ` F ` and ` G ` are at least
+       ` ( exp `` L ) ` and ` ( exp `` M ) ` , the product is at least
+       ` ( exp `` ( L + M ) ) ` .  Compare ~ efubmul .  (Contributed by Zhi
+       Wang, 20-Dec-2026.) $)
+    eflbmul $p |- ( ph -> ( exp ` ( L + M ) ) <_ ( F x. G ) ) $=
+      ( co ce cfv cmul cc wcel recnd cc0 cr caddc cle efadd syl2anc reefcld 0re
+      wceq a1i clt wbr efgt0 syl ltled lemul12ad eqbrtrd ) ADEUALMNZDMNZEMNZOLZ
+      BCOLUBADPQEPQUPUSUGADHRAEIRDEUCUDAUQBURCADHUEZFAEIUEZGASUQSTQAUFUHZUTADTQ
+      SUQUIUJHDUKULUMASURVBVAAETQSURUIUJIEUKULUMJKUNUO $.
+  $}
+
+  ${
+    efubexp.f $e |- ( ph -> F e. CC ) $.
+    efubexp.l $e |- ( ph -> L e. RR ) $.
+    efubexp.n $e |- ( ph -> N e. NN0 ) $.
+    efubexp.a $e |- ( ph -> ( abs ` F ) <_ ( exp ` L ) ) $.
+    $( An upper exponent is multiplied by ` N ` under the ` N ` -th power: if
+       the absolute value of ` F ` is at most ` ( exp `` L ) ` , that of
+       ` ( F ^ N ) ` is at most ` ( exp `` ( N x. L ) ) ` .  Compare ~ efubmul
+       and ~ eflbexp .  (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    efubexp $p |- ( ph -> ( abs ` ( F ^ N ) ) <_ ( exp ` ( N x. L ) ) ) $=
+      ( cexp co cabs cfv ce cmul cle cc wcel cn0 wceq syl2anc absexp reefcld cz
+      abscld absge0d leexp1ad eqbrtrd recnd nn0zd efexp breqtrrd ) ABDIJKLZCMLZ
+      DIJZDCNJMLZOAULBKLZDIJZUNOABPQDRQULUQSEGBDUATAUPUMDABEUDACFUBGABEUEHUFUGA
+      CPQDUCQUOUNSACFUHADGUICDUJTUK $.
+  $}
+
+  ${
+    eflbexp.f $e |- ( ph -> F e. RR ) $.
+    eflbexp.l $e |- ( ph -> L e. RR ) $.
+    eflbexp.n $e |- ( ph -> N e. NN0 ) $.
+    eflbexp.a $e |- ( ph -> ( exp ` L ) <_ F ) $.
+    $( A lower exponent is multiplied by ` N ` under the ` N ` -th power: if
+       ` F ` is at least ` ( exp `` L ) ` , then ` ( F ^ N ) ` is at least
+       ` ( exp `` ( N x. L ) ) ` .  Compare ~ efubexp .  (Contributed by Zhi
+       Wang, 20-Dec-2026.) $)
+    eflbexp $p |- ( ph -> ( exp ` ( N x. L ) ) <_ ( F ^ N ) ) $=
+      ( cmul co ce cfv cexp cle cc wcel cz wceq cc0 cr syl2anc reefcld leexp1ad
+      recnd nn0zd efexp 0re a1i clt wbr efgt0 syl ltled eqbrtrd ) ADCIJKLZCKLZD
+      MJZBDMJNACOPDQPUOUQRACFUDADGUECDUFUAAUPBDACFUBZEGASUPSTPAUGUHURACTPSUPUIU
+      JFCUKULUMHUCUN $.
+  $}
+
+  ${
+    efubadd.f $e |- ( ph -> F e. CC ) $.
+    efubadd.g $e |- ( ph -> G e. CC ) $.
+    efubadd.l $e |- ( ph -> L e. RR ) $.
+    efubadd.m $e |- ( ph -> M e. RR ) $.
+    efubadd.a $e |- ( ph -> ( abs ` F ) <_ ( exp ` L ) ) $.
+    efubadd.b $e |- ( ph -> ( abs ` G ) <_ ( exp ` M ) ) $.
+    $( The larger of two upper exponents plus one is an upper exponent of a
+       sum: if the absolute values of ` F ` and ` G ` are at most
+       ` ( exp `` L ) ` and ` ( exp `` M ) ` , that of ` ( F + G ) ` is at most
+       the exponential of the larger exponent plus one.  The sum is at most
+       twice the larger bound, and ` 2 <_ _e ` .  Compare ~ efubmul and
+       ~ eflbadd .  (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    efubadd $p |- ( ph -> ( abs ` ( F + G ) ) <_ ( exp ` ( if ( L <_ M , M , L
+      ) + 1 ) ) ) $=
+      ( co cfv cle wbr c1 cr wcel syl2anc ceu caddc cabs cif addcld abscld ifcl
+      ce reefcld readdcld 1re a1i abstrid max1 wb efle mpbid letrd max2 le2addd
+      cmul c2 recnd times2d 2re ere cc0 0re clt efgt0 syl egt2lt3 simpli ltleii
+      ltled c3 lemul2ad eqbrtrrd cc wceq 1cnd efadd df-e eqcomi oveq2i breqtrrd
+      eqtrd ) ABCUALZUBMZDENOZEDUCZUGMZWKUALZWJPUALZUGMZAWGABCFGUDUEZAWKWKAWJAE
+      QRZDQRZWJQRZIHWIEDQUFSZUHZWTUIZAWMAWJPWSPQRAUJUKUIUHAWHBUBMZCUBMZUALWLWOA
+      XBXCABFUEZACGUEZUIXAABCFGULAXBXCWKWKXDXEWTWTAXBDUGMZWKXDADHUHWTJADWJNOZXF
+      WKNOZAWQWPXGHIDEUMSAWQWRXGXHUNHWSDWJUOSUPUQAXCEUGMZWKXEAEIUHWTKAEWJNOZXIW
+      KNOZAWQWPXJHIDEURSAWPWRXJXKUNIWSEWJUOSUPUQUSUQAWLWKTUTLZWNNAWKVAUTLWLXLNA
+      WKAWKWTVBVCAVATWKVAQRAVDUKTQRAVEUKWTAVFWKVFQRAVGUKWTAWRVFWKVHOWSWJVIVJVNV
+      ATNOAVATVDVEVATVHOTVOVHOVKVLVMUKVPVQAWNWKPUGMZUTLZXLAWJVRRPVRRWNXNVSAWJWS
+      VBAVTWJPWASXNXLVSAXMTWKUTTXMWBWCWDUKWFWEUQ $.
+  $}
+
+  ${
+    eflbadd.f $e |- ( ph -> F e. RR ) $.
+    eflbadd.g $e |- ( ph -> G e. RR ) $.
+    eflbadd.l $e |- ( ph -> L e. RR ) $.
+    eflbadd.m $e |- ( ph -> M e. RR ) $.
+    eflbadd.a $e |- ( ph -> ( exp ` L ) <_ F ) $.
+    eflbadd.b $e |- ( ph -> ( exp ` M ) <_ G ) $.
+    $( The larger of two lower exponents is a lower exponent of a sum: if ` F `
+       and ` G ` are at least ` ( exp `` L ) ` and ` ( exp `` M ) ` , then
+       ` ( F + G ) ` is at least the exponential of the larger exponent.  Both
+       terms are positive, so the sum is at least each of them.  Compare
+       ~ efubadd , where one is added to the exponent.  (Contributed by Zhi
+       Wang, 20-Dec-2026.) $)
+    eflbadd $p |- ( ph -> ( exp ` if ( L <_ M , M , L ) ) <_ ( F + G ) ) $=
+      ( ce cfv cle wbr reefcld cc0 cr wcel syl caddc co wa cif readdcld 0re a1i
+      clt efgt0 ltletrd ltled addge02d mpbid letrd addge01d fveq2 breq1d ifboth
+      jca wceq ) AELMZBCUAUBZNOZDLMZVBNOZUCDENOZEDUDZLMZVBNOZAVCVEAVACVBAEIPZGA
+      BCFGUEZKAQBNOCVBNOAQBQRSAUFUGZFAQVDBVLADHPZFADRSQVDUHOHDUITJUJUKACBGFULUM
+      UNAVDBVBVMFVKJAQCNOBVBNOAQCVLGAQVACVLVJGAERSQVAUHOIEUITKUJUKABCFGUOUMUNUS
+      VFVCVEVIEDEVGUTVAVHVBNEVGLUPUQDVGUTVDVHVBNDVGLUPUQURT $.
+  $}
+
+  ${
+    $( The square root of the exponential of a real number is the exponential
+       of half the number.  (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    sqrtef $p |- ( A e. RR -> ( sqrt ` ( exp ` A ) ) = ( exp ` ( A / 2 ) ) ) $=
+      ( cr wcel ce cfv csqrt c2 cdiv co cexp cmul recnd cc0 a1i fveq2d wceq syl
+      syl2anc eqtrd wbr id 2cnd wne divcan2d eqcomd cc cz rehalfcl 2z efexp cle
+      2ne0 reefcld 0re clt efgt0 ltled sqrtsq ) ABCZADEZFEAGHIZDEZGJIZFEZVBUSUT
+      VCFUSUTGVAKIZDEZVCUSVFUTUSVEADUSAGUSAUSUAZLUSUBGMUCUSULNUDOUEUSVAUFCGUGCZ
+      VFVCPUSVAUSUSVABCZVGAUHQZLVHUSUINVAGUJRSOUSVBBCMVBUKTVDVBPUSVAVJUMZUSMVBM
+      BCUSUNNVKUSVIMVBUOTVJVAUPQUQVBURRS $.
+  $}
+
+  ${
+    efubsqrt.f $e |- ( ph -> F e. RR ) $.
+    efubsqrt.p $e |- ( ph -> 0 <_ F ) $.
+    efubsqrt.l $e |- ( ph -> L e. RR ) $.
+    efubsqrt.a $e |- ( ph -> ( abs ` F ) <_ ( exp ` L ) ) $.
+    $( An upper exponent is halved under the square root of a nonnegative
+       number: if the absolute value of ` F ` is at most ` ( exp `` L ) ` ,
+       that of its square root is at most ` ( exp `` ( L / 2 ) ) ` , by
+       ~ sqrtef .  Compare ~ efubmul and ~ eflbsqrt .  (Contributed by Zhi
+       Wang, 20-Dec-2026.) $)
+    efubsqrt $p |- ( ph -> ( abs ` ( sqrt ` F ) ) <_ ( exp ` ( L / 2 ) ) ) $=
+      ( csqrt cfv cabs c2 cdiv ce cle absidd wbr cc0 cr wcel syl co reefcld 0re
+      resqrtcld sqrtge0d eqbrtrrd a1i clt efgt0 ltled sqrtled mpbid wceq sqrtef
+      breqtrd eqbrtrd ) ABHIZJIUQCKLUAMIZNAUQABDEUDABDEUEOAUQCMIZHIZURNABUSNPUQ
+      UTNPABJIBUSNABDEOGUFABUSDEACFUBZAQUSQRSAUCUGVAACRSZQUSUHPFCUITUJUKULAVBUT
+      URUMFCUNTUOUP $.
+  $}
+
+  ${
+    eflbsqrt.f $e |- ( ph -> F e. RR ) $.
+    eflbsqrt.l $e |- ( ph -> L e. RR ) $.
+    eflbsqrt.a $e |- ( ph -> ( exp ` L ) <_ F ) $.
+    $( A lower exponent is halved under the square root: if ` F ` is at least
+       ` ( exp `` L ) ` , its square root is at least
+       ` ( exp `` ( L / 2 ) ) ` , by ~ sqrtef .  Compare ~ efubsqrt .
+       (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    eflbsqrt $p |- ( ph -> ( exp ` ( L / 2 ) ) <_ ( sqrt ` F ) ) $=
+      ( ce cfv csqrt c2 cdiv co cle cr wcel wceq sqrtef syl wbr cc0 reefcld 0re
+      a1i clt efgt0 ltled letrd sqrtled mpbid eqbrtrrd ) ACGHZIHZCJKLGHZBIHZMAC
+      NOZULUMPECQRAUKBMSULUNMSFAUKBACEUAZATUKTNOAUBUCZUPAUOTUKUDSECUERUFZDATUKB
+      UQUPDURFUGUHUIUJ $.
+  $}
+
+  ${
+    efubrec.f $e |- ( ph -> F e. RR ) $.
+    efubrec.l $e |- ( ph -> L e. RR ) $.
+    efubrec.a $e |- ( ph -> ( exp ` L ) <_ F ) $.
+    $( The negative of a lower exponent of ` F ` is an upper exponent of its
+       reciprocal: if ` F ` is at least ` ( exp `` L ) ` , the absolute value
+       of ` ( 1 / F ) ` is at most ` ( exp `` -u L ) ` .  With ~ efubmul this
+       bounds quotients.  Compare ~ eflbrec .  (Contributed by Zhi Wang,
+       20-Dec-2026.) $)
+    efubrec $p |- ( ph -> ( abs ` ( 1 / F ) ) <_ ( exp ` -u L ) ) $=
+      ( c1 cdiv co cabs cfv cneg ce cle cc0 cr wcel 0re wbr syl a1i reefcld clt
+      efgt0 ltletrd elrpd rpreccld rpred rpge0d absidd rpefcld mpbid wceq recnd
+      lerecd cc efneg breqtrrd eqbrtrd ) AGBHIZJKUTCLMKZNAUTAUTABABDAOCMKZBOPQA
+      RUAACEUBDACPQOVBUCSECUDTFUEUFZUGZUHAUTVDUIUJAUTGVBHIZVANAVBBNSUTVENSFAVBB
+      ACEUKVCUOULACUPQVAVEUMACEUNCUQTURUS $.
+  $}
+
+  ${
+    eflbrec.f $e |- ( ph -> F e. RR ) $.
+    eflbrec.p $e |- ( ph -> 0 < F ) $.
+    eflbrec.l $e |- ( ph -> L e. RR ) $.
+    eflbrec.a $e |- ( ph -> ( abs ` F ) <_ ( exp ` L ) ) $.
+    $( The negative of an upper exponent of a positive number ` F ` is a lower
+       exponent of its reciprocal: if the absolute value of ` F ` is at most
+       ` ( exp `` L ) ` , then ` ( 1 / F ) ` is at least ` ( exp `` -u L ) ` .
+       Compare ~ efubrec and ~ eflbmul .  (Contributed by Zhi Wang,
+       20-Dec-2026.) $)
+    eflbrec $p |- ( ph -> ( exp ` -u L ) <_ ( 1 / F ) ) $=
+      ( cneg ce cfv c1 cdiv co cle cc wcel wceq recnd efneg wbr syl cabs abscld
+      reefcld leabsd letrd elrpd rpefcld lerecd mpbid eqbrtrd ) ACHIJZKCIJZLMZK
+      BLMZNACOPULUNQACFRCSUAABUMNTUNUONTABBUBJUMDABABDRUCACFUDABDUEGUFABUMABDEU
+      GACFUHUIUJUK $.
+  $}
+
+  ${
+    efublblt.f $e |- ( ph -> F e. RR ) $.
+    efublblt.g $e |- ( ph -> G e. RR ) $.
+    efublblt.l $e |- ( ph -> L e. RR ) $.
+    efublblt.m $e |- ( ph -> M e. RR ) $.
+    efublblt.a $e |- ( ph -> ( abs ` F ) <_ ( exp ` L ) ) $.
+    efublblt.b $e |- ( ph -> ( exp ` M ) <_ G ) $.
+    efublblt.c $e |- ( ph -> L < M ) $.
+    $( Comparison on a logarithmic scale: a number with an upper exponent ` L `
+       is less than a number with a larger lower exponent ` M ` .  This is how
+       the rules ~ efubmul , ~ efubadd , ~ efubexp and their companions for
+       lower exponents are used: compute an exponent for each side, then
+       compare the exponents.  See ~ efublble for the weak inequality.
+       (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    efublblt $p |- ( ph -> F < G ) $=
+      ( ce cfv reefcld cabs clt wbr cr wcel recnd abscld leabsd wb eflt syl2anc
+      letrd mpbid lelttrd ltletrd ) ABEMNZCFAEIOZGABDMNZUKFADHOZULABBPNUMFABABF
+      UAUBUNABFUCJUGADEQRZUMUKQRZLADSTESTUOUPUDHIDEUEUFUHUIKUJ $.
+  $}
+
+  ${
+    efublble.f $e |- ( ph -> F e. RR ) $.
+    efublble.g $e |- ( ph -> G e. RR ) $.
+    efublble.l $e |- ( ph -> L e. RR ) $.
+    efublble.m $e |- ( ph -> M e. RR ) $.
+    efublble.a $e |- ( ph -> ( abs ` F ) <_ ( exp ` L ) ) $.
+    efublble.b $e |- ( ph -> ( exp ` M ) <_ G ) $.
+    efublble.c $e |- ( ph -> L <_ M ) $.
+    $( Comparison on a logarithmic scale: a number with an upper exponent ` L `
+       is at most a number with a lower exponent ` M ` when ` L <_ M ` .  See
+       ~ efublblt for the strict inequality.  (Contributed by Zhi Wang,
+       20-Dec-2026.) $)
+    efublble $p |- ( ph -> F <_ G ) $=
+      ( ce cfv reefcld letrd cle wbr cr wcel cabs abscld leabsd wb efle syl2anc
+      recnd mpbid ) ABEMNZCFAEIOZGABDMNZUIFADHOZUJABBUANUKFABABFUGUBULABFUCJPAD
+      EQRZUKUIQRZLADSTESTUMUNUDHIDEUEUFUHPKP $.
+  $}
+
+  ${
+    $( A positive real number is an upper exponent of itself: ` A ` is at most
+       ` ( exp `` A ) ` .  This starts the calculus of ~ efubmul for positive
+       integers and other explicit constants.  (Contributed by Zhi Wang,
+       20-Dec-2026.) $)
+    rpefub $p |- ( A e. RR+ -> ( abs ` A ) <_ ( exp ` A ) ) $=
+      ( crp wcel cabs cfv ce cle id rpred rpge0d absidd reefcld c1 caddc co 1re
+      cr a1i readdcld clt ltp1d recnd 1cnd addcomd breqtrd wbr efgt1p syl lttrd
+      ltled eqbrtrd ) ABCZADEAAFEZGULAULAULHZIZULAUNJKULAUMUOULAUOLZULAMANOZUMU
+      OULMAMQCULPRUOSUPULAAMNOUQTULAUOUAULAMULAUOUBULUCUDUEULULUQUMTUFUNAUGUHUI
+      UJUK $.
+  $}
+
+  ${
+    eqgeceq.b $e |- B = ( Base ` G ) $.
+    eqgeceq.n $e |- N = ( invg ` G ) $.
+    eqgeceq.p $e |- .+ = ( +g ` G ) $.
+    eqgeceq.r $e |- .~ = ( G ~QG S ) $.
+    $( Two elements of a group have the same left coset of a subgroup ` S `
+       exactly when the inverse of the first, combined with the second, lies in
+       ` S ` .  The coset relation is described by ~ eqgval , and classes of an
+       equivalence relation agree exactly for related elements. ~ qusecsub is
+       the abelian case with a difference.  (Contributed by Zhi Wang,
+       20-Dec-2026.) $)
+    eqgeceq $p |- ( ( S e. ( SubGrp ` G ) /\ X e. B /\ Y e. B ) -> ( [ X ] .~ =
+      [ Y ] .~ <-> ( ( N ` X ) .+ Y ) e. S ) ) $=
+      ( cfv wcel w3a cec syl wa simpr adantr csubg wbr co wer simp1 eqger simp2
+      wceq erth wb cgrp subgrcl subgss eqgval syl2anc mpbid simp3d simp3 mpbird
+      wss 3jca impbida bitr3d ) DEUAMNZGANZHANZOZGHCUBZGCPHCPUHGFMHBUCDNZVGGHCA
+      VGVDACUDVDVEVFUEZCEADILUFQVDVEVFUGZUIVGVHVIVGVHRZVEVFVIVLVHVEVFVIOZVGVHSV
+      GVHVMUJZVHVGEUKNZDAUTZVNVGVDVOVJDEULQVGVDVPVJADEIUMQGHBCDEFUKAIJKLUNUOZTU
+      PUQVGVIRZVHVMVRVEVFVIVGVEVIVKTVGVFVIVDVEVFURTVGVISVAVGVNVIVQTUSVBVC $.
+  $}
+
+  ${
+    efubsub.f $e |- ( ph -> F e. CC ) $.
+    efubsub.g $e |- ( ph -> G e. CC ) $.
+    efubsub.l $e |- ( ph -> L e. RR ) $.
+    efubsub.m $e |- ( ph -> M e. RR ) $.
+    efubsub.a $e |- ( ph -> ( abs ` F ) <_ ( exp ` L ) ) $.
+    efubsub.b $e |- ( ph -> ( abs ` G ) <_ ( exp ` M ) ) $.
+    $( The larger of two upper exponents plus one is an upper exponent of a
+       difference.  This is ~ efubadd for ` F ` and the negative of ` G ` .
+       (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    efubsub $p |- ( ph -> ( abs ` ( F - G ) ) <_ ( exp ` ( if ( L <_ M , M , L
+      ) + 1 ) ) ) $=
+      ( cneg caddc co cabs cfv cmin cle wbr ce c1 negsubd fveq2d negcld absnegd
+      cif eqbrtrd efubadd eqbrtrrd ) ABCLZMNZOPBCQNZOPDERSEDUFUAMNTPRAUKULOABCF
+      GUBUCABUJDEFACGUDHIJAUJOPCOPETPRACGUEKUGUHUI $.
+  $}
+
+  ${
+    efublblog.f $e |- ( ph -> F e. RR ) $.
+    efublblog.l $e |- ( ph -> L e. RR ) $.
+    efublblog.m $e |- ( ph -> M e. RR ) $.
+    efublblog.a $e |- ( ph -> ( abs ` F ) <_ ( exp ` L ) ) $.
+    efublblog.b $e |- ( ph -> ( exp ` M ) <_ F ) $.
+    $( The logarithm of a number between two exponentials: if ` F ` is at least
+       ` ( exp `` M ) ` and its absolute value is at most ` ( exp `` L ) ` ,
+       the absolute value of its logarithm is at most the larger of ` L ` and
+       ` -u M ` .  The logarithm lies between ` M ` and ` L ` .  Compare
+       ~ efubmul .  (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    efublblog $p |- ( ph -> ( abs ` ( log ` F ) ) <_ if ( -u M <_ L , L , -u M
+      ) ) $=
+      ( cfv cabs cle wbr cr wcel syl2anc cc0 ce mpbird letrd clog cneg renegcld
+      cif ifcl 0re a1i reefcld clt efgt0 ltletrd elrpd relogcld max1 lenegcon1d
+      wa syl reeflogd breqtrrd efle recnd abscld leabsd eqbrtrd max2 jca absled
+      wb ) ABUAJZKJDUBZCLMZCVJUDZLMVLUBZVILMZVIVLLMZUPAVNVOAVMDVIAVLACNOZVJNOZV
+      LNOFADGUCZVKCVJNUEPZUCGABABEAQDRJZBQNOAUFUGADGUHEADNOZQVTUIMGDUJUQIUKULZU
+      MZADVLGVSAVQVPVJVLLMVRFVJCUNPUOADVILMZVTVIRJZLMZAVTBWELIABWBURZUSAWAVINOZ
+      WDWFVHGWCDVIUTPSTAVICVLWCFVSAVICLMZWECRJZLMZAWEBWJLWGABBKJWJEABABEVAVBACF
+      UHABEVCHTVDAWHVPWIWKVHWCFVICUTPSAVQVPCVLLMVRFVJCVEPTVFAVIVLWCVSVGS $.
+  $}
+
+  ${
+    efubceil.f $e |- ( ph -> F e. RR ) $.
+    efubceil.l $e |- ( ph -> L e. RR ) $.
+    efubceil.a $e |- ( ph -> ( abs ` ( ( abs ` F ) + 1 ) ) <_ ( exp ` L ) ) $.
+    $( An upper exponent of the absolute value of ` F ` plus one is an upper
+       exponent of the least integer above ` F ` .  That integer lies between
+       ` F ` and ` ( F + 1 ) ` .  Rounding up turns a real scale into an
+       integer one; compare ~ efubadd , which supplies the hypothesis, and
+       ~ eflbceil .  (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    efubceil $p |- ( ph -> ( abs ` ( |^ ` F ) ) <_ ( exp ` L ) ) $=
+      ( cfv cabs c1 co wcel syl recnd abscld cle wbr cneg renegcld leabsd letrd
+      cceil caddc ce cr cz ceilcl zred 1re a1i readdcld reefcld wa lep1d lenegd
+      mpbid absnegd breqtrd lenegcon1d cmin ceilm1lt ltsubaddd leadd1dd ltletrd
+      ceilge clt ltled jca absled mpbird ) ABUAGZHGZBHGZIUBJZCUCGZAVJAVJAVJABUD
+      KZVJUEKDBUFLUGZMNAVLIABABDMZNZIUDKAUHUIZUJZACEUKZAVKVMOPVMQZVJOPZVJVMOPZU
+      LAWCWDAWBBVJAVMVTRZDVPAWBVLQZBWEAVLVRRDAVLVMOPWBWFOPAVLVRUMAVLVMVRVTUNUOA
+      BVLDVRABQZWGHGVLOAWGABDRSABVQUPUQURTAVOBVJOPDBVDLTAVJVMVPVTAVJBIUBJZVMVPA
+      BIDVSUJVTAVJIUSJBVEPZVJWHVEPAVOWIDBUTLAVJIBVPVSDVAUOABVLIDVRVSABDSVBVCVFV
+      GAVJVMVPVTVHVIAVMVMHGVNVTAVMAVMVTMNWAAVMVTSFTT $.
+  $}
+
+  ${
+    eflbceil.f $e |- ( ph -> F e. RR ) $.
+    eflbceil.l $e |- ( ph -> L e. RR ) $.
+    eflbceil.a $e |- ( ph -> ( exp ` L ) <_ F ) $.
+    $( A lower exponent of ` F ` is a lower exponent of the least integer above
+       ` F ` .  Compare ~ efubceil .  (Contributed by Zhi Wang,
+       20-Dec-2026.) $)
+    eflbceil $p |- ( ph -> ( exp ` L ) <_ ( |^ ` F ) ) $=
+      ( ce cfv cceil reefcld cr wcel cz ceilcl syl zred cle wbr ceilge letrd )
+      ACGHBBIHZACEJDAUAABKLZUAMLDBNOPFAUBBUAQRDBSOT $.
+  $}
+
+  ${
+    $d M k $.  $d N k $.  $d Z k $.  $d k ph $.
+    efubfprod.z $e |- Z = ( ZZ>= ` M ) $.
+    efubfprod.n $e |- ( ph -> N e. Z ) $.
+    efubfprod.b $e |- ( ( ph /\ k e. Z ) -> B e. CC ) $.
+    efubfprod.c $e |- ( ( ph /\ k e. Z ) -> C e. RR ) $.
+    efubfprod.a $e |- ( ( ph /\ k e. Z ) -> ( abs ` B ) <_ ( exp ` C ) ) $.
+    $( Upper exponents add over a finite product: if the absolute value of each
+       factor ` B ` is at most ` ( exp `` C ) ` , the absolute value of the
+       product is at most the exponential of the sum of the exponents.  The
+       rule ~ efubmul for any number of factors, by ~ fprodabs , ~ fprodle and
+       ~ fprodefsum .  (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    efubfprod $p |- ( ph -> ( abs ` prod_ k e. ( M ... N ) B ) <_ ( exp ` sum_
+      k e. ( M ... N ) C ) ) $=
+      ( cprod cabs cfv ce cle wcel wa syldan cfz co csu fprodabs fzfid cv simpr
+      nfv cc cuz elfzuz syl eleqtrrdi abscld absge0d cr reefcld fprodle eqbrtrd
+      wbr recnd fprodefsum breqtrd ) AEFUAUBZBDMNOZVDCPOZDMZVDCDUCPOQAVEVDBNOZD
+      MVGQABDEFGHIJUDAVDVHVFDADUHAEFUEADUFZVDRZSZBAVJVIGRZBUIRVKVIEUJOZGVKVJVIV
+      MRAVJUGVIEFUKULHUMZJTZUNVKBVOUOVKCAVJVLCUPRVNKTUQAVJVLVHVFQUTVNLTURUSACDE
+      FGHIAVLSCKVAVBVC $.
+  $}
+
+  ${
+    $d M k $.  $d N k $.  $d Z k $.  $d k ph $.
+    eflbfprod.z $e |- Z = ( ZZ>= ` M ) $.
+    eflbfprod.n $e |- ( ph -> N e. Z ) $.
+    eflbfprod.b $e |- ( ( ph /\ k e. Z ) -> B e. RR ) $.
+    eflbfprod.c $e |- ( ( ph /\ k e. Z ) -> C e. RR ) $.
+    eflbfprod.a $e |- ( ( ph /\ k e. Z ) -> ( exp ` C ) <_ B ) $.
+    $( Lower exponents add over a finite product: if each factor ` B ` is at
+       least ` ( exp `` C ) ` , the product is at least the exponential of the
+       sum of the exponents.  The rule ~ eflbmul for any number of factors;
+       compare ~ efubfprod .  (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    eflbfprod $p |- ( ph -> ( exp ` sum_ k e. ( M ... N ) C ) <_ prod_ k e. ( M
+      ... N ) B ) $=
+      ( ce cfv cprod cle wcel cr syldan cc0 cfz co cv wa recnd fprodefsum fzfid
+      csu nfv cuz simpr elfzuz syl eleqtrrdi reefcld 0re a1i clt efgt0 eqbrtrrd
+      wbr ltled fprodle ) AEFUAUBZCMNZDOVDCDUHMNVDBDOPACDEFGHIADUCZGQZUDCKUEUFA
+      VDVEBDADUIAEFUGAVFVDQZUDZCAVHVGCRQZVIVFEUJNZGVIVHVFVKQAVHUKVFEFULUMHUNZKS
+      ZUOZVITVETRQVIUPUQVNVIVJTVEURVAVMCUSUMVBAVHVGBRQVLJSAVHVGVEBPVAVLLSVCUT
+      $.
+  $}
+
+  ${
+    efubdiv.f $e |- ( ph -> F e. CC ) $.
+    efubdiv.g $e |- ( ph -> G e. RR ) $.
+    efubdiv.l $e |- ( ph -> L e. RR ) $.
+    efubdiv.m $e |- ( ph -> M e. RR ) $.
+    efubdiv.a $e |- ( ph -> ( abs ` F ) <_ ( exp ` L ) ) $.
+    efubdiv.b $e |- ( ph -> ( exp ` M ) <_ G ) $.
+    $( An upper exponent of a quotient: if the absolute value of ` F ` is at
+       most ` ( exp `` L ) ` and ` G ` is at least ` ( exp `` M ) ` , the
+       absolute value of ` ( F / G ) ` is at most ` ( exp `` ( L - M ) ) ` .
+       By ~ efubmul and ~ efubrec .  Compare ~ eflbdiv .  (Contributed by Zhi
+       Wang, 20-Dec-2026.) $)
+    efubdiv $p |- ( ph -> ( abs ` ( F / G ) ) <_ ( exp ` ( L - M ) ) ) $=
+      ( cdiv co cabs cfv ce cle recnd cc0 cr cmul cmin wcel 0re a1i reefcld clt
+      c1 wbr efgt0 syl ltletrd gt0ne0d divrecd fveq2d cneg caddc reccld efubrec
+      renegcld efubmul negsubd breqtrd eqbrtrd ) ABCLMZNOBUHCLMZUAMZNOZDEUBMZPO
+      ZQAVEVGNABCFACGRZACASEPOZCSTUCAUDUEAEIUFGAETUCSVLUGUIIEUJUKKULUMZUNUOAVHD
+      EUPZUQMZPOVJQABVFDVNFACVKVMURHAEIUTJACEGIKUSVAAVOVIPADEADHRAEIRVBUOVCVD
+      $.
+  $}
+
+  ${
+    eflbdiv.f $e |- ( ph -> F e. RR ) $.
+    eflbdiv.g $e |- ( ph -> G e. RR ) $.
+    eflbdiv.p $e |- ( ph -> 0 < G ) $.
+    eflbdiv.l $e |- ( ph -> L e. RR ) $.
+    eflbdiv.m $e |- ( ph -> M e. RR ) $.
+    eflbdiv.a $e |- ( ph -> ( exp ` L ) <_ F ) $.
+    eflbdiv.b $e |- ( ph -> ( abs ` G ) <_ ( exp ` M ) ) $.
+    $( A lower exponent of a quotient: if ` F ` is at least ` ( exp `` L ) `
+       and the positive number ` G ` has absolute value at most
+       ` ( exp `` M ) ` , then ` ( F / G ) ` is at least
+       ` ( exp `` ( L - M ) ) ` .  By ~ eflbmul and ~ eflbrec .  Compare
+       ~ efubdiv .  (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    eflbdiv $p |- ( ph -> ( exp ` ( L - M ) ) <_ ( F / G ) ) $=
+      ( cneg caddc co ce cfv cdiv cle recnd cmin negsubd fveq2d c1 cmul gt0ne0d
+      rereccld renegcld eflbrec eflbmul divrecd breqtrrd eqbrtrrd ) ADEMZNOZPQZ
+      DEUAOZPQBCROZSAUOUQPADEADITAEJTUBUCAUPBUDCROZUEOURSABUSDUNFACGACHUFZUGIAE
+      JUHKACEGHJLUIUJABCABFTACGTUTUKULUM $.
+  $}
+
+  ${
+    $d .|| z $.  $d A z $.  $d B z $.  $d K z $.  $d R z $.  $d X z $.
+    rspsnel.b $e |- B = ( Base ` R ) $.
+    rspsnel.k $e |- K = ( RSpan ` R ) $.
+    rspsnel.d $e |- .|| = ( ||r ` R ) $.
+    $( An element lies in the left ideal generated by ` A ` exactly when ` A `
+       divides it.  This reads ~ rspsn for one element; no assumption on ` X `
+       is needed.  (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    rspsnel $p |- ( ( R e. Ring /\ A e. B ) -> ( X e. ( K ` { A } ) <-> A .|| X
+      ) ) $=
+      ( vz crg wcel wa csn cfv cv wbr cab wceq simpl simpr rspsn syl2anc eleq2d
+      cvv reldvdsr brrelex2i breq2 elab3 bitrdi ) DKLZABLZMZFANEOZLFAJPZCQZJRZL
+      AFCQZUMUNUQFUMUKULUNUQSUKULTUKULUAJBCDAEGHIUBUCUDUPURJFUEAFCCDIUFUGUOFACU
+      HUIUJ $.
+  $}
+
+  ${
+    $d .0. h x $.  $d .0. i k x $.  $d B x $.  $d D i k x $.  $d F i k x $.
+    $d G i k x $.  $d I h j x $.  $d I i j k x $.  $d L k x $.  $d N i j k x $.
+    $d R h x $.  $d R i k x $.  $d W x $.  $d Y h j x $.  $d Y i j k x $.
+    $d i j k ph x $.
+    psrgsummuldisjabv.s $e |- S = ( I mPwSer R ) $.
+    psrgsummuldisjabv.b $e |- B = ( Base ` S ) $.
+    psrgsummuldisjabv.g $e |- G = ( mulGrp ` S ) $.
+    psrgsummuldisjabv.z $e |- .0. = ( 0g ` R ) $.
+    psrgsummuldisjabv.d $e |- D = { h e. ( NN0 ^m I ) | ( `' h " NN ) e. Fin }
+      $.
+    psrgsummuldisjabv.a $e |- A = ( AbsVal ` R ) $.
+    psrgsummuldisjabv.r $e |- ( ph -> R e. CRing ) $.
+    psrgsummuldisjabv.nz $e |- ( ph -> R e. NzRing ) $.
+    psrgsummuldisjabv.i $e |- ( ph -> I e. V ) $.
+    psrgsummuldisjabv.n $e |- ( ph -> N e. Fin ) $.
+    psrgsummuldisjabv.f $e |- ( ph -> F : N --> B ) $.
+    psrgsummuldisjabv.y $e |- ( ph -> Y : N --> D ) $.
+    psrgsummuldisjabv.w $e |- ( ph -> W e. A ) $.
+    psrgsummuldisjabv.fa $e |- ( ( ( ph /\ x e. N ) /\ ( i e. I /\ k e. D ) )
+      -> ( ( ( L ` i ) =/= x /\ ( k ` i ) =/= 0 ) -> ( ( F ` x ) ` k ) = .0. )
+      ) $.
+    psrgsummuldisjabv.ya $e |- ( ( ph /\ ( x e. N /\ i e. I ) ) -> ( ( L ` i )
+      =/= x -> ( ( Y ` x ) ` i ) = 0 ) ) $.
+    $( The absolute value of a coefficient of a finite product of power series
+       in disjoint sets of variables: the coefficient at the sum of the
+       exponents ` ( Y `` x ) ` is the product of the coefficients by
+       ~ psrgsummuldisj , and an absolute value ` W ` of the coefficient ring
+       turns that product into the product of the absolute values by
+       ~ abvgsummul .  (Contributed by Zhi Wang, 20-Dec-2026.) $)
+    psrgsummuldisjabv $p |- ( ph -> ( W ` ( ( G gsum F ) ` ( j e. I |-> sum_ x
+      e. N ( ( Y ` x ) ` j ) ) ) ) = prod_ x e. N ( W ` ( ( F ` x ) ` ( Y ` x )
+      ) ) ) $=
+      ( cv cfv csu cmpt cgsu co cmgp cprod eqid psrgsummuldisj fveq2d cbs wa wf
+      wcel adantr simpr ffvelcdmd psrelbas abvgsummul eqtrd ) AJNPJUPBUPZSUQZUQ
+      BURUSMLUTVAUQZRUQFVBUQZBPVRVQLUQZUQZUSUTVAZRUQPWBRUQBVCAVSWCRABDEFGHIJKLM
+      NOVTPQSTUAUBUCVTVDZUDUEUGUIUJUKULUNUOVEVFACFVGUQZFBRVTPWBUFWEVDZWDUGUHUMU
+      JAVQPVJZVHZEWEVRWAWHDEFGHNWEWAUAWFUEUBWHPDVQLAPDLVIWGUKVKAWGVLZVMVNWHPEVQ
+      SAPESVIWGULVKWIVMVMVOVP $.
+  $}
+
 $( (End of Zhi Wang's mathbox.) $)
 $( End $[ set-mbox-zw.mm $] $)
 
